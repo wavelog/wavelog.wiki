@@ -63,7 +63,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * Developers
     * [[Development-Notes]]
     * [[KML-Files]]
-    * [[API Interface]]
+    * [[API]]
 
 ### Future Development
 * [REST Hardware Interface](https://github.com/wavelog/Wavelog/wiki/Remote-Interfaces)
