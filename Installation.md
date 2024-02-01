@@ -3,6 +3,10 @@ This page will guide you through the steps required to install Wavelog onto a Li
 # Prerequisites
 
 * Any modern Linux installation capable of supporting the other prerequisities.
+   * Recommended:
+   * Debian 11 or 12
+   * Ubuntu 22.04
+
 * Web server (e.g. Apache >= 2.4 or nginx)
 * [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
 * [PHP](https://www.php.net) <= 8.2 plus modules:
@@ -10,16 +14,18 @@ This page will guide you through the steps required to install Wavelog onto a Li
   * php-mbstring
   * php-mysql
   * php-xml
+  * php-zip
 
 # Installation
 ## 1. Prepare LAMP Stack
 
-Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from Linode to set up either [Debian](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-debian-10/) or [Ubuntu LTS](https://www.linode.com/docs/guides/how-to-install-a-lamp-stack-on-ubuntu-18-04/).
+Installing a suitable operating system, database server, and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either <a href="https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/" target="_blank">Debian</a> or <a href="https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/" target="_blank">Ubuntu LTS</a>.
+
 
 Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```bash
-sudo apt-get install php7.3 php7.3-curl php7.3-mysql php7.3-mbstring php7.3-xml php7.3-openssl
+sudo apt-get install php php-curl php-mysql php-mbstring php-xml php-zip
 ```
 
 You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
