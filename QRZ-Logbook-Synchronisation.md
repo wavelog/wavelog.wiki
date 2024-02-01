@@ -8,7 +8,7 @@ Tips
 
 * If you don't know your QRZ Logbook API it can be found at [https://logbook.qrz.com/logbook](https://logbook.qrz.com/logbook)
 
-Wavelog also supports pulling "confirmations" out of QRZ.com since Version 2.6.0.
+Wavelog also supports pulling "confirmations" out of QRZ.com since Version 1.0
 
 ## Batch Down-/Uploading
 
