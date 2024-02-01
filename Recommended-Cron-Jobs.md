@@ -2,7 +2,7 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 
 ```bash
 # Update the Wavelog installation every day at midnight
-0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/wavelog.sh"
+0 0 * * * /bin/bash -c "<Full-Path-To-Bash-Script>/update_wavelog.sh"
 
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
 3 */6 * * * curl --silent https://<URL-To-Wavelog>/index.php/clublog/upload &>/dev/null
