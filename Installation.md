@@ -19,7 +19,7 @@ This page will guide you through the steps required to install Wavelog onto a Li
 # Installation
 ## 1. Prepare LAMP Stack
 
-Installing a suitable operating system, database server, and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either <a href="https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/" target="_blank">Debian</a> or <a href="https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/" target="_blank">Ubuntu LTS</a>.
+Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/) or [Ubuntu LTS](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/).
 
 
 Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
@@ -28,13 +28,15 @@ Once you have your LAMP stack installed, make sure that the required PHP modules
 sudo apt-get install php php-curl php-mysql php-mbstring php-xml php-zip
 ```
 
-You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
+If you use Apache2 as Webserver you maybe need aswell
 
-**Note 1**: If your Linux distribution only has module packages for older sub-versions, and you get an error using the command above, try using "7.0" as the version instead of a specific sub-version.
+```bash
+sudo apt install libapache2-mod-php
+```
 
-**Note 2**: Recent releases of Ubuntu - such as Ubuntu Server 20.04 LTS - no longer provide the php7.x-openssl package. In this case the OpenSSL functionality is compiled into the core PHP component already. You can confirm whether support is present after PHP installation using `php -i | grep -i openssl`. Look for `Native OpenSSL support => enabled` in the output.
+Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
 
-**Note 3**: If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See [this issue](https://github.com/wavelog/Wavelog/issues/1613). The basic change in the config is (remove the dollar sign):
+**Note**: If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See [this issue](https://github.com/wavelog/Wavelog/issues/1613). The basic change in the config is (remove the dollar sign):
 
 ```
  	# pass PHP scripts to FastCGI server
@@ -69,32 +71,33 @@ The following folders need to be writable by PHP:
 
 ⚠️ **Warning 1**: The following commands assume that you are using the Ubuntu/Debian default _www-data_ webserver group. You should verify this is the case - especially if you are using another distribution - and modify the commands below appropriately if it is something different.
 
-⚠️ **Warning 2**: Replace `/var/www/html` in the below commands with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
+⚠️ **Warning 2**: Replace `/var/www/html` in the below command with the appropriate directory if you cloned the Git repository somewhere else in the previous step!
 
 **⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Wavelog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
 
 First, set ownership using:
 ```bash
-sudo chown -R root:www-data /var/www/html/application/config/
-sudo chown -R root:www-data /var/www/html/application/logs/
-sudo chown -R root:www-data /var/www/html/assets/qslcard/
-sudo chown -R root:www-data /var/www/html/backup/
-sudo chown -R root:www-data /var/www/html/updates/
-sudo chown -R root:www-data /var/www/html/uploads/
-sudo chown -R root:www-data /var/www/html/images/eqsl_card_images/
-sudo chown -R root:www-data /var/www/html/assets/json/
+directory=/var/www/html
+sudo chown -R root:www-data $directory/application/config/
+sudo chown -R root:www-data $directory/application/logs/
+sudo chown -R root:www-data $directory/assets/qslcard/
+sudo chown -R root:www-data $directory/backup/
+sudo chown -R root:www-data $directory/updates/
+sudo chown -R root:www-data $directory/uploads/
+sudo chown -R root:www-data $directory/images/eqsl_card_images/
+sudo chown -R root:www-data $directory/assets/json/
 ```
 
 Then grant write permissions on these directories to the group:
 ```bash
-sudo chmod -R g+rw /var/www/html/application/config/
-sudo chmod -R g+rw /var/www/html/application/logs/
-sudo chmod -R g+rw /var/www/html/assets/qslcard/
-sudo chmod -R g+rw /var/www/html/backup/
-sudo chmod -R g+rw /var/www/html/updates/
-sudo chmod -R g+rw /var/www/html/uploads/
-sudo chmod -R g+rw /var/www/html/images/eqsl_card_images/
-sudo chmod -R g+rw /var/www/html/assets/json/
+sudo chmod -R g+rw $directory/application/config/
+sudo chmod -R g+rw $directory/application/logs/
+sudo chmod -R g+rw $directory/assets/qslcard/
+sudo chmod -R g+rw $directory/backup/
+sudo chmod -R g+rw $directory/updates/
+sudo chmod -R g+rw $directory/uploads/
+sudo chmod -R g+rw $directory/images/eqsl_card_images/
+sudo chmod -R g+rw $directory/assets/json/
 ```
 
 More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
@@ -111,13 +114,13 @@ Let's start by using the `mysql` command to connect as the _root_ user. If your 
 
 **Note**: The `mysql` tool has the same name in both the MySQL and MariaDB packages.
 
-Now issue the following command to create a database for Wavelog, replacing `db_name` with a name of your choice. Note this name down as you'll need it later for the Wavelog install wizard.
+Now issue the following command to create a database for Wavelog, replacing `db_name` with a name of your choice, e.g. `wavelog`. Note this name down as you'll need it later for the Wavelog install wizard.
 
 ```sql
 CREATE DATABASE db_name;
 ```
 
-Next, create a user and grant it privileges on the Wavelog database. Creating a new user is optional if you already have a valid non-root user on the MySQL/MariaDB server. Remember to again replace `db_name` with the name you chose previously for the database, `user1` with the name of the user to create and `password1` with a [real, strong password](https://www.lastpass.com/password-generator)! Keep the username and password safe as you'll need these for the Wavelog install wizard later.
+Next, create a user and grant it privileges on the Wavelog database. Creating a new user is optional if you already have a valid non-root user on the MySQL/MariaDB server. Remember to again replace `db_name` with the name you chose previously for the database, `user1` with the name of the user (e.g. `waveloguser`) to create and `password1` with a [real, strong password](https://www.lastpass.com/password-generator)! Keep the username and password safe as you'll need these for the Wavelog installer later.
 
 ```sql
 CREATE USER 'user1'@localhost IDENTIFIED BY 'password1';
@@ -125,71 +128,15 @@ GRANT ALL PRIVILEGES ON db_name.* TO 'user1'@'localhost';
 QUIT
 ```
 
-## 5. Run the Wavelog Install Wizard
+## 5. Run the Wavelog Installer
 
-You need to run the install wizard. At this point, please open `<url-to-wavelog>/install` and follow the guide.
-
-The directory field needs to be empty if you extracted or cloned Wavelog directly to the web server's root directory (e.g. /var/www/html). If you used a sub directory like /var/www/html/wavelog you need to set the realtive path /wavelog in the directory field.
-
-When you have completed the install wizard, do the following:
-
-* Log in with username m0abc and password demo
-* Create a new admin account (Admin Dropdown) and delete the demo account
-* Update Country Files (Admin Dropdown)
-* Create a station profile (Admin Dropdown) and set it as active
+You need to run the installer. At this point, please open `<url-to-wavelog>/install` and follow the guide.
 
 * If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Wavelog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
 # Post-Install Tasks
-## 1. Create a Bash Script to Update Wavelog using Git
 
-Create a bash file on the command line with `nano wavelog.sh`, or your preferred editor.
-
-Paste the following into the new file:
-
-```bash
-#!/bin/bash
-cd <Full-Path-To-Wavelog-Folder> && git pull
-
-# Uncomment the following lines if you need to restore owner and group after git pull completes
-# This assumes a Debian-style installation using the www-data group.
-# Change the group name if required for your distro.
-#chown -R root:www-data <Full-Path-To-Wavelog-Folder>/application/config/
-#chown -R root:www-data <Full-Path-To-Wavelog-Folder>/backup/
-#chown -R root:www-data <Full-Path-To-Wavelog-Folder>/updates/
-#chown -R root:www-data <Full-Path-To-Wavelog-Folder>/uploads/
-#chown -R root:www-data <Full-Path-To-Wavelog-Folder>/images/eqsl_card_images/
-```
-
-The full path should be an absolute path, relative to the root filesystem. Do not enter a relative path here.
-
-Allow the bash file to be executed:
-
-`chmod +x wavelog.sh`
-
-You can test it with `./wavelog.sh`
-
-## 2. Create Cron Jobs to Automate Wavelog Tasks
+## Create Cron Jobs to Automate Wavelog Tasks
 You can use cron jobs to automate some of the regular Wavelog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
 
-## 3. Set-up Callbook Integration
-
-Wavelog supports two amateur radio callbooks, these being QRZ and HamQTH both setups are similar and require you to edit the `application/config/config.php` file.
-
-Make sure your username and password is the password you use to login to either service.
-
-### QRZ
-
-```php
-$config['callbook'] = "qrz";
-$config['qrz_username'] = "";
-$config['qrz_password'] = "";
-```
-### HamQTH
-
-```php
-$config['callbook'] = "hamqth";
-$config['hamqth_username'] = "";
-$config['hamqth_password'] = "";
-```
-You can find more information on callbook integration at [https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup)
+# After your first login you have to set up some things in Wavelog. Just follow the warnings on the dashboard.
