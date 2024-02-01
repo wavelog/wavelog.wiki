@@ -57,6 +57,3 @@
 * [[Development-Notes]]
 * [[Legacy-Api-interface----Deprecated!]]
 * [License](https://github.com/wavelog/Wavelog/blob/master/LICENSE)
-
-### Future Development
-* [REST Hardware Interface](https://github.com/wavelog/Wavelog/wiki/Remote-Interfaces)
