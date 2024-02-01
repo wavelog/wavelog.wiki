@@ -1,4 +1,4 @@
-![](https://www.wavelog.co.uk/wp-content/uploads/2020/05/wavelog-api-page.png)
+<img width="1307" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/aaf91999-a2e9-4aba-9f34-d9cb3f16dde9">
 
 The Wavelog API allows you to interact with Wavelog via third-party tools, this might be radios, external logging applications or programs, you can generate two types of keys read-only or read/write depending on your requirements.
 
@@ -103,7 +103,7 @@ Returns the active profile stats that would show on the dashboard
 
 For this to work via V2 of Wavelog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
 
-[https://m0abc.wavelog.co.uk/index.php/api/statistics/clPutYourApiKeyHere](https://m0abc.wavelog.co.uk/index.php/api/statistics/clPutYourApiKeyHere)
+[https://your.wavelog.url/index.php/api/statistics/clPutYourApiKeyHere](https://your.wavelog.url/index.php/api/statistics/clPutYourApiKeyHere)
 
 ## API/station_info
 
@@ -130,8 +130,4 @@ station_active: null
 
 For this to work via V2 of Wavelog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
 
-[https://m0abc.wavelog.co.uk/index.php/api/station_info/clPutYourApiKeyHere](https://m0abc.wavelog.co.uk/index.php/api/station_info/clPutYourApiKeyHere)
-
-## Legacy XML Query API
-
-Wavelog does have an API which can query the database see its page for more information [Legacy XML API](https://github.com/wavelog/Wavelog/wiki/Api-interface)
+[https://your.wavelog.url/index.php/api/station_info/clPutYourApiKeyHere](https://your.wavelog.url/index.php/api/station_info/clPutYourApiKeyHere)
