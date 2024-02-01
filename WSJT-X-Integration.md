@@ -11,8 +11,8 @@ You have a variety of options for integrating WSJT-X with Wavelog and these are 
 ## Manual Integration
 At the most basic level of integration, you can grab the ADIF file and upload it into Wavelog manually from the "ADIF Import/Export" page.
 
-## Wavelog Aurora
-Our new application, Wavelog Aurora, is now available for use. It provides a user-friendly Windows interface that enables seamless communication between WSJT-X and JTDX applications with Wavelog. Check out [https://aurora.wavelog.org](https://aurora.wavelog.org) to learn more.
+## Wavelog Gate
+Our new application, Wavelog Gate, is now available for use. It provides a user-friendly Windows interface that enables seamless communication between WSJT-X and JTDX applications with Wavelog. Check out [https://github.com/wavelog/WaveLogGate](https://github.com/wavelog/WaveLogGate) to learn more.
 
 ## WSJT-X improved plus versions by DG2YCB
 There is a WSJT-X improved version available that is compiled by DG2YCB (part of the WSJT-X dev team) and contains a patch by DF2ET aka @phl0 that integrates Wavelog logging into the WSJT-X program directly. Be sure to enter only the base URL into the config (i.e. omit trailing slashes or further path specifications like index.php/api/qso). 
