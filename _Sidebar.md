@@ -55,5 +55,4 @@
 
 ## Developer Information
 * [[Development-Notes]]
-* [[Legacy-Api-interface----Deprecated!]]
 * [License](https://github.com/wavelog/Wavelog/blob/master/LICENSE)
