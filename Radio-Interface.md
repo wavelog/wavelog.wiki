@@ -18,6 +18,7 @@ Another tool is [WavelogGate](https://github.com/wavelog/WaveLogGate) created by
 
 ## Select the Radio in the QSO Panel
 
-![Radio Dropdown](image_from_wavelog_missing)
+<img width="1356" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/ff16adf8-e567-4a07-86bc-d3fc24fe99de">
+
 
 After configuring the Radio, you need to select what you'd like to use for QSOs, to do this go to the QSO area, then the **Station** tab, then find **Radio** this is a drop-down select menu, select the correct radio then Log a QSO, this option will be set as a cookie and will be remembered in till you unselect it or the cookie expires.
