@@ -70,4 +70,3 @@ Hosting options are available at a small cost where LAMP administration and Wave
 
 ## FAQ (Frequently Asked Questions)
 * [ADIF file can't be imported](ADIF-file-can't-be-imported)
-* [error-Table-'wavelog.options'-doesn't-exist](error-Table-'wavelog.options'-doesn't-exist)
