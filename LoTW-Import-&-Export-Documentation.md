@@ -1,6 +1,7 @@
 Wavelog allows full interaction with the ARRL Logbook of the World system, both for uploading and downloading of QSOs, this is accessed via _**Admin -> LoTW**_ via the main menu and you will see something similar to the screenshot below.
 
-![Lotw Main Screen](https://www.wavelog.co.uk/wp-content/uploads/2020/09/LOTW-Main-Screen.png)
+<img width="1346" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/6fbbb426-ecef-4fd7-a3df-70e1b28cc5c4">
+
 
 If you haven't uploaded any certificates you will get a notification to upload once this is done you will get a table with some basic fields
 
@@ -50,7 +51,3 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 ### Canada 
 
 * Canadian Provinces is now supported, make sure you select your province via the state drop-down in the Station Location area.
-
-## Currently not supported station location fields
-
-* Parks on the Air
