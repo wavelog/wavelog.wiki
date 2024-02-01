@@ -12,7 +12,7 @@ When you select **Upload QSOs** you will be presented a list of QSOs that haven'
 If you're having problems uploading, you can enable debugging inside Wavelog by turning it on in `/application/config/config.php` and then checking the log files within `/application/logs`.
 
 ## Importing
-![Import Screen Shot](https://www.wavelog.co.uk/wp-content/uploads/2020/02/wavelog_eqsl.png)
+Go to the Usermenu at the right, and navigate to eQSL.
 
 The import-functionality can work in two different ways:
 
@@ -21,8 +21,6 @@ The import-functionality can work in two different ways:
 
 ## View Digital Cards
 One of the biggest things we heard from users was that eQSLs interface was old and dated and all they really wanted todo was quickly see the card reply, this is why when you click on the received arrow in the logbook area it will download the card and cache it locally on your server.
-
-![Animation of how the Wavelog eQSL card viewer works](https://www.wavelog.co.uk/wp-content/uploads/2020/02/wavelog_eqsl_card_view.gif)
 
 ## Tools
 
