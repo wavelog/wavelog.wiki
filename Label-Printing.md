@@ -23,12 +23,14 @@ Printing with a label-printer is sometimes tricky. there are a few things that s
 
 1. Go to Labels at User-Menu and click "Create Paper-Type". The following dialog will pop-up. Fill it as shown:
 
-![Screenshot of create-paper](https://github.com/wavelog/Wavelog/assets/1410708/f7c5c647-723e-4553-9d1a-b42550edc4cc)
+<img width="1308" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/a55d2b8d-f9c7-417a-9d4d-240f7b38a776">
+
 
 2.) Now save that, and Click on "Create Label-Type". Fill in the values as given and select the previous created Paper-Type at Paper-Type
 You'll recognize, that width <-> length are swapped. That's because the Brother-printer sometimes wants portrait-mode instead of landscape-mode. Otherwise it wont print.
 
-![Screenshot of create-label](https://github.com/wavelog/Wavelog/assets/1410708/71345685-c587-4217-b736-157b3f59c698)
+<img width="1312" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/efb92f16-cb9c-4d8e-8d8e-d507b9906e83">
+
 
 3.) Save that also. If there are now QSOs for label-printing in the Queue (The QSO has to be marked as "Requested") you can select the label, by ticking the checkbox next to it and print the labels (at the bottom of the label-page)
 There's one more thing: Use your systems printing dialog. Browsers tend to ignore landscape/portrait-settings of the generated PDF.
