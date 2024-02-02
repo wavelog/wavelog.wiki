@@ -4,6 +4,11 @@
 
 A migration from Cloudlog to Wavelog is easily possible if your existing Cloudlog installation is version 2.6.3 or earlier. You don't have to do any database changes!
 
+**HINT:**  
+After the migration you should clear your browser cache or do a hard reload in your browser:  
+Windows: `Ctrl + F5`
+Mac:     `Cmd + Shift + R`
+
 &nbsp;
 
 ### If you installed Cloudlog with `git clone`
