@@ -1,4 +1,6 @@
-![Dashboard](https://www.wavelog.co.uk/wp-content/uploads/2019/07/wavelog-dashboard.png)
+
+<img width="1328" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/d1ff14aa-90ea-4b9d-800e-57dc4d49389b">
+
 
 The Dashboard is the page after login, as well as the standard top bar menu and map it gives a list of the most recently made QSOs in the logbook, and some high level statistics on QSOs, Countries worked, and QSL cards. The map only shows contacts made in the last 7 days, on the logbook page it shows the contacts listed on that page.
 
