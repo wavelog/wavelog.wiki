@@ -22,10 +22,10 @@ This page will guide you through the steps required to install Wavelog onto a Li
 Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/) or [Ubuntu LTS](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/).
 
 
-Once you have your LAMP stack installed, make sure that the required PHP modules are available as not all will be installed by default:
+**Once you have your LAMP stack installed**, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```bash
-sudo apt-get install php php-curl php-mysql php-mbstring php-xml php-zip
+sudo apt-get install php-curl php-mysql php-mbstring php-xml php-zip
 ```
 
 If you use Apache2 as Webserver you maybe need aswell
