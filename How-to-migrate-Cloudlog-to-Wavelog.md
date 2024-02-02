@@ -47,7 +47,7 @@ If your Cloudlog instance is installed by a bare ZIP File or you using a hosted 
 
 **Remember to do a Backup of the Cloudlog folder and the database!!**
 
-1. Download the latest release of Wavelog as ZIP File and unpack it.
+1. Download the latest release of Wavelog as ZIP File and unzip it.
 
 	https://github.com/wavelog/wavelog/releases
 
@@ -60,6 +60,7 @@ If your Cloudlog instance is installed by a bare ZIP File or you using a hosted 
 	- Folder: `assets/qslcard/`
 	- **IF EXIST:**
 		- File: `assets/js/sections/custom.js`
-3. Now replace these files and folders in the newly downloaded Wavelog data. You just can replace them **except cloudlog.php**. This file you need to rename to **wavelog.php**.
+3. Now copy these files and folders in the newly downloaded Wavelog data. You just can replace them **except cloudlog.php**. This file you need to rename to **wavelog.php**.  
+Another way would be to just log in with (S)FTP and upload the Wavelog folder and accept "Overwrite?"-Messages. But don't forget to rename the cloudlog.php file to wavelog.php.
 4. If this is done you can replace the complete **Cloudlog folder** with the prepared **Wavelog folder**.
 5. Now reload the webpage. You should now see Wavelog running.
