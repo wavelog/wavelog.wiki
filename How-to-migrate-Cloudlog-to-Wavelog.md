@@ -56,10 +56,10 @@ If your Cloudlog instance is installed by a bare ZIP File or you using a hosted 
 	- File: `application/config/database.php`
 	- File: `application/config/cloudlog.php`
 	- Folder: `uploads/`
-	- Folder: `/images/eqsl_card_images/`
-	- Folder: `/assets/qslcard/`
+	- Folder: `images/eqsl_card_images/`
+	- Folder: `assets/qslcard/`
 	- **IF EXIST:**
-		- File: `/assets/js/sections/custom.js`
+		- File: `assets/js/sections/custom.js`
 3. Now replace these files and folders in the newly downloaded Wavelog data. You just can replace them **except cloudlog.php**. This file you need to rename to **wavelog.php**.
 4. If this is done you can replace the complete **Cloudlog folder** with the prepared **Wavelog folder**.
 5. Now reload the webpage. You should now see Wavelog running.
