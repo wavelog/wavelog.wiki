@@ -1,7 +1,7 @@
 In this section you would find some statistics about different award-programmes like:
 
 * [[DXCC]]
-* [[WAB]] (_Now under_ [[SIG]])
+* [[SIG]]
 * [[SOTA]]
 * [[CQ]]
 * [[DOK]]
