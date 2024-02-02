@@ -25,7 +25,7 @@ Installing a suitable operating system, database server and web server are tasks
 **Once you have your LAMP stack installed**, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```bash
-sudo apt-get install php-curl php-mysql php-mbstring php-xml php-zip
+sudo apt install php-curl php-mysql php-mbstring php-xml php-zip
 ```
 
 If you use Apache2 as Webserver you maybe need aswell
