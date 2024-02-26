@@ -31,6 +31,8 @@
 * [[Global Options]]
     * [[Version Info]]
 * [[Debug]]
+    * [[Centralized Userdata]]
+* [[Maintenance Mode]]
 
 ## User Options
 * [[API]]
