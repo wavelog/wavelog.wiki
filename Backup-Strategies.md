@@ -37,9 +37,10 @@ dbpassword = [password for the above user]
 From this moment on the Database will be dumped every night (or whatever you set at `/etc/backupninja.conf`) into `/var/backups/mysql`. That DB-Backup will be consistent in itself. The DB may NOT be consistent to Userfiles like Images, if a user uploads QSL-Images during the backup. 
 
 #### Duplicity
-Putting duplicity on top to backup the Files (including the QLS-Images/eQSL-Images/DB-Dump and more) to any Service you like and duplicity supports is a good idea.
+Putting duplicity on top to backup the Files (including the QLS-Images/eQSL-Images/DB-Dump and more) to any Service you like (and duplicity supports) is a good idea. you can also use rsync for that
 
-todo: Short-Tutorial for duplicityand triggering backupninja from duplicity
+todo: Short-Tutorial for duplicity and triggering backupninja from duplicity
+todo: Recovery
 
 ##### Conclusio:
 
