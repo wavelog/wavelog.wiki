@@ -1,6 +1,6 @@
 Clicking the QSO drop-down menu provides two options, Live QSO and Post QSO. Using the Live QSO option has a real-time up to the second clock and can also use information from the CAT interface to populate fields such as the frequency. Post QSO should be used to log contacts that don't need those fields mentioned above to be populated automatically.
 
-![QSO Entry Area](https://www.wavelog.co.uk/wp-content/uploads/2020/10/screencapture-logbooks-xxxxxx-xxxxxx-index-php-qso-2020-12-06-21_09_45.png)
+![QSO Entry Area](https://github.com/wavelog/wavelog/assets/13950650/ec16d111-6708-4368-b024-b0b8a9ba3bd8)
 
 After a callsign is entered, and the next field is selected, Wavelog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
 
@@ -12,9 +12,7 @@ While post-logging a QSO there is a shortcut for entering date and time: You can
 
 Wavelog expects frequencies to be entered in Hz so 144.300MHz should be entered as 144300000 without a decimal point. 14.200MHz should be entered as 14200000.
 
-
-<img align="left" width="450" src="https://www.wavelog.co.uk/wp-content/uploads/2020/10/screencapture-logbooks-xxxxxx-xxxxxx-index-php-qso-2020-12-06-21_09_21-e1607289204613.png)">
-
+<img align="left" src="https://github.com/wavelog/wavelog/assets/13950650/b74b1e7a-014a-4f53-abe2-35d33265e89d">
 
 ### Satellite tab
 
