@@ -1,5 +1,8 @@
 > This feature is still in beta and subject to change and quirks read this page and check the discussions and issues regularly.
 
+![Image of Contest Logging Screen](https://github.com/wavelog/wavelog/assets/13950650/5a42456f-fb89-4a8c-a089-8573d116db4a)
+
+
 ## Exchange Types
 
 * None - This is for running QSOs without an exchange. Perhaps a DXPedition?
