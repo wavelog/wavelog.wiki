@@ -1,6 +1,6 @@
 The image below shows the main Logbook page as seen by the user that has logged in. 
 
-![Wavelog Logbook Display](https://www.wavelog.co.uk/wp-content/uploads/2020/05/wavelog-logbook.png)
+![Wavelog Logbook Display](https://github.com/wavelog/wavelog/assets/13950650/e3f064f0-33bf-46f8-8534-61b9331d2d77)
 
 Menu options can be seen along the top, with a search window used to find callsigns that are already in the log. 
 
@@ -8,4 +8,4 @@ The map window provides a graphical representation of of contacts listed on that
 
 The next image shows the Logbook page as it looks to a user that is not logged in.
 
-![Wavelog Logbook Display](https://www.wavelog.co.uk/wp-content/uploads/2020/05/cloudbook-logbook-logged-out.png)
+![Wavelog Logbook Display](https://github.com/wavelog/wavelog/assets/13950650/63330815-c2a6-4ffc-9089-9f899263f546)
