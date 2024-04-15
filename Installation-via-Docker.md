@@ -86,7 +86,7 @@ docker-compose.yaml
 version: '3'
 services:
   wavelog-db:
-    image: mariadb:10
+    image: mariadb:11.3
     container_name: wavelog-db
     environment:
       MARIADB_RANDOM_ROOT_PASSWORD: yes
