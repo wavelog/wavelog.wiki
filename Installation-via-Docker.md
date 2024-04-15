@@ -13,12 +13,12 @@ You can find the latest master-Image at "Packages".
 6. Enjoy using Wavelog
 
 ### Updating
-1.) Stop your Stack/Container
-2.) Repull the image (e.g. `docker pull ghcr.io/wavelog/wavelog:latest`)
-3.) Start it (`docker-compose up -d`)
+1. Stop your Stack/Container
+2. Repull the image (e.g. `docker pull ghcr.io/wavelog/wavelog:latest`)
+3. Start it (`docker-compose up -d`)
 
 ### Tweaking config.php for qrz-access
-1.) Edit the config.php (located in the volume `wavelog-config`)
+1. Edit the config.php (located in the volume `wavelog-config`)
 
 ### On-Top-Informations
 ## Default cronjobs
