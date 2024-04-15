@@ -4,6 +4,7 @@
     * [Raspberry Pi with Diet Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [[Recommended Cron Jobs]]
 * [Installation on Windows server](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
+* [Installation via Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
 * [Updating Wavelog](https://github.com/wavelog/Wavelog/wiki/Updating)
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
