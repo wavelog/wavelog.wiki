@@ -13,6 +13,8 @@ Hosting options are available at a small cost where LAMP administration and Wave
     * [Installation on a Raspberry Pi with Diet Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [Installation on a FreeBSD Server](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
     * [Installation on an OpenBSD Server](https://github.com/wavelog/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
+    * [Installation via Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
+
 * [Updating](https://github.com/wavelog/Wavelog/wiki/Updating)
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * **Configuration**
