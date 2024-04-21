@@ -119,7 +119,7 @@ After successfully migrating your Cloudlog Installation to Wavelog, you should c
    Windows: `Ctrl + F5`  
    Mac: `Cmd + Shift + R`
 
-* Check your current configuration `application/config/config.php` and compare it against the sample config `application/config/config.sample.php`. You should make sure that your current configuration contains the same stuff as the sample config.
+* Check your current configuration `application/config/config.php` and compare it against the sample config `application/config/config.sample.php`. You should make sure that your current configuration contains the same stuff as the sample config. For example you want to set `$config['app_name']` to "Wavelog".
 
 * Make sure all folders and files have the correct ownership for the web server:
 
