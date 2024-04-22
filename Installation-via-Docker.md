@@ -17,6 +17,8 @@ You can find the latest master-Image at "Packages".
 2. Repull the image (e.g. `docker pull ghcr.io/wavelog/wavelog:latest`)
 3. Start it (`docker-compose up -d`)
 
+Did you know? Adding [Watchtower](https://containrrr.dev/watchtower/) to your stack keeps wavelog up2date 
+
 ### Tweaking config.php for qrz-access
 1. Edit the config.php (located in the volume `wavelog-config`)
 
