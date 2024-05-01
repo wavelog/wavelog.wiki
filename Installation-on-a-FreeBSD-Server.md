@@ -10,10 +10,11 @@ This page will guide you through the steps required to install Wavelog onto a Fr
   * php-curl
   * php-filter
   * php-mbstring
-  * php-mysql
+  * php-mysqli
   * php-session
   * php-simplexml
   * php-xml
+  * php-zip
   * php-zlib
 
 # Installation
@@ -24,7 +25,7 @@ Installing FreeBSD, database server and web server are tasks that are outside th
 Once you have your server stack installed, make sure that the required PHP modules are available as not all will be installed by default. Example of installing PHP81 and required modules:
 
 ```bash
-pkg install php81 php81-ctype php81-curl php81-mysqli php81-mbstring php81-session php81-xml
+pkg install php81 php81-ctype php81-curl php81-filter php81-mbstring php81-mysqli php81-session php81-simplexml php81-xml php81-zip php81-zlib
 ```
 
 You should replace the version number in the above command using the highest version number provided by your distribution and matching the installed version of PHP. Use ```php -v``` to check the installed version. 
