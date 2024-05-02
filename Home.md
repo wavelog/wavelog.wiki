@@ -1,4 +1,4 @@
-# Welcome to the Wavelog wiki!
+# Welcome to the Wavelog Wiki!
 
 ## User Guide
 
