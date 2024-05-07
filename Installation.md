@@ -134,7 +134,7 @@ QUIT
 
 You need to run the installer. At this point, please open `<url-to-wavelog>/install` and follow the guide.
 
-* If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Wavelog>/index.php/lotw/load_users`. This is the initial run, but we'll run this every week from cron momentarily.
+* If you want to know if the person you're working uses LoTW, run: `https://<URL-To-Wavelog>/index.php/update/lotw_users`. This is the initial run, but we'll run this every week from cron momentarily.
 
 # Post-Install Tasks
 
