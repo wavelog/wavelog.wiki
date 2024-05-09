@@ -9,4 +9,5 @@ You can then search the following:
 * SOTA
 * US State
 * WWFF
+* LoTW user
 
