@@ -82,11 +82,10 @@ First, set ownership using:
 directory=/var/www/html
 sudo chown -R root:www-data $directory/application/config/
 sudo chown -R root:www-data $directory/application/logs/
-sudo chown -R root:www-data $directory/assets/qslcard/
 sudo chown -R root:www-data $directory/backup/
 sudo chown -R root:www-data $directory/updates/
 sudo chown -R root:www-data $directory/uploads/
-sudo chown -R root:www-data $directory/images/eqsl_card_images/
+sudo chown -R root:www-data $directory/userdata/
 sudo chown -R root:www-data $directory/assets/json/
 ```
 
@@ -94,11 +93,10 @@ Then grant write permissions on these directories to the group:
 ```bash
 sudo chmod -R g+rw $directory/application/config/
 sudo chmod -R g+rw $directory/application/logs/
-sudo chmod -R g+rw $directory/assets/qslcard/
 sudo chmod -R g+rw $directory/backup/
 sudo chmod -R g+rw $directory/updates/
 sudo chmod -R g+rw $directory/uploads/
-sudo chmod -R g+rw $directory/images/eqsl_card_images/
+sudo chmod -R g+rw $directory/userdata/
 sudo chmod -R g+rw $directory/assets/json/
 ```
 
