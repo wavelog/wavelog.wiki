@@ -11,7 +11,7 @@ The configuration file `application/config/wavelog.php` is used for setting any 
 * `$config['qso_auto_qth']` - Setting this to TRUE allows the QTH locator to be pre-filled based on the person's location when creating new QSO. OSM's Nominatim API is being used for that purpose
 
 ## Remove `index.php` from your URL
-To get rid of the `index.php` in your URL (using Apache with mod_rewrite) you have to rename the example file `.htaccess.sample` to `.htaccess` in the root directory of your server. 
+To get rid of the `index.php` in your URL (using Apache with mod_rewrite) you have to rename the example file `htaccess.sample` to `.htaccess` in the root directory of your server. 
 You also have to change one line in the configuration file `application/config/config.php` to `$config['index_page'] = '';`
 
 | URL | Config | Example URL |
