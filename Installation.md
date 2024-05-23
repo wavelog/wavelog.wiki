@@ -137,6 +137,6 @@ You need to run the installer. At this point, please open `<url-to-wavelog>/inst
 # Post-Install Tasks
 
 ## Create Cron Jobs to Automate Wavelog Tasks
-You can use cron jobs to automate some of the regular Wavelog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
+You can use cron jobs to automate some of the regular Wavelog maintenance tasks. See [[Recommended Cron Jobs and Cronmanager]] for instructions.
 
 After your first login you have to set up some things in Wavelog. Just follow the warnings on the dashboard.
