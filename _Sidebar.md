@@ -2,7 +2,7 @@
 ## Installation
 * [Installation on Linux server](https://github.com/wavelog/Wavelog/wiki/Installation)
     * [Raspberry Pi with Diet Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
-    * [[Recommended Cron Jobs]]
+    * [[Recommended Cron Jobs and Cronmanager]]
 * [Installation on Windows server](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Installation via Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
 * [Updating Wavelog](https://github.com/wavelog/Wavelog/wiki/Updating)
