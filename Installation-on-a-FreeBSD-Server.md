@@ -150,7 +150,7 @@ Allow the shell script file to be executed:
 You can test it with `./wavelog.sh`
 
 ## 2. Create Cron Jobs to Automate Wavelog Tasks
-You can use cron jobs to automate some of the regular Wavelog maintenance tasks. See [[Recommended Cron Jobs]] for instructions.
+You can use cron jobs to automate some of the regular Wavelog maintenance tasks. See [[Recommended Cron Jobs and Cronmanager]] for instructions.
 
 ## 3. Set-up Callbook Integration
 
