@@ -19,7 +19,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * **Configuration**
     * [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
-    * [[Recommended Cron Jobs]]
+    * [[Recommended Cron Jobs and Cronmanager]]
 * **Administration**
     * [[Authentication]]
     * [[Clublog Upload]]
