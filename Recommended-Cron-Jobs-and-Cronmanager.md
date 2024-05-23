@@ -2,7 +2,7 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 
 ### Using the Cron Manager
 
-Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu in the submenu 'Cron Manager'. 
+Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu in the submenu 'Cron Manager'. The Cronmanager needs at least PHP Version 8.1 to work. 
 
 To make the Cron Manager working you need to set up one real cronjob which is running every minute:
 
@@ -12,7 +12,7 @@ To make the Cron Manager working you need to set up one real cronjob which is ru
 
 ```
 
-After setting up this master cronjob you have to wait at least one minute before you see more details in the Cron Manager. Now you can edit the interval of the job using the common cron format ([more Info here](https://en.wikipedia.org/wiki/Cron)) or disable/enable jobs with just one click.  
+After setting up this master cronjob you have to wait at least one minute before you see more details in the Cron Manager. Reload the page after waiting 60 seconds. Now you can edit the interval of the job using the common cron format ([more Info here](https://en.wikipedia.org/wiki/Cron)) or disable/enable jobs with just one click.  
 IMPORTANT: Currently it's not supported to add/remove jobs directly in the WebUI.
 
 ### Manual Cronjobs
