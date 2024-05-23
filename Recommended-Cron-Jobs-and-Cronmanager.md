@@ -1,4 +1,23 @@
-Some Wavelog tasks are best performed on a regular schedule to keep things running smoothly. To avoid having an administrator do these tasks repeatedly you can set up cron jobs to do so automatically. Here is a recommended set of cron jobs to get started:
+Some Wavelog tasks are best performed on a regular schedule to keep things running smoothly. To avoid having an administrator do these tasks repeatedly you can set up cron jobs to do so automatically. There are two ways to set up these recurring jobs.
+
+### Using the Cron Manager
+
+Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu in the submenu 'Cron Manager'. 
+
+To make the Cron Manager working you need to set up one real cronjob which is running every minute:
+
+```bash
+# Wavelog Master Cron
+* * * * * curl --silent https://<URL-To-Wavelog>/index.php/cron/run &>/dev/null
+
+```
+
+After setting up this master cronjob you have to wait at least one minute before you see more details in the Cron Manager. Now you can edit the interval of the job using the common cron format ([more Info here](https://en.wikipedia.org/wiki/Cron)) or disable/enable jobs with just one click.  
+IMPORTANT: Currently it's not supported to add/remove jobs directly in the WebUI.
+
+### Manual Cronjobs
+
+If you don't want to use the Cron Manager you can use regular server cronjobs like the following recommended cronjobs.
 
 ```bash
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
@@ -9,9 +28,9 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
 6 */6 * * * curl --silent https://<URL-To-Wavelog>/index.php/qrz/upload &>/dev/null
+
 # Download QSOs from QRZ Logbook (ignore cron job if this integration is not required)
 18 */6 * * * curl --silent https://<URL-To-Wavelog>/index.php/qrz/download &>/dev/null
-
 
 # Upload QSOs to HRD Logbook (ignore cron job if this integration is not required)
 12 */6 * * * curl --silent https://<URL-To-Wavelog>/index.php/hrdlog/upload &>/dev/null
@@ -37,13 +56,7 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 
 # Update POTA File for autocomplete
 @monthly curl --silent https://<URL-To-Wavelog>/index.php/update/update_pota &>/dev/null
-```
 
-These jobs complete the following tasks for Wavelog:
-* Update Wavelog at midnight every day.
-* Sync to Club Log, QRZ and HRDLog every 6 hours (you could reduce this amount of time, but this function is not using Club Log's realtime API, so keep it sensible)
-* Update the Logbook of the World (LoTW) active users data every week.
-* Update the Club Log SCP file.
-* Update the DOK File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
-* Update the SOTA File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
-* Update the WWFF File for autocomplete. It is not recommended to run this too often, as it is not updated very often.
+# Update DXCC entities every two months
+20 0 1 */2 * curl --silent https://<URL-To-Wavelog>/index.php/update/dxcc &>/dev/null
+```
