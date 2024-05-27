@@ -17,6 +17,7 @@
 * [[Logging]]
     * [[Contesting]]
     * [[QSO details]]
+    * [[SimpleFLE]]
 * [[Notes]]
 * [[Analytics]]
 * [[Awards]]
