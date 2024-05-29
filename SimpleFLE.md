@@ -6,6 +6,10 @@ SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs w
    - [Change band and/or mode](#change-band-andor-mode)
    - [Change date](#change-date)
    - [Add a QSO](#add-a-qso)
+      - [Time](#time)
+      - [Callsign](#callsign)
+      - [RST](#rst)
+      - [Reference (SOTA, POTA, IOTA, WWFF)](#reference)
 
 Due the fact, that the syntax of SimpleFLE is slightly different to the origin FLE, we created this Wiki to give an detailled explaination how things work here. 
 
@@ -44,7 +48,8 @@ This is the place where you enter your QSOs. The syntax is based on lines and 's
 _Line Operator_ are used to change band, mode or date. All following QSOs will have this values.
 
 #### Change band and/or mode
-All modes which are implemented in your Wavelog Instance are supported.
+All modes which are implemented in your Wavelog Instance are supported.  
+**SEGMENTS:** `BAND/FREQ  |  MODE`
 
 ```
 20m ssb
@@ -75,14 +80,50 @@ date 2024-05-21
 ```
 
 ### Add a QSO
+Adding QSOs is quite simple. Just type at least the required segments and add information accordingly.  
+  
+**REQUIRED SEGMENTS:** `TIME  |  CALLSIGN   ...`  
+**OPTIONAL SEGMENTS:** `...   |  RST(s) |  RST(r) |  REFERENCE`
 
+#### Time
+In the first line you need to start with a full time `HHMM`, written without `:` (UTC).
+```
+1734 4W7EST
+```
+In all following lines you just need to type in the change value.
+```
+1734 4W7EST
+5 HB9HIL         -> QSO was at 17:35 UTC
+1800 DJ7NT       -> QSO was at 18:00 UTC
+13 DF2ET         -> QSO was at 18:13 UTC
+```
 
+#### Callsign
+The callsign always needs to be the second segment after the QSO time. It can be with or without Pre- and/or Suffixes.
+```
+1703 LA8AJA/P
+8 HB0/F4ANS
+23 DL/4W7EST/M
+```
 
+#### RST
 
+The signal report is divided into two segments. `RST(s)` and `RST(r)` (in this order). Both are optional! 
 
+```
+40m lsb
+1337 DJ7NT        -> No RST. SFLE will use default RST for the used mode. E.g. 59 for SSB, 599 for CW and 0db for FT8
 
+ft8
+42 DF2ET -4 -12   -> Because we defined the mode as FT8, the reports are -4dB (sent) and -12dB (rcvd)
 
+20 usb
+1423 LA8AJA 43    -> If only one RST is given, this will be used as the **sent** RST. In this case: RST(s) 43, RST(r) 59
+1554 HB9HJQ 7 3   -> You gave both RST but each just one digit. This will be used as Signal of the RST. Here: RST(s) 57, RST(r) 53
+```
 
+#### Reference
+The reference for SOTA, IOTA, POTA and WWFF are recognized ... to be continued
 
 *** 
 
