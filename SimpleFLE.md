@@ -1,8 +1,8 @@
-SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs with a minimum of text and effort. Originally designed by [DF3CB](https://df3cb.com/fle/), it is a great way to log QSOs you've already made. SimpleFLE is not meant to be a "live" logging feature, but if you were outside in the nature and wrote down your QSOs on a sheet of paper, it is much faster to use SimpleFLE to log these QSOs in Wavelog. 
+SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs with a minimum of text and effort. Originally designed by [DF3CB](https://df3cb.com/fle/), it is a great way to log QSOs you've already made. SimpleFLE is not meant to be a "live" logging feature, but if you were outside in nature and wrote down your QSOs on a sheet of paper, it is much faster to use SimpleFLE to log these QSOs in Wavelog.
 
 - [QSO Table](#the-qso-table)  
 - [Basic Configuration](#basic-configuration)  
-- [Textare and Syntax](#textarea-and-syntax)
+- [Textarea and Syntax](#textarea-and-syntax)
    - [Change band and/or mode](#change-band-andor-mode)
    - [Change date](#change-date)
    - [Add a QSO](#add-a-qso)
@@ -11,12 +11,12 @@ SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs w
       - [RST](#rst)
       - [Reference (SOTA, POTA, IOTA, WWFF)](#reference)
 
-Due the fact, that the syntax of SimpleFLE is slightly different to the origin FLE, we created this Wiki to give an detailled explaination how things work here. 
+Due to the fact that the syntax of SimpleFLE is slightly different from the original FLE, we created this Wiki to give a detailed explanation of how things work here.
 
 ## The QSO Table
 <img width="800" alt="QSO Table" src="https://github.com/wavelog/wavelog/assets/80885850/9a6349b2-2401-4d66-8f47-7396126449dc">
 
-Entered QSOs will be shown here. Double check all callsigns and other data before saving it to Wavelog!
+Entered QSOs will be shown here. Double-check all callsigns and other data before saving it to Wavelog!
 
 ***
 
@@ -24,7 +24,7 @@ Entered QSOs will be shown here. Double check all callsigns and other data befor
 
 <img width="650" alt="Basic SimpleFLE Configuration" src="https://github.com/wavelog/wavelog/assets/80885850/28dfe168-1f12-461c-94ca-ee4b084c4bd5">
 
-In the upper left area you define some basic information for the following QSOs. 
+In the upper left area, you define some basic information for the following QSOs.
 
 - QSO date  
   You can define a QSO date here if you didn't make the QSOs today. If no date is set, SFLE will use today's date.  
@@ -33,7 +33,7 @@ In the upper left area you define some basic information for the following QSOs.
   Define a station location for the QSOs you've made.  
 
 - Operator  
-  Usually the Operator Callsign is the Callsign of the logged in user. Remember that the operator is just the basic call without any pre- or suffixes. It just describes "who" did the QSOs. The used callsign during the QSO is defined in the station location (with pre-/suffixes)
+  Usually, the Operator Callsign is the callsign of the logged-in user. Remember that the operator is just the basic call without any pre- or suffixes. It just describes "who" did the QSOs. The used callsign during the QSO is defined in the station location (with pre-/suffixes).
 
 ***
 
@@ -45,7 +45,7 @@ This is the place where you enter your QSOs. The syntax is based on lines and 's
 
 ### Line Operator
 
-_Line Operator_ are used to change band, mode or date. All following QSOs will have this values.
+_Line Operators_ are used to change the band, mode, or date. All following QSOs will have these values.
 
 #### Change band and/or mode
 All modes which are implemented in your Wavelog Instance are supported.  
@@ -66,8 +66,7 @@ To change the frequency, use MHz and a dot as the decimal sign.
 
 #### Change date
 
-
-Add a date to the last date that was set. One day for each `+` sign.
+Add a day to the last date that was set. One day for each `+` sign.
 ```
 day +
 day ++
@@ -86,11 +85,14 @@ Adding QSOs is quite simple. Just type at least the required segments and add in
 **OPTIONAL SEGMENTS:** `...   |  RST(s) |  RST(r) |  REFERENCE`
 
 #### Time
-In the first line you need to start with a full time `HHMM`, written without `:` (UTC).
+In the first line, you need to start with a full time `HHMM`, written without `:` (UTC).
+
 ```
 1734 4W7EST
 ```
-In all following lines you just need to type in the change value.
+
+In all following lines, you just need to type in the change value.
+
 ```
 1734 4W7EST
 5 HB9HIL         -> QSO was at 17:35 UTC
@@ -99,7 +101,8 @@ In all following lines you just need to type in the change value.
 ```
 
 #### Callsign
-The callsign always needs to be the second segment after the QSO time. It can be with or without Pre- and/or Suffixes. The callsign can be upper or lower case. 
+The callsign always needs to be the second segment after the QSO time. It can be with or without pre- and/or suffixes. The callsign can be upper or lower case. 
+
 ```
 1703 LA8AJA/P
 8 hb0/f4ans
@@ -108,7 +111,7 @@ The callsign always needs to be the second segment after the QSO time. It can be
 
 #### RST
 
-The signal report is divided into two segments. `RST(s)` and `RST(r)` (in this order). Both are optional! 
+The signal report is divided into two segments: `RST(s)` and `RST(r)` (in this order). Both are optional! 
 
 ```
 40m lsb
@@ -123,28 +126,30 @@ ft8
 ```
 
 #### Reference
-The reference for SOTA, IOTA, POTA and WWFF are recognized by SimpleFLE fully automatic
+The reference for SOTA, IOTA, POTA, and WWFF is recognized by SimpleFLE fully automatically.
+
 ```
 10m cw
 0732 hb9/la8aja hbff-0499     ->  07:32 UTC - LA8AJA - RST defaults - WWFF Ref: HBFF-0499
 3 dj7nt de-0034               ->  07:33 UTC - DJ7NT - RST defaults - POTA Ref: DE-0034
 ```
-The reference type is indicated in the QSO table by the first letter of the ref. type.  
+The reference type is indicated in the QSO table by the first letter of the reference type.  
 <img width="135" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/02a689e6-e574-4e15-9a36-83036316d330">  
 <img width="406" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/486111d3-c487-4994-b0fe-8d393d2390ed">  
 
 
 ##### Special: "POTA 2fer" - Multiple Parks in POTA
-POTA activators can have multiple references. From Wavelog Version 1.6.1 (2024-05-29: not released yet) SimpleFLE does support multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
+POTA activators can have multiple references. From Wavelog Version 1.6.1 (2024-05-29: not released yet) SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
+
 ```
 3 HB9HGG ch-0067,ch-0068
 ```
 
 ## Development Progress
 
-Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup). 
+Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
 
-Additionally the support for gridsquare locators is in progress.
+Additionally, support for gridsquare locators is in progress.
 
 *** 
 
