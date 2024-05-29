@@ -138,14 +138,9 @@ The reference type is indicated in the QSO table by the first letter of the refe
 <img width="406" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/486111d3-c487-4994-b0fe-8d393d2390ed">  
 
 
-##### Special: "POTA 2fer" - Multiple Parks in POTA
-POTA activators can have multiple references. From Wavelog Version X.X.X (2024-05-29: not released yet; [PR #419](https://github.com/wavelog/wavelog/pull/419)) SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
-
-```
-3 HB9HGG ch-0067,ch-0068
-```
-
 ## Development Progress
+
+POTA 2fer support is in review ([PR #419](https://github.com/wavelog/wavelog/pull/419))
 
 Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
 
