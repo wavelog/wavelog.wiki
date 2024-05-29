@@ -139,7 +139,7 @@ The reference type is indicated in the QSO table by the first letter of the refe
 
 
 ##### Special: "POTA 2fer" - Multiple Parks in POTA
-POTA activators can have multiple references. From Wavelog Version 1.6.1 (2024-05-29: not released yet) SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
+POTA activators can have multiple references. From Wavelog Version X.X.X (2024-05-29: not released yet; [PR #419](https://github.com/wavelog/wavelog/pull/419)) SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
 
 ```
 3 HB9HGG ch-0067,ch-0068
