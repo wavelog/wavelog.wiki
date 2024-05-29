@@ -99,11 +99,11 @@ In all following lines you just need to type in the change value.
 ```
 
 #### Callsign
-The callsign always needs to be the second segment after the QSO time. It can be with or without Pre- and/or Suffixes.
+The callsign always needs to be the second segment after the QSO time. It can be with or without Pre- and/or Suffixes. The callsign can be upper or lower case. 
 ```
 1703 LA8AJA/P
-8 HB0/F4ANS
-23 DL/4W7EST/M
+8 hb0/f4ans
+23 dl/4w7est/m
 ```
 
 #### RST
@@ -123,7 +123,28 @@ ft8
 ```
 
 #### Reference
-The reference for SOTA, IOTA, POTA and WWFF are recognized ... to be continued
+The reference for SOTA, IOTA, POTA and WWFF are recognized by SimpleFLE fully automatic
+```
+10m cw
+0732 hb9/la8aja hbff-0499     ->  07:32 UTC - LA8AJA - RST defaults - WWFF Ref: HBFF-0499
+3 dj7nt de-0034               ->  07:33 UTC - DJ7NT - RST defaults - POTA Ref: DE-0034
+```
+The reference type is indicated in the QSO table by the first letter of the ref. type.  
+<img width="135" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/02a689e6-e574-4e15-9a36-83036316d330">  
+<img width="406" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/486111d3-c487-4994-b0fe-8d393d2390ed">  
+
+
+##### Special: "POTA 2fer" - Multiple Parks in POTA
+POTA activators can have multiple references. From Wavelog Version 1.6.1 (2024-05-29: not released yet) SimpleFLE does support multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
+```
+3 HB9HGG ch-0067,ch-0068
+```
+
+## Development Progress
+
+Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup). 
+
+Additionally the support for gridsquare locators is in progress.
 
 *** 
 
