@@ -121,7 +121,7 @@ ft8
 42 DF2ET -4 -12   -> Because we defined the mode as FT8, the reports are -4dB (sent) and -12dB (rcvd)
 
 20 usb
-1423 LA8AJA 43    -> If only one RST is given, this will be used as the **sent** RST. In this case: RST(s) 43, RST(r) 59
+1423 LA8AJA 43    -> If only one RST is given, this will be used as the sent RST. In this case: RST(s) 43, RST(r) 59
 1554 HB9HJQ 7 3   -> You gave both RST but each just one digit. This will be used as Signal of the RST. Here: RST(s) 57, RST(r) 53
 ```
 
