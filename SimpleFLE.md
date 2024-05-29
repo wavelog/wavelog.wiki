@@ -1,8 +1,8 @@
 SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs with a minimum of text and effort. Originally designed by [DF3CB](https://df3cb.com/fle/), it is a great way to log QSOs you've already made. SimpleFLE is not meant to be a "live" logging feature, but if you were outside in the nature and wrote down your QSOs on a sheet of paper, it is much faster to use SimpleFLE to log these QSOs in Wavelog. 
 
-[QSO Table](https://github.com/wavelog/wavelog/wiki/SimpleFLE#the-qso-table)
-[Basic Configuration](https://github.com/wavelog/wavelog/wiki/SimpleFLE#basic-configuration)
-[Textare and Syntax](#textarea-and-syntax)
+[QSO Table](#the-qso-table)  
+[Basic Configuration](#basic-configuration)  
+[Textare and Syntax](#textarea-and-syntax)  
 
 Due the fact, that the syntax of SimpleFLE is slightly different to the origin FLE, we created this Wiki to give an detailled explaination how things work here. 
 
