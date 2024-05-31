@@ -10,6 +10,7 @@ SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs w
       - [Callsign](#callsign)
       - [RST](#rst)
       - [Reference (SOTA, POTA, IOTA, WWFF)](#reference)
+      - [Gridsquare](#gridsquare)
 
 Due to the fact that the syntax of SimpleFLE is slightly different from the original FLE, we created this Wiki to give a detailed explanation of how things work here.
 
@@ -82,7 +83,7 @@ date 2024-05-21
 Adding QSOs is quite simple. Just type at least the required segments and add information accordingly.  
   
 **REQUIRED SEGMENTS:** `TIME  |  CALLSIGN   ...`  
-**OPTIONAL SEGMENTS:** `...   |  RST(s) |  RST(r) |  REFERENCE`
+**OPTIONAL SEGMENTS:** `...   |  RST(s) |  RST(r) | GRIDSQUARE |  REFERENCE`
 
 #### Time
 In the first line, you need to start with a full time `HHMM`, written without `:` (UTC).
@@ -144,11 +145,17 @@ POTA activators can have multiple references. From Wavelog Version X.X.X (2024-0
 3 HB9HGG ch-0067,ch-0068
 ```
 
+#### Gridsquare
+To set the gridsquare of your QSO partner just type the grid after the callsign or RST (but before reference). Supported are 4-10 digit locators (JN47, JO31DH56, JD46SH ...).
+
+```
+1245 la8aja jo61dh
+```
+
+
 ## Development Progress
 
 Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
-
-Additionally, support for gridsquare locators is in progress.
 
 *** 
 
