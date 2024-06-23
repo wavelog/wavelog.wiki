@@ -60,4 +60,5 @@
 
 ## Developer Information
 * [[Development-Notes]]
+* [[Translations]]
 * [License](https://github.com/wavelog/Wavelog/blob/master/LICENSE)
