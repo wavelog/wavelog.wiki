@@ -34,6 +34,12 @@ After you edited the file commit the changes to your repo and create a Pull Requ
 
 For developers which want to add new strings in PHP you can use the classic `gettext()` function which a slightly different syntax. You need to add an underline `_` as prefix as we use a emulated variant of gettext to make it work with codeigniter.
 
+**After you added the gettext functions in the PHP code you just need to run the script `po_gen.sh` which is placed in the main folder of Wavelog. It will generate all necessary pot/po files. It also will compile the mo files, but remember to not add the mo files into the Pull Request.**
+
+```bash
+./po_gen.sh
+```
+
 ### The functions
 
 We mainly use four different functions to show text in our views. 
@@ -122,6 +128,3 @@ sprintf(__("Link %s, Link %s, Link %s, Number %d, Number %d"), "A", "B", "C", 1,
 "Link A, Link B, Link C, Number 1, Number 2"
 ```
 
-### Generating all necessary stuff
-
-After you added the gettext functions in the PHP code you just need to run the script `po_gen.sh` which is placed in the main folder of Wavelog. It will generate all necessary pot/po files. It also will compile the mo files, but remember to not add the mo files into the Pull Request. 
