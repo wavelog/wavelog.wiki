@@ -122,3 +122,6 @@ sprintf(__("Link %s, Link %s, Link %s, Number %d, Number %d"), "A", "B", "C", 1,
 "Link A, Link B, Link C, Number 1, Number 2"
 ```
 
+### Generating all necessary stuff
+
+After you added the gettext functions in the PHP code you just need to run the script `po_gen.sh` which is placed in the main folder of Wavelog. It will generate all necessary pot/po files. It also will compile the mo files, but remember to not add the mo files into the Pull Request. 
