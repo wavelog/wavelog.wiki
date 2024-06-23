@@ -6,7 +6,7 @@ In addition to that, we created a platform based on the open-source software Web
 
 ### Using our Weblate Platform
 
-The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org). Create an account and start translating your language. 
+The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org/engage/wavelog/). Create an account and start translating your language. 
 
 Your translations will be automatically included in a Pull Request to our `dev` branch after **24 hours**. 
 
