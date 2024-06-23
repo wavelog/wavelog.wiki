@@ -12,6 +12,8 @@ Your translations will be automatically included in a Pull Request to our `dev` 
 
 So you don't have to do anything more then translating. So easy :)
 
+[![Übersetzungsstatus](https://translate.wavelog.org/widget/wavelog/main-translation/open-graph.png)](https://translate.wavelog.org/engage/wavelog/)
+
 ### Translate manually or with other software
 
 If you are skilled with other software like "Poedit" or you like to just translate directly in the code you can do following.
