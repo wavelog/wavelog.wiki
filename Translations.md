@@ -8,8 +8,6 @@ In addition to that, we created a platform based on the open-source software Web
 
 The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org). Create an account and start translating your language. 
 
-> TODO: Add some pictures
-
 Your translations will be automatically included in a Pull Request to our `dev` branch after **24 hours**. 
 
 So you don't have to do anything more then translating. So easy :)
@@ -100,8 +98,8 @@ This is no function of gettext, but we really need this function now. Reason is 
 ```php
 sprintf(__("Click %s to visit the website."), "<a href='https://www.wavelog.org' target='_blank'>" . __("here") . "</a>");
 
-Prints out:
-"Click [here](https://www.wavelog.org) to visit the website."
+Prints out in HTML:
+"Click <a href='https://www.wavelog.org' target='_blank'>here</a> to visit the website."
 ```
 
 This example generates two translatable strings in the po file. This is totally fine.
