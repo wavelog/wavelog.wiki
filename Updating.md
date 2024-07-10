@@ -48,6 +48,11 @@ cd /var/www/html
 git pull
 ```
 
-3. Reload the Page in Webbrowser 
+3. You may have to reset your file ownerships
+```
+chown -R www-data:www-data /var/www/html
+```
+
+4. Reload the Page in Webbrowser 
     - You should see the Version Dialog which shows you the Release Notes of the latest release.
     - Check the Version in `ADMIN > DEBUG`. You should now see the correct version here aswell. 
