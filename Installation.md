@@ -80,6 +80,7 @@ The following folders need to be writable by PHP:
 First, set ownership using:
 ```bash
 directory=/var/www/html
+sudo chown -R root:www-data $directory/application/cache/
 sudo chown -R root:www-data $directory/application/config/
 sudo chown -R root:www-data $directory/application/logs/
 sudo chown -R root:www-data $directory/backup/
@@ -91,6 +92,7 @@ sudo chown -R root:www-data $directory/assets/json/
 
 Then grant write permissions on these directories to the group:
 ```bash
+sudo chmod -R g+rw $directory/application/cache/
 sudo chmod -R g+rw $directory/application/config/
 sudo chmod -R g+rw $directory/application/logs/
 sudo chmod -R g+rw $directory/backup/
