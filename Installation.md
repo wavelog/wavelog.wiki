@@ -77,32 +77,18 @@ The following folders need to be writable by PHP:
 
 **⚠️ Warning 3**: It is your responsibility to ensure you protect your system from intruders/attacks. These commands and permissions are just examples used to get Wavelog up and running and are not a guide on how to achieve a secure system. You should review these permissions after installation and make appropriate changes if you determine that finer-grained access control is needed.
 
-First, set ownership using:
+Set the basic permissions (work in most cases). Don't forget to adjust the directory:
 ```bash
 directory=/var/www/html
-sudo chown -R root:www-data $directory/application/cache/
-sudo chown -R root:www-data $directory/application/config/
-sudo chown -R root:www-data $directory/application/logs/
-sudo chown -R root:www-data $directory/backup/
-sudo chown -R root:www-data $directory/updates/
-sudo chown -R root:www-data $directory/uploads/
-sudo chown -R root:www-data $directory/userdata/
-sudo chown -R root:www-data $directory/assets/json/
 ```
 
-Then grant write permissions on these directories to the group:
 ```bash
-sudo chmod -R g+rw $directory/application/cache/
-sudo chmod -R g+rw $directory/application/config/
-sudo chmod -R g+rw $directory/application/logs/
-sudo chmod -R g+rw $directory/backup/
-sudo chmod -R g+rw $directory/updates/
-sudo chmod -R g+rw $directory/uploads/
-sudo chmod -R g+rw $directory/userdata/
-sudo chmod -R g+rw $directory/assets/json/
+sudo chown -R www-data:www-data $directory
+sudo find $directory -type d -exec chmod 755 {} \;
+sudo find $directory -type f -exec chmod 664 {} \;
 ```
 
-More info about granting PHP write permissions can be read [here](https://unix.stackexchange.com/questions/35711/giving-php-permission-to-write-to-files-and-folders)
+These permissions may differ on your setup!
 
 ## 4. Create a SQL Database and User
 
