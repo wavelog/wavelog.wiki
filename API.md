@@ -51,7 +51,7 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 }
 ```
 
-### Radio API Call  - Wavelog v2
+### Radio API Call
 ```javascript
 {
     "key": "YOUR_API_KEY",          // API-Key
