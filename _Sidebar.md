@@ -35,6 +35,7 @@
 * [[Debug]]
     * [[Centralized Userdata]]
 * [[Maintenance Mode]]
+* [Recommended Setup for Special Callsigns and Clubs](https://github.com/wavelog/wavelog/wiki/Recommended-Setup-for-Special-Callsigns-and-Clubs)
 
 ## User Options
 * [[API]]
