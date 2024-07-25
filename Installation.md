@@ -36,7 +36,7 @@ sudo apt install libapache2-mod-php
 
 Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
 
-**Note**: If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See <a href="https://github.com/wavelog/Wavelog/wiki/Installation#1-prepare-lamp-stack" target="_blank">this issue</a>. The basic change in the config is (remove the dollar sign):
+**Note**: If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See <a href="https://github.com/magicbug/cloudlog/issues/1613" target="_blank">this issue</a>. The basic change in the config is (remove the dollar sign):
 
 ```
  	# pass PHP scripts to FastCGI server
