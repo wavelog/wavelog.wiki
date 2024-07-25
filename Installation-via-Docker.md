@@ -1,6 +1,6 @@
 # Docker-Support
 
-We're proud to provide (an experimental) Docker-Support now.
+We're proud to provide Docker-Support now.
 You can find the latest master-Image at "Packages".
 
 ## How to install/Use?
@@ -79,7 +79,7 @@ On the 1st of every month at 02:10
 On the 1st of every month at 02:20
 
 ### Questions?
-It's still experimental. Please be gentle with issues about it. We appreciate it, if you give Feedback on the Container.
+Check out our [discussions area](https://github.com/wavelog/wavelog/discussions)! .
 
 
 ### docker-compose.yaml
