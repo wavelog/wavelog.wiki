@@ -46,7 +46,7 @@ Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
 >-	location ~ \.php$ {
 >+	location ~ \.php {
 >```
-> After you have changed this value restart the nginx web server before continuing the installation.
+> ⚠️ After you have changed this value restart the nginx web server before continuing the installation.
 
 ## 2. Download Wavelog using Git
 
