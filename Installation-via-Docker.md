@@ -85,7 +85,7 @@ Check out our [discussions area](https://github.com/wavelog/wavelog/discussions)
 ### docker-compose.yaml
 
 ```
-version: '3'
+---
 services:
   wavelog-db:
     image: mariadb:11.3
