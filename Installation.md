@@ -9,7 +9,7 @@ This page will guide you through the steps required to install Wavelog onto a Li
 
 * Web server (e.g. Apache >= 2.4 or nginx)
 * [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
-  * InnoDB has to be available
+  * InnoDB has to be available and set as default engine
 * [PHP](https://www.php.net) <= 8.2 plus modules:
   * php-curl
   * php-mbstring
