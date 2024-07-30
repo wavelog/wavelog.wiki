@@ -23,7 +23,7 @@ If you don't want to use the Cron Manager you can use regular server cronjobs li
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
 3 */6 * * * curl --silent https://<URL-To-Wavelog>/index.php/clublog/upload &>/dev/null
 
-# Upload QSOs to LoTW if certs have been provided every hour.
+# Upload QSOs to LoTW if certs have been provided every hour. (Does Up- AND Download)
 0 */1 * * * curl --silent https://<URL-To-Wavelog>/index.php/lotw/lotw_upload &>/dev/null
 
 # Upload QSOs to QRZ Logbook (ignore cron job if this integration is not required)
