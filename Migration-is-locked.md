@@ -16,12 +16,12 @@ To find this file more quickly, you can use the following command (example comma
 find /tmp -name ".migration_running" -type f -print
 ```
 
-Returns: `/tmp/systemd-private-09d13ddfc33841b5f63d1bb26a7e6a99-apache2.service-gZiG7a/tmp/.migration_running`
+Returns for example: `/tmp/systemd-private-09d13ddfc33841b5f63d1bb26a7e6a99-apache2.service-gZiG7a/tmp/.migration_running`
 
 You can delete this file with:
 
 ```bash
-rm /tmp/systemd-private-09d13ddfc33841b5f63d1bb26a7e6a99-apache2.service-gZiG7a/tmp/.migration_running
+rm [the path shown from the find command]
 ```
 
 Then reload the debug information page and check if the warning persists. If you still have problems to get it running, create a new discussion [here](https://github.com/wavelog/wavelog/discussions).
