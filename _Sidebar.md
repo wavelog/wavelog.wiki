@@ -58,6 +58,7 @@
 
 ## Troubleshooting
 * [[Theme Issues]]
+* [[Migration is locked]]
 
 ## Developer Information
 * [[Development-Notes]]
