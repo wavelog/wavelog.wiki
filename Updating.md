@@ -15,8 +15,6 @@ When using Wavelog on a Hosted Webspace you may have no access to a command line
 5. Copy the following files and folders from the existing installation to the new folder.
     - File: `application/config/config.php`
     - File: `application/config/database.php`
-    - File: `application/config/wavelog.php`
-    - Folder: `uploads/`
 
     - if `$config['userdata'] = "userdata";` was **DISABLED** in your old installation ([more info](https://github.com/wavelog/wavelog/wiki/Centralized-Userdata))
       - Folder: `assets/qslcard/`
