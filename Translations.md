@@ -4,6 +4,8 @@ To make translating Wavelog as easy as possible, we stopped working with the Cod
 
 In addition to that, we created a platform based on the open-source software Weblate to help contributors who aren't skilled with raw code. In this wiki, we want to explain how you can translate and make Wavelog accessible to as many nations as possible.
 
+You can't find your language on the translation platform? No problem! Send a mail to [translation@wavelog.org](mailto:translation@wavelog.org) and we add your language to Wavelog.
+
 ### Using our Weblate Platform
 
 The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org/engage/wavelog/). Create an account and start translating your language. 
