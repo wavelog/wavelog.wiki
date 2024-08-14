@@ -19,6 +19,31 @@ The QSO function allows you to send ADIF QSO strings via JSON to be imported int
 
 * station_profile_id - This can be found when editing a station profile its a number and displayed in the URL string.
 
+## API/get_contacts_adif
+
+This function allows you to stream json-embedded ADIF Exports from Wavelog for integration with 3rd-party software.
+
+Input format:
+
+```javascript
+{
+    "key":"YOUR_API_KEY",   // API-Key, read-only at least
+    "station_id":"Station Profile ID Number",  //Station ID for the station that we want to pull QSOs from
+    "fetchfromid":0  //Internal database primary inside Wavelog of the last pulled QSO. Start at 0 to get all QSOs.
+}
+```
+
+Output format:
+
+```javascript
+{
+    "exported_qsos":5,   // The number of exported QSOs
+    "lastfetchedid":4886,  // The internal primary key of the last exported QSO for you to use in your next input
+    "message":"Export successful",  // A message containing success or reason for failure
+    "adif": "ADIF STRING"  // ADIF file with all qsos since your last pull
+}
+```
+
 ## API/Radio
 
 ### Standard Radio API Call
