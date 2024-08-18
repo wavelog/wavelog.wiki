@@ -34,12 +34,12 @@ Now, while editing the file `migration.php`, make sure the value of the migratio
 $config['migration_version'] = 170;
 ```
 
-#### IMPORTANT: If your migration version is any number BELOW 170, first update your Cloudlog Installation to version 2.6.3.
+#### IMPORTANT: If your migration version is any number BELOW 170, first update your Cloudlog Installation to the latest version of version `2.6.3`.
 
 Save the file with `Ctrl + X`, `Y`, and `Enter`  
 (Mac: `Ctrl + X`, `Y`, and `Enter`)
 
-After changing the migration version to `170`, go back to your browser and reload Cloudlog. You can verify the correct version number in the Admin menu at `ADMIN -> Debug Information`.
+After changing the migration version to `170`, go back to your browser and reload Cloudlog. You can verify the correct version number in the Admin menu at `ADMIN -> Debug Information`. You can ignore messages like `Not possible, sorry.`!
 
 ![debug_migration](https://github.com/wavelog/wavelog/assets/80885850/b335325f-2379-4094-a5b1-2a5f796d300a)
 
