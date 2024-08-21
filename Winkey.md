@@ -7,3 +7,7 @@ Winkey support is very experimental due it using WebSerial directly from the bro
 | [MYCALL]  | The Callsign of the Station Location    |
 | [CALL] | Callsign in the input     |
 | [RSTS] | Sent RST     |
+
+A few notes:
+* You must be in CW mode
+* You must be running via https. If you are running locally, the url must be localhost.
