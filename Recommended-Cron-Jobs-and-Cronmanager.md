@@ -13,7 +13,12 @@ To make the Cron Manager working you need to set up one real cronjob which is ru
 ```
 
 After setting up this master cronjob you have to wait at least one minute before you see more details in the Cron Manager. Reload the page after waiting 60 seconds. Now you can edit the interval of the job using the common cron format ([more Info here](https://en.wikipedia.org/wiki/Cron)) or disable/enable jobs with just one click.  
-IMPORTANT: Currently it's not supported to add/remove jobs directly in the WebUI.
+
+> [!IMPORTANT]
+> Currently it's not supported to add/remove jobs directly in the WebUI.
+
+> [!TIP]
+> The cronmanager currently needs plain HTTP **or** HTTPS with a **valid** SSL certificate. If you use HTTPS with a self-signed certificate you need to set `$config['cron_allow_insecure'] = true;` in your `config.php`.
 
 ### Manual Cronjobs
 
