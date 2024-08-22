@@ -18,7 +18,7 @@ After setting up this master cronjob you have to wait at least one minute before
 > Currently it's not supported to add/remove jobs directly in the WebUI.
 
 > [!TIP]
-> The cronmanager currently needs plain HTTP **or** HTTPS with a **valid** SSL certificate. If you use HTTPS with a self-signed certificate you need to set `$config['cron_allow_insecure'] = true;` in your `config.php`.
+> The cronmanager currently needs plain HTTP **or** HTTPS with a **valid** SSL certificate. If you use HTTPS with a self-signed certificate you need to set `$config['cron_allow_insecure'] = true;` in your `config.php`. This adds the `-k` (`--insecure`) to the curl logic. You also need to add this flag to the mastercron.
 
 ### Manual Cronjobs
 
