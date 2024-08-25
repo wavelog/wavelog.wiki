@@ -20,6 +20,10 @@ After setting up this master cronjob you have to wait at least one minute before
 > [!TIP]
 > The cronmanager currently needs plain HTTP **or** HTTPS with a **valid** SSL certificate. If you use HTTPS with a self-signed certificate you need to set `$config['cron_allow_insecure'] = true;` in your `config.php`. This adds the `-k` (`--insecure`) to the curl logic. You also need to add this flag to the mastercron.
 
+> [!TIP]
+> The cronmanager uses by default for internal calls the url configured as `$config['base_url']` within the config.php. If this url is not reachable from the host where wavelog is installed (this could happen especially when using a [docker setup](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)) the cronmanager would fail. For such cases it is possible to configure a url which should be used for local, internal calls using `$config['local_url']` within the config.php. For a setup within a docker container this snipplet would do the job:
+`$config['local_url'] = 'http://localhost/';`
+
 ### Manual Cronjobs
 
 If you don't want to use the Cron Manager you can use regular server cronjobs like the following recommended cronjobs.
