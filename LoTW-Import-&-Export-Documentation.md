@@ -58,4 +58,4 @@ Uploading to Logbook of the World is done by firing off the PHP script that read
 
 If ARRL does not accept the exported ADIF file, the QSOs are still set to "LotW Sent". This issue can not be fixed, as the LotW does not provide any feedback, if any, or whch QSO has not been accepted via the automatic upload.
 You can check the uploads manually, by going to the LotW Website, log into your account. Go to "Your account" and "Your Activity".
-If you want to trigger a new upload of the (corrected) QSOs to LotW, you have to manually edit the "LotW Sent" field.
+If you want to trigger a new upload of the (corrected) QSOs to LoTW, you have to manually edit the "LotW Sent" field.
