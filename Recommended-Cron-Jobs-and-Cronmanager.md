@@ -68,4 +68,8 @@ If you don't want to use the Cron Manager you can use regular server cronjobs li
 
 # Update DXCC entities every two months
 20 0 1 */2 * curl --silent https://<URL-To-Wavelog>/index.php/update/dxcc &>/dev/null
+
+# Check for newer release of Wavelog once a day and display banner on dashboard if found.
+# You can remove the pipe to /dev/null to receive a notification/email by cron if an update was found.
+45 4 * * * curl --silent https://<URL-To-Wavelog>/index.php/update/version_check &>/dev/null
 ```
