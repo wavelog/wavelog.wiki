@@ -5,6 +5,30 @@ This is **NOT** how to Migrate from Cloudlog to Wavelog. If you're still using C
 
 ## Update Process
 
+
+### Updating via `git pull`
+
+When you installed Wavelog with `git clone` on a linux server you can use the `git` mechanism to update your existing installation. You should always prefer this way, as it's way faster and more secure. 
+
+1. Enter the webdirectory where Wavelog is installed (e.g. `/var/www/html`)
+```
+cd /var/www/html
+```
+
+2. Enter the git command
+```
+git pull
+```
+
+3. You may have to reset your file ownerships
+```
+chown -R www-data:www-data /var/www/html
+```
+
+4. Reload the Page in Webbrowser 
+    - You should see the Version Dialog which shows you the Release Notes of the latest release.
+    - Check the Version in `ADMIN > DEBUG`. You should now see the correct version here aswell. 
+
 ### Updating via `zip`-File
 
 When using Wavelog on a Hosted Webspace you may have no access to a command line. Then you need to update your Wavelog-Installation with a downloaded `zip`-File. Follow this Step by Step to do a proper update. 
@@ -31,26 +55,3 @@ When using Wavelog on a Hosted Webspace you may have no access to a command line
     - You should see the Version Dialog which shows you the Release Notes of the Version you've downloaded in Step 3
     - Check the Version in `ADMIN > DEBUG`. You should now see the correct version here aswell. 
 
-
-### Updating via `git pull`
-
-When you installed Wavelog with `git clone` on a linux server you can use the `git` mechanism to update your existing installation. You should always prefer this way, as it's way faster and more secure. 
-
-1. Enter the webdirectory where Wavelog is installed (e.g. `/var/www/html`)
-```
-cd /var/www/html
-```
-
-2. Enter the git command
-```
-git pull
-```
-
-3. You may have to reset your file ownerships
-```
-chown -R www-data:www-data /var/www/html
-```
-
-4. Reload the Page in Webbrowser 
-    - You should see the Version Dialog which shows you the Release Notes of the latest release.
-    - Check the Version in `ADMIN > DEBUG`. You should now see the correct version here aswell. 
