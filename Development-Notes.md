@@ -64,6 +64,7 @@ $this->db->update('user_options', array('option_value' => 'false'));
 ## Uset gettext wherever possible.
 * use `echo __("This is a string");` instead of `echo "This is a string";`
 * If there are variable parts of the string, use the following: `echo sprintf(__("This is a %s text. It it's simple %s."), $variable, "<br/>");`
+* See [Translations](https://github.com/wavelog/wavelog/wiki/Translations) for more information
 
 ### button colours
 - Blue Solid = Add something, activate something, or perform any other primary action.
