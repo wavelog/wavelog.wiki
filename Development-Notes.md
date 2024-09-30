@@ -5,6 +5,7 @@ Work in progress to try to define some coding standards & rules to make things e
 * Any Javascript where possible must be stored within a separate file within assets/js/sections unless otherwise not suitable.
 * New Controllers must have an associated method to match, this must contain ALL features for this item, do not add items to other models.
 * SQL queries must be limited and designed to be fast as possible this keeps Wavelog fast as possible
+* SQL queries must use bind-variables wherever possible.
 * Pull Request must be tested and if they aren't they will be rejected, no time frames given for merging its best efforts only.
 
 ## Contribution:
@@ -59,6 +60,10 @@ $this->db->update('user_options', array('option_value' => 'false'));
 ## Page Design
 
 * Page functional headings are H2
+
+## Uset gettext wherever possible.
+* use `echo __("This is a string");` instead of `echo "This is a string";`
+* If there are variable parts of the string, use the following: `echo sprintf(__("This is a %s text. It it's simple %s."), $variable, "<br/>");`
 
 ### button colours
 - Blue Solid = Add something, activate something, or perform any other primary action.
