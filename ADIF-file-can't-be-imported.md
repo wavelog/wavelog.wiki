@@ -13,3 +13,7 @@ https://www.rickmurphy.net/adifvalidator.html
 http://hamclubs.info/adif-validator/
 
 If your ADIF file contains too many QSOs, and you get a time out, divide your file into smaller files. You can find a program here that is called Adif Divider: http://sp7dqr.pl/en/converters.php
+
+Furthermore make sure your ADIF only contains QSOs of the originator-Call which is set at the chosen station-location. You can bypass the check (not recommended!) by ticking the following checkbox at ADIF-Import:
+
+<img width="763" alt="image" src="https://github.com/user-attachments/assets/20d197eb-91da-490d-b631-055213db1d1c">
