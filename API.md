@@ -208,13 +208,14 @@ returns:
 
 Mandatory Fields within payload:
 
-key (your API-Key from AccountSettings --> API)
-callsign (the Call you want to check)
+* key (your API-Key from AccountSettings --> API)
+* callsign (the Call you want to check)
+
 Optional Fields:
 
 band:
 * if given: api checks if the DXCC of the call was confirmed for this band
-* if not given: dxcc_confirmed_on_band and dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band
+* if not given: dxcc_confirmed_on_band and dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band and call_confirmed_band_mode
 
 mode:
 * if given: api checks if the DXCC of the call was confirmed for this band/mode combination
