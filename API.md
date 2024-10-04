@@ -215,9 +215,11 @@ Optional Fields:
 band:
 * if given: api checks if the DXCC of the call was confirmed for this band
 * if not given: dxcc_confirmed_on_band and dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band
+
 mode:
 * if given: api checks if the DXCC of the call was confirmed for this band/mode combination
 * if not given: dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band_mode
+
 station_ids (array!):
 * if given: api checks QSOs within those station_profiles. If ommited: Every station_id of the key-owner will be checked.
 * if given but no given ID was granted: Every station_id of the key-owner will be checked.
