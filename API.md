@@ -164,3 +164,62 @@ station_active: null
 For this to work via V2 of Wavelog and public access (i.e. not logged in) you need to provide a valid (e.g. read-only) API key in the URL. That simply needs to be set on the URL like:
 
 [https://your.wavelog.url/index.php/api/station_info/clPutYourApiKeyHere](https://your.wavelog.url/index.php/api/station_info/clPutYourApiKeyHere)
+
+## api/private_lookup (Since 1.8.6.)
+
+This api checks the (API-)owners logbook for confirmations.
+
+Details:
+
+`curl https://[URL]/api/private_lookup -X POST -d '{"key":"[key]","callsign":"VK4XY","band":"20m","mode":"SSB"}'`
+
+returns:
+```
+{
+    "callsign": "VK4XY",
+    "dxcc": "AUSTRALIA",
+    "dxcc_id": "150",
+    "dxcc_lat": "-22",
+    "dxcc_long": "135",
+    "dxcc_cqz": "30",
+    "dxcc_flag": "\ud83c\udde6\ud83c\uddfa",
+    "cont": "OC",
+    "name": "",
+    "gridsquare": "",
+    "location": "",
+    "iota_ref": "",
+    "state": "",
+    "us_county": "",
+    "qsl_manager": "",
+    "bearing": "",
+    "call_worked": true,
+    "call_worked_band": true,
+    "call_worked_band_mode": true,
+    "lotw_member": false,
+    "dxcc_confirmed_on_band": true,
+    "dxcc_confirmed_on_band_mode": true,
+    "dxcc_confirmed": true,
+    "call_confirmed": true,
+    "call_confirmed_band": true,
+    "call_confirmed_band_mode": true,
+    "suffix_slash": ""
+}
+```
+
+Mandatory Fields within payload:
+
+key (your API-Key from AccountSettings --> API)
+callsign (the Call you want to check)
+Optional Fields:
+
+band:
+* if given: api checks if the DXCC of the call was confirmed for this band
+* if not given: dxcc_confirmed_on_band and dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band
+mode:
+* if given: api checks if the DXCC of the call was confirmed for this band/mode combination
+* if not given: dxcc_confirmed_on_band_mode will be false as well as call_confirmed_band_mode
+station_ids (array!):
+* if given: api checks QSOs within those station_profiles. If ommited: Every station_id of the key-owner will be checked.
+* if given but no given ID was granted: Every station_id of the key-owner will be checked.
+* if given but only a few IDs were granted: The granted IDs will be checked
+* if given as string and not array: Every station_id of the key-owner will be checked.
