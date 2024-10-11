@@ -60,7 +60,7 @@ git clone https://github.com/wavelog/Wavelog.git [output_directory]
 ```
 Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/html as its DocumentRoot directory then the command becomes  
 `git clone https://github.com/wavelog/Wavelog.git /var/www/html`  
-Have a look at the [Apache documentation](https://httpd.apache.org/docs/2.4/vhosts/examples.html) for more information on site configuration.
+Have a look at the [[Webserver Configurations]] for more information on site configuration.
 
 ## 3. Set Directory Ownership and Permissions
 
