@@ -1,7 +1,127 @@
 # Some Example Configs
-Be aware that this are example configurations. You may have to adjust these configs to fit your needs. All examples are for installations where Wavelog is NOT installed in a subfolder (`http://URL/wavelog/blabla`)
+Be aware that this are example configurations. You may have to adjust these configs to fit your needs. All examples are for installations where Wavelog is _**NOT**_ installed in a subfolder.
 
 ## Apache2
 
+### Dependencies
+
+Make sure you enable the `rewrite` module
+```
+a2enmod rewrite
+```
+
+Copy the htaccess file
+```
+cp /var/www/html/htaccess.sample /var/www/html/.htaccess
+```
+
+### Configuration
+```
+<VirtualHost *:80>
+
+        ServerAdmin webmaster@localhost
+
+        DocumentRoot /var/www/html
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+        <Directory /var/www/html>
+                Options Indexes FollowSymLinks MultiViews
+                AllowOverride All
+                Require all granted
+        </Directory>
+
+</VirtualHost>
+```
+
+### Remove `index.php` with Apache2
+Just set `$config['index_page']` in your `application/config/config.php` to `''` 
+```
+$config['index_page'] = '';
+```
+And restart Apache2
+```
+systemctl restart apache2
+```
 
 ## Nginx
+
+### Configuration
+```
+server {
+	listen 80 default_server;
+	listen [::]:80 default_server;
+
+        # it assumes that Wavelog is installed in /var/www/html. Change accordingly
+	root /var/www/html;
+
+	index index.php index.html;
+
+	server_name _;
+
+    # index.php fallback
+    location / {
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+
+    # favicon.ico
+    location = /favicon.ico {
+        log_not_found off;
+    }
+
+    # robots.txt
+    location = /robots.txt {
+        log_not_found off;
+    }
+
+    # assets
+    location ~* \.(?:css(\.map)?|js(\.map)?|jpe?g|png|gif|ico|cur|heic|webp|tiff?|mp3|m4a|aac|ogg|midi?|wav|mp4|mov|webm|mpe?g|avi|ogv|flv|wmv)$ {
+        expires 7d;
+    }
+    
+    # svg, fonts
+    location ~* \.(?:svgz?|ttf|ttc|otf|eot|woff2?)$ {
+        add_header Access-Control-Allow-Origin "*";
+        expires    7d;
+    }
+
+    ## gzip (optional)
+    # gzip            on;
+    # gzip_vary       on;
+    # gzip_proxied    any;
+    # gzip_comp_level 6;
+    # gzip_types      text/plain text/css text/xml application/json application/javascript application/rss+xml application/atom+xml image/svg+xml;
+
+    # handle .php
+    location ~ \.php$ {
+        fastcgi_pass unix:/var/run/php/php-fpm.sock;
+
+        # 404
+        try_files                     $fastcgi_script_name =404;
+
+        # default fastcgi_params
+        include                       fastcgi_params;
+
+        # fastcgi settings
+        fastcgi_index                 index.php;
+        fastcgi_buffers               8 16k;
+        fastcgi_buffer_size           32k;
+
+        # fastcgi params
+        fastcgi_param DOCUMENT_ROOT   $realpath_root;
+        fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+    } 
+}
+```
+
+### Remove `index.php` with Nginx
+Just set `$config['index_page']` in your `application/config/config.php` to `''` 
+```
+$config['index_page'] = '';
+```
+
+You may need to restart the webserver and php-fpm. Change the php version number if you have another version then 8.2.
+```
+systemctl restart nginx php8.2-fpm
+```
