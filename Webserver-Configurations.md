@@ -35,7 +35,7 @@ cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 </VirtualHost>
 ```
 
-### Remove `index.php` with Apache2
+### Remove `index.php` from the URL with Apache2 (Pretty URL)
 Just set `$config['index_page']` in your `application/config/config.php` to `''` 
 ```
 $config['index_page'] = '';
@@ -115,7 +115,7 @@ server {
 }
 ```
 
-### Remove `index.php` with Nginx
+### Remove `index.php` from the URL with Nginx (Pretty URL)
 Just set `$config['index_page']` in your `application/config/config.php` to `''` 
 ```
 $config['index_page'] = '';
