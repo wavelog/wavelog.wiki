@@ -1,6 +1,9 @@
 # Some Example Configs
 Be aware that this are example configurations. You may have to adjust these configs to fit your needs. All examples are for installations where Wavelog is _**NOT**_ installed in a subfolder.
 
+> [!TIP]
+> We only show HTTP (Port 80) configs here. We highly suggest you to configure your webserver with HTTPS (Port 443) and a valid SSL certificate. One benefit next to encrypted communication (way more safe!) is that the 'KEEP LOGIN' feature, which remembers your login for 30 days is only available when using Wavelog with HTTPS.
+
 ## Apache2
 
 ### Dependencies
