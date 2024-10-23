@@ -77,8 +77,8 @@ Output format:
    "downlink_freq": "10489710000", 
    "uplink_mode": "SSB", 
    "downlink_mode": "SSB", 
-   "satmode": "S/X", 
-   "satname": "QO-100", 
+   "sat_mode": "S/X", // Not required
+   "sat_name": "QO-100", 
    "power": '', // Optional field defined in watts
    "timestamp":"2012/04/07 16:47" 
 }
