@@ -3,7 +3,8 @@ Directory of all third-party tools that can integrate with Wavelog.
 ## Rig Control
 
 * [WLGate](https://github.com/wavelog/WaveLogGate) FLRig and UDP-Integration (e.g.: WSJT-X to Wavelog). Available for Win, Mac and Linux
-* [Wavelog_CI_V](https://github.com/dg9vh/Wavelog_CI_V) Wavelog CI-V Connector on ESP32
+* [Wavelog_CI_V](https://github.com/dg9vh/Wavelog_CI_V) Wavelog CI-V (Icom) Connector on ESP32
+* [WLBridge4TRX](https://github.com/zone11/WLBridge4TRX) WLbridge for Yaesu, Elecraft and other radios
 
 ## Offline Logbooks
 
