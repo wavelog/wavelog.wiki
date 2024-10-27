@@ -37,18 +37,6 @@ sudo apt install libapache2-mod-php
 
 Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
 
-> [!NOTE]
-> ### nginx configuration
-> If you use nginx as web server you will need to make sure that the PHP handler does serve .php correctly and not only if the address ends on `.php`. See <a href="https://github.com/magicbug/cloudlog/issues/1613" target="_blank">this issue</a>. The basic change in the config is (remove the dollar sign):
->
->```
-> 	# pass PHP scripts to FastCGI server
-> 	#
->-	location ~ \.php$ {
->+	location ~ \.php {
->```
-> ⚠️ After you have changed this value restart the nginx web server before continuing the installation.
-
 ## 2. Download Wavelog using Git
 
 For ease of installation and updating, it's recommended to acquire the Wavelog application files using [Git](https://git-scm.com/). Git is most likely installed already on your Linux distribution. If not, use `sudo apt-get install git` to obtain it.
