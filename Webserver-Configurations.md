@@ -97,7 +97,7 @@ server {
     # gzip_types      text/plain text/css text/xml application/json application/javascript application/rss+xml application/atom+xml image/svg+xml;
 
     # handle .php
-    location ~ \.php$ {
+    location ~ \.php(/|$) {
         fastcgi_pass unix:/var/run/php/php-fpm.sock;
 
         # 404
@@ -112,8 +112,10 @@ server {
         fastcgi_buffer_size           32k;
 
         # fastcgi params
+        fastcgi_split_path_info       ^(.+\.php)(/.*)$;
         fastcgi_param DOCUMENT_ROOT   $realpath_root;
         fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
+        fastcgi_param PATH_INFO       $fastcgi_path_info;
     } 
 }
 ```
