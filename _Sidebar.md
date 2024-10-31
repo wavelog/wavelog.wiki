@@ -24,6 +24,7 @@
 * [[Awards]]
 * [[Search]]
 * [[Label-Printing]]
+* [[Widgets]]
 
 ## Administration
 * [[Authentication]]
