@@ -34,7 +34,8 @@ Now, while editing the file `migration.php`, make sure the value of the migratio
 $config['migration_version'] = 170;
 ```
 
-#### IMPORTANT: If your migration version is any number BELOW 170, first update your Cloudlog Installation to the latest version of version `2.6.3`.
+> [!DANGER]
+> If your migration version is any number BELOW 170, first update your Cloudlog Installation to the latest version of version `2.6.3`.
 
 Save the file with `Ctrl + X`, `Y`, and `Enter`  
 (Mac: `Ctrl + X`, `Y`, and `Enter`)
