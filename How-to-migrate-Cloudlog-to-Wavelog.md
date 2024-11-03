@@ -1,14 +1,17 @@
 ## How to migrate from Cloudlog to Wavelog
 
-**!!! Backup everything (Files and Database) before you make any changes !!**
+> [!CAUTION]
+> Backup everything (Files and Database) before you make any changes !!
+>
+> Follow each step precise and READ everything!
 
 A migration from Cloudlog to Wavelog is easily possible if your existing Cloudlog installation is version `2.6.7` or earlier. You don't have to make any database changes! Migration is possible at all times. **But don't worry. Even with later versions you can migrate to Wavelog!**
 Keep in mind, that you'll lose Features which were implemented after CloudLog `2.6.7`. On the other hand you'll gain much more stability and way more other stuff....
 
-**HINT:**  
-After the migration, you should clear your browser cache or perform a hard reload in your browser:  
-Windows: `Ctrl + F5`  
-Mac: `Cmd + Shift + R`
+> [!NOTE]
+> After the migration, you should clear your browser cache or perform a hard reload in your browser:  
+> Windows: `Ctrl + F5`  
+> Mac: `Cmd + Shift + R`
 
 Don't forget the "Post-Migration" Steps at the end of this page.
 
@@ -37,14 +40,19 @@ $config['migration_version'] = 170;
 > [!CAUTION]
 > If your migration version is any number BELOW 170, first update your Cloudlog Installation to the latest version.
 
-Save the file with `Ctrl + X`, `Y`, and `Enter`  
-(Mac: `Ctrl + X`, `Y`, and `Enter`)
+Save the file with `Ctrl + X`, `Y`, and `Enter` 
 
 After changing the migration version to `170`, go back to your browser and reload Cloudlog. You can verify the correct version number in the Admin menu at `ADMIN -> Debug Information`. You can ignore messages like `Not possible, sorry.`!
 
 ![debug_migration](https://github.com/wavelog/wavelog/assets/80885850/b335325f-2379-4094-a5b1-2a5f796d300a)
 
 You have successfully downgraded your Cloudlog Installation to Version 2.6.3.
+
+**Now shut down your webserver to avoid issues while changing the configurations**  
+For Example:
+```bash
+systemctl stop apache2
+```
 
 &nbsp;
 ### If you installed Cloudlog with `git clone`
@@ -114,6 +122,12 @@ Another way would be to just log in with (S)FTP and upload the Wavelog folder an
 ### Post-Migration Steps
 
 After successfully migrating your Cloudlog Installation to Wavelog, you should check some things. 
+
+You may want to start your webserver again, after you shut it down earlier
+
+```bash
+systemctl restart apache2
+```
 
 * If you run into any issues regarding the frontend (e.g., a really big logo, something is not displayed properly), use the command to perform a hard reload in the browser: 
 
