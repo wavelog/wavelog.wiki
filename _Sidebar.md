@@ -25,6 +25,7 @@
 * [[Search]]
 * [[Label-Printing]]
 * [[Widgets]]
+    * [[Static Map Images]]
 
 ## Administration
 * [[Authentication]]
