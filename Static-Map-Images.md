@@ -1,4 +1,4 @@
-# Static Map API
+# Static Map API 
 
 >[!IMPORTANT]
 > Not yet released. Only in `dev` branch
