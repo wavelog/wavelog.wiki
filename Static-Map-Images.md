@@ -1,5 +1,8 @@
 # Static Map API
 
+>[!IMPORTANT]
+> Not yet released. Only in `dev` branch
+
 The Static Map API offers an easy way to get static map images in JPG format. This URL can configured with some options how you want the map to look like and the paste it somewhere in the World Wide Web. For example in your QRZ.com bio. 
 
 ## Usage
