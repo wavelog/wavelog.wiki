@@ -36,7 +36,6 @@ Possible `GET` Options currently implemented:
 | `contest` | shows only qso's with this contest id. Set accordingly to contest adif name (see in admin menu -> contests) |  | 
 | `start_date` | shows qso's after this date. Set `YYYY-MM-DD` |  | 
 | `end_date` | shows qso's before this date. Set `YYYY-MM-DD` |  | 
-|  ...      |  other options can be added as needed  |  |
 
 ### Example
 
