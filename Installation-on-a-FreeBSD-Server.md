@@ -16,6 +16,7 @@ This page will guide you through the steps required to install Wavelog onto a Fr
   * php-xml
   * php-zip
   * php-zlib
+  * php-gd
 
 # Installation
 ## 1. Prepare Server Stack
