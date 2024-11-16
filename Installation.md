@@ -16,6 +16,7 @@ This page will guide you through the steps required to install Wavelog onto a Li
   * php-mysql
   * php-xml
   * php-zip
+  * php-gd
 
 # Installation
 ## 1. Prepare LAMP Stack
