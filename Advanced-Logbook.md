@@ -8,3 +8,4 @@ Things you can do in the Advanced Logbook:
 * Batch edit QSOs
 * Delete QSOs
 * Show a map of filtered QSOs
+* Update QSOs from a callbook (QRZ or HamQTH)
