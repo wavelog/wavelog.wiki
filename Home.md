@@ -41,6 +41,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
     * [[SOTA CSV Export]]
 * [[Dashboard]]
 * [[Logbook]]
+    * [[Advanced Logbook]]
 * [[Logging]]
     * [[Contesting]]
     * [[QSO details]]
