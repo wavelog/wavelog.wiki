@@ -8,7 +8,7 @@ You can't find your language on the translation platform? No problem! Send a mai
 
 ### Using our Weblate Platform
 
-The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org/engage/wavelog/). Create an account and start translating your language. 
+The easiest way to start translating is to use our translation-platform [https://translate.wavelog.org](https://translate.wavelog.org/engage/wavelog/). Create an account and start translating your language. You also can edit wrong translations and correct them here. Please keep in mind that some translations are meant to be like that.
 
 Your translations will be automatically included in a Pull Request to our `dev` branch after **24 hours**. 
 
