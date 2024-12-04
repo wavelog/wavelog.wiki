@@ -16,12 +16,12 @@ If you can't find this option you may updated an existing installation. The chec
 
 ### Migrating data
 
-For new installations: 
+#### For new installations: 
 You don't have to do anything. New files will be saved in the new folder structure automatically.
 
-After updating an existing installation:**
+#### After updating an existing installation:
 
-**If you enabled the option already in version 1.1**
+**If you enabled the option in Version 1.1**
 
  1. If you have other 'non-admin' users first enable the maintenance mode (wiki how to)
  2. Copy ALL files from `userdata/qsl_card/...` to `assets/qslcard` manually
@@ -33,6 +33,6 @@ After updating an existing installation:**
  8. Now all files from the old folders will be scanned, sorted and copied to the new `userdata` folder
  9. Check manually if you can open qsl and eqsl cards in the Web UI. If everything seems right you can delete the folders `assets/qslcard` and `images/eqsl_card_images`
 
-**If you enabled the option now in version 1.2**
+**If you enabled the option now in version 1.2 or later**
 
- 1. Perform the steps 6-9 from the list above. 
+ 1. Perform only the steps 6-9 from the list above. 
