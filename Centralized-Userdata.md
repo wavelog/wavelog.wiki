@@ -23,7 +23,7 @@ You don't have to do anything. New files will be saved in the new folder structu
 
 **If you enabled the option in Version 1.1**
 
- 1. If you have other 'non-admin' users first enable the maintenance mode (wiki how to)
+ 1. If you have other 'non-admin' users first enable the maintenance mode ([wiki how to](https://github.com/wavelog/wavelog/wiki/Maintenance-Mode))
  2. Copy ALL files from `userdata/qsl_card/...` to `assets/qslcard` manually
  3. Delete `userdata/qsl_card`. You don't need it anymore as they are deprecated.
  4. Copy ALL files from `userdata/eqsl_card/...` to `images/eqsl_card_images` manually
