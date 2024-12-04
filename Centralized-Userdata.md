@@ -34,5 +34,5 @@ You don't have to do anything. New files will be saved in the new folder structu
  9. Check manually if you can open qsl and eqsl cards in the Web UI. If everything seems right you can delete the folders `assets/qslcard` and `images/eqsl_card_images`
 
 **If you enabled the option now in version 1.2 or later**
-
- 1. Perform only the steps 6-9 from the list above. 
+ 1. If you have other 'non-admin' users first enable the maintenance mode ([wiki how to](https://github.com/wavelog/wavelog/wiki/Maintenance-Mode))
+ 2. Perform only the steps 6-9 from the list above. 
