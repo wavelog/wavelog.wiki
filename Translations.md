@@ -112,15 +112,6 @@ Prints out in HTML:
 'Click <a href="https://www.wavelog.org" target="_blank">here</a> to visit the website.'
 ```
 
-This example generates two translatable strings in the po file. This is totally fine.
-```
-msgid "Click %s to visit the website."
-msgstr ""
-
-msgid "here"
-msgstr ""
-```
-
 Use `%s` for strings and `%d` for integers or floats. You can place multiple placeholders in the function aswell. They will be place in the order you define them.
 
 ```php
