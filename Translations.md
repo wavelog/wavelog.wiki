@@ -106,10 +106,10 @@ _pgettext("Verb; Lead someone", "lead");
 This is no function of gettext, but we really need this function now. Reason is that we don't want URL's in the translation files or the compiled .mo binarys for security reasons. For build inline text links we can use `sprintf()` to place variables and other stuff in the translations. This is common practice and works super easy. 
 
 ```php
-sprintf(__("Click %s to visit the website."), "<a href='https://www.wavelog.org' target='_blank'>" . __("here") . "</a>");
+sprintf(__("Click %shere%s to visit the website."), '<a href="https://www.wavelog.org" target="_blank">', '</a>');
 
 Prints out in HTML:
-"Click <a href='https://www.wavelog.org' target='_blank'>here</a> to visit the website."
+'Click <a href="https://www.wavelog.org" target="_blank">here</a> to visit the website.'
 ```
 
 This example generates two translatable strings in the po file. This is totally fine.
