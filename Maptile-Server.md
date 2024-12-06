@@ -40,7 +40,7 @@ Name of the Copyright Source:
 OpenStreetMap DE
 ``` 
 
-**Chinese Autonavi (incomplete)**
+**Chinese Autonavi**
 ```
 Maptiles Server URL:
 https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=7&x={x}&y={y}&z={z}
