@@ -22,6 +22,24 @@ Name of the Copyright Source:
 OpenStreetMap
 ``` 
 
+**OpenStreetMap German Map Descriptions**
+```
+Maptiles Server URL:                                         
+https://tile.openstreetmap.de/{z}/{x}/{y}.png
+
+Maptiles Server URL for Dark Tiles - ONLY Static Map API:    
+use default (No good provider for dark tiles, but the default has english describers instead international. So at least it's readable)
+
+Subdomain System of Maptile Server:                          
+abc
+
+URL of the Copyright Source:                                 
+https://www.openstreetmap.de/
+
+Name of the Copyright Source:                                
+OpenStreetMap DE
+``` 
+
 **Chinese Autonavi (incomplete)**
 ```
 Maptiles Server URL:
