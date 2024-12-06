@@ -25,7 +25,7 @@ OpenStreetMap
 **Chinese Autonavi (incomplete)**
 ```
 Maptiles Server URL:                                         
-https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
+https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=7&x={x}&y={y}&z={z}
 
 Maptiles Server URL for Dark Tiles - ONLY Static Map API:    
 unknown - use default
