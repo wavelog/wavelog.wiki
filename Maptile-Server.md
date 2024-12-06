@@ -6,18 +6,36 @@ You can configure another maptile server then the default one. Especially intere
 
 **OpenStreetMap International**
 ```
-Maptiles Server URL:                                         https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
-Maptiles Server URL for Dark Tiles - ONLY Static Map API:    https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png
-Subdomain System of Maptile Server:                          abc
-URL of the Copyright Source:                                 https://www.openstreetmap.org/
-Name of the Copyright Source:                                OpenStreetMap
+Maptiles Server URL:                                         
+https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
+
+Maptiles Server URL for Dark Tiles - ONLY Static Map API:    
+https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png
+
+Subdomain System of Maptile Server:                          
+abc
+
+URL of the Copyright Source:                                 
+https://www.openstreetmap.org/
+
+Name of the Copyright Source:                                
+OpenStreetMap
 ``` 
 
 **Chinese Autonavi (incomplete)**
 ```
-Maptiles Server URL:                                         https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
-Maptiles Server URL for Dark Tiles - ONLY Static Map API:    unknown - use default
-Subdomain System of Maptile Server:                          1234
-URL of the Copyright Source:                                 unknown
-Name of the Copyright Source:                                unknown
+Maptiles Server URL:                                         
+https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png
+
+Maptiles Server URL for Dark Tiles - ONLY Static Map API:    
+unknown - use default
+
+Subdomain System of Maptile Server:                          
+1234
+
+URL of the Copyright Source:                                 
+unknown
+
+Name of the Copyright Source:                                
+unknown
 ```
