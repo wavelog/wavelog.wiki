@@ -24,18 +24,18 @@ OpenStreetMap
 
 **Chinese Autonavi (incomplete)**
 ```
-Maptiles Server URL:                                         
+Maptiles Server URL:
 https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=7&x={x}&y={y}&z={z}
 
-Maptiles Server URL for Dark Tiles - ONLY Static Map API:    
-unknown - use default
+Maptiles Server URL for Dark Tiles - ONLY Static Map API:
+unknown - use default (There's no usable provider offering dark tiles. The cartocdn works in China.)
 
-Subdomain System of Maptile Server:                          
+Subdomain System of Maptile Server: 
 1234
 
-URL of the Copyright Source:                                 
-unknown
+URL of the Copyright Source:
+https://lbs.amap.com/
 
-Name of the Copyright Source:                                
-unknown
+Name of the Copyright Source:
+AutoNavi
 ```
