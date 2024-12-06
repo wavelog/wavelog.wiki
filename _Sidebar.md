@@ -34,6 +34,7 @@
 * [[Update Country Files]]
 * [[User Accounts]]
 * [[Global Options]]
+    * [[Maptile Server]]
     * [[Version Info]]
 * [[Debug]]
     * [[Centralized Userdata]]
