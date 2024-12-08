@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Due the current Pull Request #1334 this could change pretty soon. We'd recommend to wait deploying Wavelog for your Clubstation.
+> Due the current Pull Request [#1334](https://github.com/wavelog/wavelog/pull/1334) this could change pretty soon. We'd recommend to wait deploying Wavelog for your Clubstation.
 
 ---
 
