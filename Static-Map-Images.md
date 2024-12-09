@@ -15,7 +15,7 @@ See:
 
 Options:  
   
-`https://[wavelog url]/index.php/staticmap/render/[slug]/?[option0]=[value]&[option1]=[value]&[option2]=[value]
+`https://[wavelog url]/index.php/staticmap/render/[slug]/?[option0]=[value]&[option1]=[value]&[option2]=[value]`
 
 Possible `GET` Options currently implemented:
 
