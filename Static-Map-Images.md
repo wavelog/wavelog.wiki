@@ -8,6 +8,11 @@ You set the options as `GET` parameter in the URL. The base URL looks like:
   
 `https://[wavelog url]/index.php/staticmap/render/[slug]`
 
+[slug] can be defined in _Visitor site_ at the _Station Setup_
+See:
+![Enable Visitor site](https://github.com/user-attachments/assets/8802fbbb-e097-4de7-857b-7cbaf784f693)
+![Define a public slug](https://github.com/user-attachments/assets/8fef9577-b6f3-470c-9752-2434bf26ddab)
+
 Options:  
   
 `https://[wavelog url]/index.php/staticmap/render/[slug]/?[option0]=[value]&[option1]=[value]&[option2]=[value]
