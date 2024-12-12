@@ -1,92 +1,95 @@
 ## Clubstations
 
-Since **Version 1.10** Wavelog has a sophisticated support for Clubstations and Special Callsign Operations. In this documentation everything will be explained. From the setup, configuration to the usage. 
+Since **Version 1.10**, Wavelog has provided sophisticated support for Clubstations and Special Callsign Operations. This documentation explains everything you need to know, from setup and configuration to usage.
 
 > [!IMPORTANT]
-> This feature replaces the Operator Callsign Popup Feature (config item: 'special callsign')
+> This feature replaces the Operator Callsign Popup feature (config item: `'special_callsign'`).
+
 ---
-### Prerequisties
 
-Before we start setting up Clubstations in Wavelog there are some informations which are important in order to understand how the Clubstations-Feature works in Wavelog.
+### Prerequisites
 
-- "Clubstations" are basically normal users in the database which have an additional flag which marks them as a Clubstation Account. This flag can only be modified by an Wavelog Administrator (user_type == 99). 
-- Once created a Clubstation either Admins or "Club Officers" (we will talk about permissions in the next step) can add, remove oder edit users to this particular Clubstation. 
-- These users can now "impersonate" into the club account. For example: HB9AAA has it's own personal account and can switch over to the clubstation HB9BBB.
+Before setting up Clubstations in Wavelog, there are some important points to understand about how the Clubstation feature works.
+
+- **Clubstations** are essentially normal users in the database with an additional flag that marks them as a Clubstation account. This flag can only be modified by a Wavelog Administrator (`user_type == 99`).
+- Once a Clubstation is created, either Admins or **Club Officers** (we’ll discuss permissions in the next section) can add, remove, or edit users associated with the Clubstation.
+- These users can then **"impersonate"** the club account. For example, the user HB9AAA can switch to the clubstation account HB9BBB.
+
 ---
-### Permission levels
 
-There are currently only two permission levels for the Clubstations. These permission levels are INDEPENDENT of the core permission levels in Wavelog. They are defined in the 'club_permissions' table for each user per club. 
+### Permission Levels
+
+There are currently two permission levels for Clubstations. These levels are **independent** of the core permission levels in Wavelog and are defined in the `club_permissions` table for each user per club.
 
 #### Club Members
 
-Members can switch into a Clubstation and log QSOs. They are not able to edit/delete QSOs which are made by another Operator and they have some other restrictions. 
+Club Members can switch to a Clubstation and log QSOs. They cannot edit or delete QSOs made by another operator and have other restrictions.
 
 #### Club Officers
 
-Officers are like the Managers of the Clubstation. They have access like a normal Wavelog **Operator** Account (no Admin Rights for the Wavelog Installation) and can manage the Clubstation itself. They can not create completely new user accounts, this still has to be done by an Admin, but they can add existing users to a Clubstation or modifiy their permission level. Anyway a user can be Wavelog Admin and Officer for one or more clubstations at the same time.
+Club Officers act as managers of the Clubstation. They have access similar to a normal Wavelog **Operator** account (but without Admin rights for the Wavelog installation). They can manage the Clubstation by adding existing users or modifying their permission levels. However, they cannot create new user accounts—this must still be done by an Admin. A user can be both a Wavelog Admin and a Club Officer for one or more Clubstations simultaneously.
 
 #### Overview
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/d4c1e62d-47cd-43c2-a5f4-06347fbb21f7" />  
-
----
-### Setting up a Clubstation
-
-You have to be Wavelog Admin for this with access to the config.php
-
-1. To enable the clubstation feature you have to edit your `config.php` and set
-
-```
-$config['special_callsign'] = true;
-```
-
-In newer installations you can find this value in `line 691`. If not you may want to update your `config.php` manually based on `config.sample.php`.
-If this config item was already enabled because you used it for the old "Operator Callsign Popup" you don't have to change anything here. 
-  
-> [!NOTE]
-> The config item `$config['sc_hide_usermenu']` is not in use anymore.
-
-2. You now can switch over to the User Management (Admin -> User Accounts)
-
-In case you used the earlier version if clubstation setup with the Operator Dialog you may already have an user account for the clubstation. You don't have to create a completely new one. You simply can convert this user account to a clubstation. See the button "Other Actions" for this. 
-
-Otherwise you can now create a new Clubstation Account in the second table below the users table. 
-
-3. After creating a new Clubstation you can click on the button for Club Permissions
-
-<img width="217" alt="image" src="https://github.com/user-attachments/assets/725fd5e4-8bda-41ec-92ab-55c08af3e651" />
-
-This brings you to the Club Permissions Page. This is the same view a Club Officer can access.
-
-<img width="1330" alt="image" src="https://github.com/user-attachments/assets/189684a0-3564-4b27-8ef8-310dfc1356f6" />
-
-Here you can add existing users to the clubstation or modify their permission level.  
-Please Note: A Club Officer can not create completely new users. This still has to be done by an Administrator.
-
-Added users have now access to the clubstation with the defined permission level
+<img width="500" alt="Clubstation Permissions Overview" src="https://github.com/user-attachments/assets/d4c1e62d-47cd-43c2-a5f4-06347fbb21f7" />  
 
 ---
 
-### Access a Clubstation
+### Setting Up a Clubstation
 
-As already mentioned above clubstations are just like normal user accounts with a special flag on them (in the database). To access a clubstation you have to be at least member of the clubstation. If this already happened you can see an additional menu point in the upper right header menu. 
+To set up a Clubstation, you need to be a Wavelog Admin with access to the `config.php` file.
 
-<img width="487" alt="image" src="https://github.com/user-attachments/assets/f6d27a15-4f64-4db8-8854-b7d34a045859" />
+1. **Enable the Clubstation feature** by editing your `config.php` and setting:
 
-After hitting this button and clicking yes on the confirmation modal you entered successfully the clubstation.
+    ```php
+    $config['special_callsign'] = true;
+    ```
 
-<img width="487" alt="image" src="https://github.com/user-attachments/assets/f08df0d6-31d7-45e4-a9ee-71500c96902e" />
+    In newer installations, you can find this value in **line 691**. If not, you may need to update your `config.php` manually based on `config.sample.php`.  
+    If this config item was already enabled for the old "Operator Callsign Popup" feature, no changes are needed.
 
-To switch back either logout and login again or use the new "Switch back to XY" button just above the logout button.
+    > [!NOTE]
+    > The config item `$config['sc_hide_usermenu']` is no longer in use.
+
+2. Go to **User Management** (Admin → User Accounts).
+
+    If you previously set up a Clubstation using the Operator Dialog, you may already have a user account for the Clubstation. You can convert this existing account to a Clubstation by selecting the **"Other Actions"** button.
+
+    Otherwise, create a new Clubstation account in the second table below the users table.
+
+3. After creating a Clubstation, click the button for **Club Permissions**.
+
+    <img width="217" alt="Club Permissions Button" src="https://github.com/user-attachments/assets/725fd5e4-8bda-41ec-92ab-55c08af3e651" />
+
+    This will take you to the **Club Permissions Page**, which is the same view accessible to a Club Officer.
+
+    <img width="1330" alt="Club Permissions Page" src="https://github.com/user-attachments/assets/189684a0-3564-4b27-8ef8-310dfc1356f6" />
+
+    Here, you can add existing users to the Clubstation or modify their permission levels.  
+    **Note:** A Club Officer cannot create new users; this must be done by an Administrator.
+
+    Added users can now access the Clubstation with their assigned permission level.
+
+---
+
+### Accessing a Clubstation
+
+As mentioned earlier, Clubstations are normal user accounts with a special flag in the database. To access a Clubstation, you must be a member of it. Once you have been added, you will see an additional menu item in the upper right header.
+
+<img width="487" alt="Switch to Clubstation" src="https://github.com/user-attachments/assets/f6d27a15-4f64-4db8-8854-b7d34a045859" />
+
+After clicking this button and confirming the action, you will successfully switch to the Clubstation.
+
+<img width="487" alt="Clubstation Confirmation" src="https://github.com/user-attachments/assets/f08df0d6-31d7-45e4-a9ee-71500c96902e" />
+
+To switch back, either **log out and log in again** or use the **"Switch back to XY"** button located above the logout button.
 
 ---
 
 ### API Keys and Radios
 
-Each user which switched into a clubstation can have it's own API Keys and Radios. Club Members only see the API Keys and Radios they created for themselve. Club Officers see all API Keys and who created them (but others are masked). 
+Each user who switches into a Clubstation can have their own API keys and radios. Club Members can only see the API keys and radios they created themselves. Club Officers can see all API keys, including who created them, though the keys of others are masked.
 
-<img width="1259" alt="image" src="https://github.com/user-attachments/assets/e7d1f39e-58a6-423f-85fe-d8c14fb7a4cb" />
+<img width="1259" alt="API Keys and Radios" src="https://github.com/user-attachments/assets/e7d1f39e-58a6-423f-85fe-d8c14fb7a4cb" />
 
 ---
-
-
