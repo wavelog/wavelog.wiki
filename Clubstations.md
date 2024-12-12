@@ -61,7 +61,7 @@ To set up a Clubstation, you need to be a Wavelog Admin with access to the `conf
 
     <img width="217" alt="Club Permissions Button" src="https://github.com/user-attachments/assets/725fd5e4-8bda-41ec-92ab-55c08af3e651" />
 
-    This will take you to the **Club Permissions Page**, which is the same view accessible to a Club Officer.
+    This will take you to the **Club Permissions Page**, which is the same view accessible by a Club Officer.
 
     <img width="1330" alt="Club Permissions Page" src="https://github.com/user-attachments/assets/189684a0-3564-4b27-8ef8-310dfc1356f6" />
 
