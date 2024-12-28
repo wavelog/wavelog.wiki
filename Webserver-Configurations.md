@@ -63,6 +63,7 @@ server {
         # ssl_certificate_key /path/to/key.pem;
         # ssl_certificate /path/to/fullchain.pem;
         # ssl_protocols TLSv1.2 TLSv1.3;
+        # generate that file with openssl dhparam -out xxx.pem 4096
         # ssl_dhparam /path/to/dhparam.pem;
         
 
