@@ -4,8 +4,8 @@ This page will guide you through the steps required to install Wavelog onto a Li
 
 * Any modern Linux installation capable of supporting the other prerequisities.
    * Recommended:
-   * Debian 11 or 12
-   * Ubuntu 22.04
+     * Debian 11 or 12
+     * Ubuntu 22.04
 
 * Web server (e.g. Apache >= 2.4 or nginx)
 * [MySQL](https://www.mysql.com) or [MariaDB](https://mariadb.org)
@@ -91,13 +91,13 @@ The following folders need to be writable by PHP:
 Set the basic permissions (work in most cases). Don't forget to adjust the directory:
 ```bash
 directory=/var/www/html
-```
 
-```bash
-# debian:
+# debian
 sudo chown -R www-data:www-data $directory
 # arch linux / manjaro linux
 sudo chown -R http:http $directory
+
+# change permissions of directories and files
 sudo find $directory -type d -exec chmod 755 {} \;
 sudo find $directory -type f -exec chmod 664 {} \;
 ```
