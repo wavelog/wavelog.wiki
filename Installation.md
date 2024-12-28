@@ -113,6 +113,7 @@ The basic steps for creating a blank database are very similar for both MySQL an
 Let's start by using the `mysql` command to connect as the _root_ user. If your server is already configured for something else then you may have another user configured with the ability to create databases - you can substitute that username if so. Read more about connecting with the `mysql` client in [the MySQL documentation](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting).
 
 MySQL: `sudo mysql -u root -p`
+
 MariaDB: `sudo mariadb -u root -p`
 
 Now issue the following command to create a database for Wavelog, replacing `db_name` with a name of your choice, e.g. `wavelog`. Note this name down as you'll need it later for the Wavelog install wizard.
