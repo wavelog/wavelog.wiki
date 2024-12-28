@@ -2,19 +2,19 @@
 Be aware that this are example configurations. You may have to adjust these configs to fit your needs. All examples are for installations where Wavelog is _**NOT**_ installed in a subfolder.
 
 > [!TIP]
-> We only show HTTP (Port 80) configs here. We highly suggest you to configure your webserver with HTTPS (Port 443) and a valid SSL certificate. One benefit next to encrypted communication (way more safe!) is that the 'KEEP LOGIN' feature, which remembers your login for 30 days is only available when using Wavelog with HTTPS.
+> We only enable HTTP (Port 80) configs here by default. We highly suggest you to configure your webserver with HTTPS (Port 443) and a valid certificate. One benefit next to encrypted communication (way more safe!) is that the 'KEEP LOGIN' feature, which remembers your login for 30 days is only available when using Wavelog with HTTPS.
 
 ## Apache2
 
 ### Dependencies
 
 Make sure you enable the `rewrite` module
-```
+```bash
 a2enmod rewrite
 ```
 
 Copy the htaccess file
-```
+```bash
 cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 ```
 
@@ -40,11 +40,11 @@ cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 
 ### Remove `index.php` from the URL with Apache2 (Pretty URL)
 Just set `$config['index_page']` in your `application/config/config.php` to `''` 
-```
+```php
 $config['index_page'] = '';
 ```
 And restart Apache2
-```
+```bash
 systemctl restart apache2
 ```
 
@@ -56,12 +56,26 @@ server {
 	listen 80 default_server;
 	listen [::]:80 default_server;
 
+        # TLS
+        # this configuration works if the key is not encrypted, if it is encrypted, you need an additional keyfile
+        # listen [::]:443 ssl ipv6only=on default;
+        # listen *:443 default ssl;
+        # ssl_certificate_key /path/to/key.pem;
+        # ssl_certificate /path/to/fullchain.pem;
+        # ssl_protocols TLSv1.2 TLSv1.3;
+        # ssl_dhparam /path/to/dhparam.pem;
+        
+
+        # enable H2 - makes connections faster, also allows server push; needs TLS to work
+        http2 on;
+
         # it assumes that Wavelog is installed in /var/www/html. Change accordingly
 	root /var/www/html;
 
 	index index.php index.html;
 
-	server_name _;
+	server_name wavelog.example.com _;
+        server_tokens off;
 
     # index.php fallback
     location / {
@@ -98,6 +112,7 @@ server {
 
     # handle .php
     location ~ \.php(/|$) {
+        # on arch linux, the default path is /run/php-fpm/php-fpm.sock
         fastcgi_pass unix:/var/run/php/php-fpm.sock;
 
         # 404
@@ -127,6 +142,8 @@ $config['index_page'] = '';
 ```
 
 You may need to restart the webserver and php-fpm. Change the php version number if you have another version then 8.2.
-```
+```bash
 systemctl restart nginx php8.2-fpm
+# on manjaro / arch linux
+systemctl restart nginx php-fpm
 ```
