@@ -21,8 +21,9 @@ This page will guide you through the steps required to install Wavelog onto a Li
 # Installation
 ## 1. Prepare LAMP Stack
 
-Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/) or [Ubuntu LTS](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/).
+### Debian
 
+Installing a suitable operating system, database server and web server are tasks that are outside the scope of this guide but there are plenty of resources to help you get started. Have a look at these guides from DigitalOcean to set up either [Debian](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mariadb-php-lamp-stack-on-debian-11/) or [Ubuntu LTS](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-22-04/).
 
 **Once you have your LAMP stack installed**, make sure that the required PHP modules are available as not all will be installed by default:
 
@@ -37,6 +38,23 @@ sudo apt install libapache2-mod-php
 ```
 
 Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
+
+### Arch Linux / Manjaro Linux
+```bash
+# to install the LNMP stack and dependencies, you can run this command
+sudo pacman -S git nginx php-fpm php-gd php mariadb
+# this will initialize mariadb - do not execute it if you have already databases running!
+mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
+# restart mariadb
+systemctl restart mariadb
+```
+
+edit /etc/php/php.ini and uncomment the following lines
+```
+extension=gd
+extension=mysqli
+```
+
 
 ## 2. Download Wavelog using Git
 
@@ -76,7 +94,10 @@ directory=/var/www/html
 ```
 
 ```bash
+# debian:
 sudo chown -R www-data:www-data $directory
+# arch linux / manjaro linux
+sudo chown -R http:http $directory
 sudo find $directory -type d -exec chmod 755 {} \;
 sudo find $directory -type f -exec chmod 664 {} \;
 ```
@@ -91,9 +112,8 @@ The basic steps for creating a blank database are very similar for both MySQL an
 
 Let's start by using the `mysql` command to connect as the _root_ user. If your server is already configured for something else then you may have another user configured with the ability to create databases - you can substitute that username if so. Read more about connecting with the `mysql` client in [the MySQL documentation](https://dev.mysql.com/doc/mysql-getting-started/en/#mysql-getting-started-connecting).
 
-`sudo mysql -u root -p`
-
-**Note**: The `mysql` tool has the same name in both the MySQL and MariaDB packages.
+MySQL: `sudo mysql -u root -p`
+MariaDB: `sudo mariadb -u root -p`
 
 Now issue the following command to create a database for Wavelog, replacing `db_name` with a name of your choice, e.g. `wavelog`. Note this name down as you'll need it later for the Wavelog install wizard.
 
@@ -109,7 +129,12 @@ GRANT ALL PRIVILEGES ON db_name.* TO 'user1'@'localhost';
 QUIT
 ```
 
-## 5. Run the Wavelog Installer
+## 5. Configure the webserver
+
+Configure the webserver of your choice according to the [webserver configuration](Webserver-Configurations) page.
+
+
+## 6. Run the Wavelog Installer
 
 You need to run the installer. At this point, please open `<url-to-wavelog>/install` and follow the guide.
 
