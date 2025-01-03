@@ -21,3 +21,18 @@ You can run batch down-/uploading to QRZ, this is useful in case of instances wh
 
 ## Mark QSOs as uploaded
 Under ADIF Import / Export you can mark your QSOs uploaded if they are already uploaded to the QRZ Logbook.
+
+# Important information about sync-logic
+Wavelog asks QRZ for **new** QSLs after the last one which was received at Wavelog. This means - e.g.:
+- you have a QSO which was confirmed on 2023-01-01. Either because it was really confirmed or you marked it as confirmed (via UI or ADIF)
+- Wavelog will now ask QRZ for "QSLs" **after** 2023-01-01
+
+If there's a QSL which was sent to QSL **before** 2023-01-01 it'll never reach Wavelog.
+If you think this is wrong, there's a simple Workaround: Mark ALL your QSOs as "no QRZ-QSL" received. According to the above logic a new sync happens.
+
+Reasons for this behaviour:
+- Save data and computing power.
+- An already confirmed QSO doesn't need to be confirmed again
+- QRZ processes its QSLs in a straight way. they own no time-machine. Means: Either you got NOW a QSL for a QSO in the past or in the future. Never in the past. Remember: They own no time-machine
+
+The same logic is used at LoTW-Confirms
