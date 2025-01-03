@@ -28,7 +28,10 @@ Wavelog asks QRZ for **new** QSLs after the last one which was received at Wavel
 - Wavelog will now ask QRZ for "QSLs" **after** 2023-01-01
 
 If there's a QSL which was sent to QSL **before** 2023-01-01 it'll never reach Wavelog.
-If you think this is wrong, there's a simple Workaround: Mark ALL your QSOs as "no QRZ-QSL" received. According to the above logic a new sync happens.
+If you think this is wrong, there's a simple Workaround: Mark ALL your QSOs as "no QRZ-QSL" received. According to the above logic a new sync happens. This can be done in several ways:
+- Use the Logbook-Advanced with its mass-edit mode (recommended way)
+- Edit the QSOs in a single-way
+- Export them, empty your Log, edit them with a editor of choice and reupload them
 
 Reasons for this behaviour:
 - Save data and computing power.
