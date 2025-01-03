@@ -36,6 +36,6 @@ If you think this is wrong, there's a simple Workaround: Mark ALL your QSOs as "
 Reasons for this behaviour:
 - Save data and computing power.
 - An already confirmed QSO doesn't need to be confirmed again
-- QRZ processes its QSLs in a straight way. they own no time-machine. Means: Either you got NOW a QSL for a QSO in the past or in the future. Never in the past. Remember: They own no time-machine
+- QRZ processes its QSLs in a straight way. they own no time-machine. Means: Either you got NOW a QSL for a QSO which happened in the past or in the future. You'll never(!) receive a QSL which QSL-Date was in the past. Remember: They own no time-machine
 
 The same logic is used at LoTW-Confirms
