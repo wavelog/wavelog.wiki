@@ -226,3 +226,26 @@ station_ids (array!):
 * if given but no given ID was granted: Every station_id of the key-owner will be checked.
 * if given but only a few IDs were granted: The granted IDs will be checked
 * if given as string and not array: Every station_id of the key-owner will be checked.
+
+## API/version (Since 1.9.x)
+This Endpoint reports the current version of Wavelog running. A valid API-Key is required.
+
+Input format:
+```json
+{
+    "key":"YOUR_API_KEY",
+}
+```
+
+Example response:
+```json
+{
+  "status": "ok",
+  "version": "1.9.1"
+}
+```
+
+Example shell command:
+```
+curl -X "POST" "https://<WAVELOG_URL>/index.php/api/version" -H 'Content-Type: application/x-www-form-urlencoded; charset=utf-8' --data-urlencode "key=<YOUR_API_KEY>"
+```
