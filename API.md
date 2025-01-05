@@ -247,5 +247,7 @@ Example response:
 
 Example shell command:
 ```
-curl -X "POST" "https://<WAVELOG_URL>/index.php/api/version" -H 'Content-Type: application/x-www-form-urlencoded; charset=utf-8' --data-urlencode "key=<YOUR_API_KEY>"
+curl -X "POST" "https://<WAVELOG_URL>/api/version" \
+     -H 'Content-Type: application/json; charset=utf-8' \
+     -d "{\"key\":\"<YOUR_API_KEY>\"}"
 ```
