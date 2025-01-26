@@ -40,6 +40,8 @@ cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 
 ### Remove `index.php` from the URL with Apache2 (Pretty URL)
 Just set `$config['index_page']` in your `application/config/config.php` to `''` 
+>[!IMPORTANT]
+>Do not edit any file before Wavelog is successfully installed. The final editable file `aplication/config/config.php` is generated during the installation.
 ```php
 $config['index_page'] = '';
 ```
