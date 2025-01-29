@@ -11,6 +11,10 @@ SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs w
       - [RST](#rst)
       - [Reference (SOTA, POTA, IOTA, WWFF)](#reference)
       - [Gridsquare](#gridsquare)
+      - [Operator name](#operator-name)
+      - [Contest exchange](#contest-exchange)
+      - [Comments and QSL-message](#comments-and-qsl-message)
+      - [Additional fields](#additional-fields)
 
 Due to the fact that the syntax of SimpleFLE is slightly different from the original FLE, we created this Wiki to give a detailed explanation of how things work here.
 
@@ -139,23 +143,71 @@ The reference type is indicated in the QSO table by the first letter of the refe
 <img width="406" alt="image" src="https://github.com/wavelog/wavelog/assets/80885850/486111d3-c487-4994-b0fe-8d393d2390ed">
 
 ##### Special: "POTA 2fer" - Multiple Parks in POTA
-POTA activators can have multiple references. From Wavelog Version X.X.X (2024-05-29: not released yet, but feature is in `dev` branch) SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
+POTA activators can have multiple references. From Wavelog Version 1.9.0 SimpleFLE supports multiple POTA references divided by commas `,`. Make sure there is **no space** after the comma!
 
 ```
 3 HB9HGG ch-0067,ch-0068
 ```
 
 #### Gridsquare
-To set the gridsquare of your QSO partner just type the grid after the callsign or RST (but before reference). Supported are 4-10 digit locators (JN47, JO31DH56, JD46SH ...).
+To set the gridsquare of your QSO partner just type the grid after the callsign or RST (but before reference). You may prefix the gridsquare with a hash `#`. Supported are 4-10 digit locators (JN47, JO31DH56, JD46SH ...).
 
 ```
 1245 la8aja jo61dh
+1246 la8aja #jo61dh
 ```
 
 
 ## Development Progress
 
 Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
+
+### Operator name
+
+As in the FLE specification, the operator name may be set by prefixing it with the at-symbol `@`:
+
+```
+1234 dn5ce @Anne
+```
+
+### Contest exchange
+
+The contest exchange parsing differs from the original FLE specification, as it also includes non-serial / non-numeric contest-exchanges. The sent information persists between QSOs, if there is a received contest-exchange detected.
+
+Use a prefix comma (`,`) to denote sent exchange and a period (`.`) for received exchange. Both, comma and period may appear multiple times and do not need to be separated by spaces. Purely numeric characters will set the serial (technically: `srx` and `stx` ADIF-fields), whereas everything else (alphanumeric and slash) will set the exchange string (technically: `srx_string` and `stx_string` ADIF-fields).
+
+```
+2112 dn5ce ,1.12         <-- Sent 1, received 12
+2114 dn5ce ,2,EU.NM      <-- Sent 2 and EU, received NM
+2116 dn5ce ,3.123.AS     <-- Sent 3 and EU (persisted!), received 123 and AS
+```
+To clear the sent exchange use `,-`. To enable incrementing the sent serial automatically, use `,++` and disable it with `,+0`:
+
+```
+80m ,++                  <-- Set autoincrement
+2110 dn5ce .73 ,1,EU     <-- Sent 1 and EU, received 73
+2112 dn5ce .72           <-- Sent 2 and EU, received 72
+2116 dn5ce ,             <-- Sent 3 and EU, no received exchange
+2117 dn5ce ,-,8          <-- Sent 8 and no string - first all sent exchange is cleared, then the serial is set
+```
+
+### Comments and QSL-Message
+
+To include a QSL-message put it in square brackets, surround comments by angle brackets:
+
+```
+2359 dn5ce @Anne [Tnx fer fb qrq qso!] <QSO at 35wpm, fun time!> 
+```
+
+### Additional fields
+
+Using the comment-syntax, all implemented ADIF-fields may be set by naming the field, followed by a colon in the comment:
+
+```
+2312 dn5ce <tx_pwr:50> <rx_pwr:750> <darc_dok:F39> <sfi:210> <rig:QRPlabs QCX> <notes: …enter the notes-field>
+```
+
+ADIF-exports may include fields not visible in Wavelog, like `sfi` or `rx_pwr` from the example.
 
 *** 
 
