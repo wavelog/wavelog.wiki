@@ -39,7 +39,7 @@
 * [[Debug]]
     * [[Centralized Userdata]]
 * [[Maintenance Mode]]
-* [Recommended Setup for Special Callsigns and Clubs](https://github.com/wavelog/wavelog/wiki/Recommended-Setup-for-Special-Callsigns-and-Clubs)
+
 
 ## User Options
 * [[API]]
@@ -59,6 +59,10 @@
 * [QRZ Logbook](https://github.com/wavelog/Wavelog/wiki/QRZ-Logbook-Synchronisation)
 * [[WSJT X Integration]]
 * [Third Party Tools](https://github.com/wavelog/Wavelog/wiki/Third-Party-Tools)
+
+## Clubstations
+* [Recommended Setup for Special Callsigns and Clubs](https://github.com/wavelog/wavelog/wiki/Recommended-Setup-for-Special-Callsigns-and-Clubs)
+* [Clubstations Overview](https://github.com/wavelog/wavelog/wiki/Clubstations)
 
 ## Troubleshooting
 * [[Theme Issues]]
