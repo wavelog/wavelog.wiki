@@ -11,10 +11,10 @@ SimpleFLE ("Simple Fast Log Entry") is a syntax-based way to log multiple QSOs w
       - [RST](#rst)
       - [Reference (SOTA, POTA, IOTA, WWFF)](#reference)
       - [Gridsquare](#gridsquare)
-      - [Operator name](#operator-name)
-      - [Contest exchange](#contest-exchange)
-      - [Comments and QSL-message](#comments-and-qsl-message)
-      - [Additional fields](#additional-fields)
+      - [Operator name](#operator-name) (since v2.0)
+      - [Contest exchange](#contest-exchange) (since v2.0)
+      - [Comments and QSL-message](#comments-and-qsl-message) (since v2.0)
+      - [Additional fields](#additional-fields) (since v2.0)
 
 Due to the fact that the syntax of SimpleFLE is slightly different from the original FLE, we created this Wiki to give a detailed explanation of how things work here.
 
@@ -157,12 +157,7 @@ To set the gridsquare of your QSO partner just type the grid after the callsign 
 1246 la8aja #jo61dh
 ```
 
-
-## Development Progress
-
-Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
-
-### Operator name
+#### Operator name
 
 As in the FLE specification, the operator name may be set by prefixing it with the at-symbol `@`:
 
@@ -170,7 +165,7 @@ As in the FLE specification, the operator name may be set by prefixing it with t
 1234 dn5ce @Anne
 ```
 
-### Contest exchange
+#### Contest exchange
 
 The contest exchange parsing differs from the original FLE specification, as it also includes non-serial / non-numeric contest-exchanges. The sent information persists between QSOs, if there is a received contest-exchange detected.
 
@@ -191,7 +186,7 @@ To clear the sent exchange use `,-`. To enable incrementing the sent serial auto
 2117 dn5ce ,-,8          <-- Sent 8 and no string - first all sent exchange is cleared, then the serial is set
 ```
 
-### Comments and QSL-Message
+#### Comments and QSL-Message
 
 To include a QSL-message put it in square brackets, surround comments by angle brackets:
 
@@ -199,7 +194,7 @@ To include a QSL-message put it in square brackets, surround comments by angle b
 2359 dn5ce @Anne [Tnx fer fb qrq qso!] <QSO at 35wpm, fun time!> 
 ```
 
-### Additional fields
+#### Additional fields
 
 Using the comment-syntax, all implemented ADIF-fields may be set by naming the field, followed by a colon in the comment:
 
@@ -208,6 +203,11 @@ Using the comment-syntax, all implemented ADIF-fields may be set by naming the f
 ```
 
 ADIF-exports may include fields not visible in Wavelog, like `sfi` or `rx_pwr` from the example.
+
+## Development Progress
+
+Currently in work is a "Callbook Lookup" feature to lookup callsigns automatically [from the set callbook](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup).
+
 
 *** 
 
