@@ -227,7 +227,7 @@ station_ids (array!):
 * if given but only a few IDs were granted: The granted IDs will be checked
 * if given as string and not array: Every station_id of the key-owner will be checked.
 
-## API/version (Since 1.9.x)
+## API/version (Since 2.0)
 This Endpoint reports the current version of Wavelog running. A valid API-Key is required.
 
 Input format:
@@ -241,7 +241,7 @@ Example response:
 ```json
 {
   "status": "ok",
-  "version": "1.9.1"
+  "version": "2.0"
 }
 ```
 
