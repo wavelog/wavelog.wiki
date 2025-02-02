@@ -80,12 +80,11 @@ On the 1st of every month at 02:20
 
 ### Questions?
 Check out our [discussions area](https://github.com/wavelog/wavelog/discussions)! .
-
+---
 
 ### docker-compose.yaml
 
 ```
----
 services:
   wavelog-db:
     image: mariadb:11.3
