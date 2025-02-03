@@ -2,7 +2,9 @@
 <img width="1328" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/d1ff14aa-90ea-4b9d-800e-57dc4d49389b">
 
 
-The Dashboard is the page after login, as well as the standard top bar menu and map it gives a list of the most recently made QSOs in the logbook, and some high level statistics on QSOs, Countries worked, and QSL cards. The map only shows contacts made in the last 7 days, on the logbook page it shows the contacts listed on that page.
+The Dashboard is the page displayed right after the login. It shows the top bar menu, the map, and a list of the most recently made QSOs in the logbook, along with some high level statistics on QSOs, Countries worked, and QSL cards. 
+
+The map shows contacts from the list of the most recently made QSOs displayed below the map. By default, this table shows 20 latest contacts. However, this number can be configured in your account settings. NOTE: The number of map plots do not need to exactly match the number of QSOs in the list, as some map plots may overlap (for example, if you have multiple contacts to the same DXCC without precise gridsquares).
 
 ### Menu options
 
