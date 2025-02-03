@@ -26,3 +26,6 @@ The general tab allows to add additional information like IOTA or SOTA reference
 You'll want to edit a qso for a number of reasons like adding grid-square, or updating the QSLing information. This is possible by going to the "Logbook" section then clicking the icon on the right hand side of each QSO. 
 ### Deleting a QSO
 You can delete a QSO by going to "Logbook" -> then selecting a QSO you want to edit, once in this section your displayed the option to "Delete QSO"
+
+### Previous contacts list
+By default, last 5 contacts are displayed. This number is configurable in the account settings.
