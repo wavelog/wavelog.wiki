@@ -34,3 +34,8 @@ New on Cluster:
 
 Current TRX and already worked:
 ![TRX is here, and Call has been worked](https://github.com/wavelog/Wavelog/assets/1410708/5d2dbd10-3a33-4fe9-b6e2-97345f7da6e9)
+
+### Tips
+Did you know?
+* You can easily filter the Spots by typing in search-terms a the searchfield on top of the cluster. There's even an enhanced syntax available. E.g.: Type in `!POTA` and you won't see POTA Spots. You can also combine terms like `!FT8 Italy` -> Shows all Spots with DXCC Italy, but no FT8-Spots and so on.
+* Click on the DXCC-Column, and you'll see where you've already worked the DXCC and where it may be missing
