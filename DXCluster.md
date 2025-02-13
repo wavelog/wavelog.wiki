@@ -8,7 +8,7 @@ Go (as Admin) to Admin -> Global Options -> DXCluster and fill in the values:
 * "Maximum Age of spots": The spots will disappear after that minutes.
 * "Show spots which are spotted...": That continent will be preselected for you and your Users at BandMap/BandList
 
-![Image of DXCluster-Settings](https://github.com/wavelog/wavelog/assets/13950650/26818eb8-4312-4e37-b2e0-f0a270de90f6)
+![Image of DXCluster-Settings](https://github.com/user-attachments/assets/5aa0df93-1efd-4d42-85c1-dd2e2ea53895)
 
 If you want to use your own DXCluster-Cache you can download/install a copy from [here](https://github.com/int2001/DXClusterAPI)
 
