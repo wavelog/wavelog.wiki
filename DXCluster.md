@@ -30,10 +30,10 @@ If you like to save space within BandMap or BandList, there's a small triangle a
 * Green Callsign: Already worked on this Band
 
 New on Cluster:
-![New on the Cluster](https://github.com/wavelog/Wavelog/assets/1410708/efafecf1-3853-4391-816e-348244307e69)
+![New on the Cluster](https://github.com/user-attachments/assets/3207f03f-b1d9-46bc-8e6b-df280da4bf43)
 
 Current TRX and already worked:
-![TRX is here, and Call has been worked](https://github.com/wavelog/Wavelog/assets/1410708/5d2dbd10-3a33-4fe9-b6e2-97345f7da6e9)
+![TRX is here, and Call has been worked](https://github.com/user-attachments/assets/2fdcb7e4-6136-4952-afd4-9a73ccff1e95)
 
 ### Tips
 Did you know?
