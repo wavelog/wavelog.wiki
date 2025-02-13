@@ -251,3 +251,78 @@ curl -X "POST" "https://<WAVELOG_URL>/api/version" \
      -H 'Content-Type: application/json; charset=utf-8' \
      -d "{\"key\":\"<YOUR_API_KEY>\"}"
 ```
+
+## API/get_wp_stats (Since 2.01)
+This Endpoint reports statistics about number of QSOs total, current year and per mode.
+
+Input format:
+```json
+{
+    "key":"YOUR_API_KEY",
+    "station_id":"YOUR_STATION_ID",
+}
+```
+
+Example response:
+```json
+{
+  "status": "successful",
+  "message": "Export successful",
+  "statistics": {
+    "totalalltime": [
+      {
+        "count": "28"
+      }
+    ],
+    "totalthisyear": [
+      {
+        "count": "7"
+      }
+    ],
+    "totalgroupedmodes": [
+      {
+        "count": "7",
+        "col_mode": "CW",
+        "col_submode": null
+      },
+      {
+        "count": "6",
+        "col_mode": "FM",
+        "col_submode": null
+      },
+      {
+        "count": "5",
+        "col_mode": "FSK441",
+        "col_submode": null
+      },
+      {
+        "count": "4",
+        "col_mode": "FT8",
+        "col_submode": null
+      },
+      {
+        "count": "3",
+        "col_mode": "JT65",
+        "col_submode": null
+      },
+      {
+        "count": "2",
+        "col_mode": "JT65",
+        "col_submode": "JT65A"
+      },
+      {
+        "count": "1",
+        "col_mode": "SSB",
+        "col_submode": null
+      }
+    ]
+  }
+}
+```
+
+Example shell command:
+```
+curl -X "POST" "https://<WAVELOG_URL>/api/get_wp_stats" \
+     -H 'Content-Type: application/json; charset=utf-8' \
+     -d "{\"key\":\"<YOUR_API_KEY>\", \"station_id\":\"<YOUR_STATION_ID>\"}"
+```
