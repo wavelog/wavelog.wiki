@@ -252,7 +252,7 @@ curl -X "POST" "https://<WAVELOG_URL>/api/version" \
      -d "{\"key\":\"<YOUR_API_KEY>\"}"
 ```
 
-## API/get_wp_stats (Since 2.01)
+## API/get_wp_stats (Since 2.0.1)
 This Endpoint reports statistics about number of QSOs total, current year and per mode.
 
 Input format:
