@@ -1,4 +1,5 @@
 > Note this feature requires a paid subscription to QRZ.
+**> NOTE2: This does not download QSOs from QRZ. The only download that happens, is confirmations.**
 
 Wavelog allows QRZ Logbook QSO push, this allows you to send any QSOs logged to the third party service. Setup of this feature is simple.
 
