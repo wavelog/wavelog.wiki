@@ -1,3 +1,4 @@
-Widgets are little gadgets which can be used in third-party services.
+Widgets are little gadgets/add-ons, which can be embedded i.e. on websites and third-party services.
 
 * [[Static Map Images]]
+* [[On-Air Widget]]
