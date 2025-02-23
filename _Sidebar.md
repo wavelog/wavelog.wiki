@@ -26,6 +26,7 @@
 * [[Label-Printing]]
 * [[Widgets]]
     * [[Static Map Images]]
+    * [[On Air Widget]]
 
 ## Administration
 * [[Authentication]]
