@@ -1,4 +1,4 @@
-Translating Wavelog is a big task and needs continuous contributions from the community. We already have 19 additional languages (August 2024) that are partially translated in addition to our base language, English. To improve the translations and add more languages in the future, we need the help of all users and the international hamradio community.
+Translating Wavelog is a big task and needs continuous contributions from the community. We already have 26 additional languages (March 2025) that are partially translated in addition to our base language, English. To improve the translations and add more languages in the future, we need the help of all users and the international hamradio community.
 
 To make translating Wavelog as easy as possible, we stopped working with the CodeIgniter built-in language engine and switched over to `gettext()` and `po` files, which brings a huge benefit to our development workflow.
 
