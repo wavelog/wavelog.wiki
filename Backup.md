@@ -1,27 +1,61 @@
-The backup section allows you to download copies of your notes and all ADIF entries at the moment, this will be expanded to other features.
+## Instance-Backup:
 
-You can automate the ADIF backup and the Notes backup. To do it via CRON, you need to make a read-only API key, and provide it.
-```bash
-# Backup ADIF for all station locations related to API-key (and user), every day at midnight
-0 0 * * * curl --silent https://<URL-To-Wavelog>/index.php/backup/adif/<APIKEY> &>/dev/null
+To Backup your whole instance, we recommend two things:
+1.) Database Backup
+2.) Filesystem Backup.
 
-# Backup NOTES for user related to API-key, every day at midnight
-0 0 * * * curl --silent https://<URL-To-Wavelog>/index.php/backup/notes/<APIKEY> &>/dev/null
+Here is an **example** how you can do that, if you're on a linux-Machine like Debian/Ubuntu:
+
+`apt install borgbackup backupninja`
+
+Create two files at `/etc/backup.d`:
+First one: `10-db.mysql`:
+```
+### backupninja mysql config file ###
+
+databases   = all
+backupdir   = /var/backups/mysql
+hotcopy     = no
+sqldump     = yes
+compress    = yes
+configfile = /etc/mysql/debian.cnf
+sqldumpoptions= --skip-lock-tables
+dbusername = [root_at_db]
+dbpassword = [root_pass]
+dbhost = 127.0.0.1
+```
+Second one: `90.borg`:
+```
+## for more options see
+## - example.borg
+## - http://borgbackup.readthedocs.io/en/stable
+
+[source]
+include = /var/spool/cron/crontabs
+include = /var/backups
+include = /var/www
+
+## for more info see : borg prune -h
+prune = yes
+keep = "15d"
+
+[dest]
+directory = /backup/my_wavelog
+host = localhost
+port = 22
+user = root
+archive = {now:%Y-%m-%dT%H:%M:%S}
+compression = lz4
+encryption = none
+passphrase =
 ```
 
-If you want to download the backups by a cronjob on a regular basis you can use the following shell script. It initiates the backup and downloads the file afterwards. Replace <API_KEY> and <WAVELOG_URL> with your appropriate values.
+After you've done that, your system creates a full-backup of database, wavelog and it's (e)QSL-Cards and so on every night at 01:00. 
 
-```sh
-#!/bin/sh
-API_KEY="<API_KEY>"
-WAVELOG_URL="<WAVELOG_URL>"
+The backup will be stored at `/backup/my_wavelog`. you can access it via `borg mount /backup/my_wavelog /mnt` easily. 
 
-ADIF_BACKUP_FILE=`wget -qO - $WAVELOG_URL/index.php/backup/adif/$API_KEY | grep "The backup of your log completed successfully" | sed -e "s#.*/backup/\(logbook_...._.._.._.._.._..\.adi\).*#\1#"`
-echo "Downloading $ADIF_BACKUP_FILE."
-wget -q $WAVELOG_URL/backup/$ADIF_BACKUP_FILE
+After mounting you've the last 15days in subfolders in `/mnt`. Don't forget to umount (`borg umount /mnt`) after restoring it.
 
-NOTES_BACKUP_FILE=`wget -qO - $WAVELOG_URL/index.php/backup/notes/$API_KEY | grep "The backup of your notes completed successfully" | sed -e "s#.*/backup/\(notes_...._.._.._.._.._..\.xml\).*#\1#"`
-echo "Downloading $NOTES_BACKUP_FILE."
-wget -q $WAVELOG_URL/backup/$NOTES_BACKUP_FILE
-exit 0
-```
+For more informations about the toolchain have a look at backupninja and borgbackup.
+
+This is only one way / one example for a backupsolution.
