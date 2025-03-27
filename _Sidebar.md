@@ -37,6 +37,7 @@
 * [[Global Options]]
     * [[Maptile Server]]
     * [[Version Info]]
+    * [[Hams-Of-Note]]
 * [[Debug]]
     * [[Centralized Userdata]]
 * [[Maintenance Mode]]
