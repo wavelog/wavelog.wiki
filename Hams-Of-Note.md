@@ -8,8 +8,8 @@ However, you are able to modify the source for that data, by changing it at the 
 ![image](https://github.com/user-attachments/assets/c164f69a-a40b-4290-af75-04b262a3a70d)
 
 Please use a URL, which is reachable from your Wavelog-Instance.
-Don't forget to enable the cronjob for it in cronmanager or update it manually via the Admin --> Debug - Menue 
-The Format for the file is quite simple. It's a txt-file containing the Call of the ham, and a small note.
+Don't forget to enable the cronjob for it in cronmanager or update it manually via the Admin --> Debug - Menu.
+The format for the file is quite simple. It's a txt-file containing the Call of the ham, and a small note.
 
 e.g.:
 ```
@@ -18,6 +18,6 @@ CA4LL A special Call for the List
 OT3R1 Another Call, but with a Link: [@Description of the link which will be shown](https://the_link_itself)
 ```
 
-in this example you've two hams of note in your list. Whenever a User types in one of those calls (CA4LL or OT3R1) a small annotation below the call-field (at qso-form) with the information will be shown. See example for N7JTT. The icon (The farmer in the picture) is a simple UTF8-Symbol which was added to the description at the file.
+in this example you've two hams of note in your list. Whenever a user types in one of those calls (CA4LL or OT3R1) a small annotation below the call-field (at qso-form) with the information will be shown. See example for N7JTT. The icon (The farmer in the picture) is a simple UTF8-Symbol which was added to the description at the file.
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/8c478c30-822b-427b-8faf-74eedc194376" />
