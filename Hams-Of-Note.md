@@ -20,6 +20,13 @@ OT3R1 Another Call, but with a Link: [@Description of the link which will be sho
 
 in this example you've two hams of note in your list. Whenever a user types in one of those calls (CA4LL or OT3R1) a small annotation below the call-field (at qso-form) with the information will be shown. See example for N7JTT. The icon (The farmer in the picture) is a simple UTF8-Symbol which was added to the description at the file.
 
+### Important:
+- Each line has be at least terminated with a LF (LineFeed).
+- The [space] after the Call is the seperator for Call and description.
+- Description could contain a link-description in brackets (`[]`) and the link itself in round brackets (`()`)
+
+### How it looks:
+
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/8c478c30-822b-427b-8faf-74eedc194376" />
 
 ## ProTip:
