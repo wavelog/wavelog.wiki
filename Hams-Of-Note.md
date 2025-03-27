@@ -21,3 +21,6 @@ OT3R1 Another Call, but with a Link: [@Description of the link which will be sho
 in this example you've two hams of note in your list. Whenever a user types in one of those calls (CA4LL or OT3R1) a small annotation below the call-field (at qso-form) with the information will be shown. See example for N7JTT. The icon (The farmer in the picture) is a simple UTF8-Symbol which was added to the description at the file.
 
 <img width="449" alt="image" src="https://github.com/user-attachments/assets/8c478c30-822b-427b-8faf-74eedc194376" />
+
+## ProTip:
+If you want to combine different Files, just concatenate them to one file there where you host/provide the file. Use your favourite Text-Editor, generate the file with a shellscript, php or whatever tool you have.
