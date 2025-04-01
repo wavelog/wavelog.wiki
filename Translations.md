@@ -16,7 +16,7 @@ So you don't have to do anything more then translating. So easy :)
 
 [![Übersetzungsstatus](https://translate.wavelog.org/widget/wavelog/main-translation/open-graph.png)](https://translate.wavelog.org/engage/wavelog/)
 
-### Translate manually or with other software
+### Translate manually or with other software (not recommended)
 
 If you are skilled with other software like "Poedit" or you like to just translate directly in the code you can do following.
 
