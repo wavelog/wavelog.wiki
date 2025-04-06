@@ -4,7 +4,7 @@ The Wavelog API allows you to interact with Wavelog via third-party tools, this 
 
 At any time you can come to this section and delete keys to remove access.
 
-## API/QSO/
+## api/qso/
 
 The QSO function allows you to send ADIF QSO strings via JSON to be imported into Wavelog, dupe checking is handled on the fly and you can send more than one QSO at a time.
 
@@ -27,7 +27,7 @@ curl -X POST https://<WAVELOG_URL>/index.php/api/qso -H "Content-Type: applicati
 
 * station_profile_id - This can be found when editing a station profile its a number and displayed in the URL string.
 
-## API/get_contacts_adif
+## api/get_contacts_adif
 
 This function allows you to stream json-embedded ADIF Exports from Wavelog for integration with 3rd-party software.
 
@@ -52,7 +52,7 @@ Output format:
 }
 ```
 
-## API/Radio
+## api/radio
 
 ### Standard Radio API Call
 
@@ -99,7 +99,7 @@ Output format:
 }
 ```
 
-## API/logbook_check_callsign
+## api/logbook_check_callsign
 
 This allows you to check if a callsign is in the logbook
 
@@ -112,7 +112,7 @@ This allows you to check if a callsign is in the logbook
 }
 ```
 
-## API/logbook_check_grid
+## api/logbook_check_grid
 
 This allows you to check if a grid is in the logbook
 
@@ -125,7 +125,7 @@ This allows you to check if a grid is in the logbook
 }
 ```
 
-## API/statistics
+## api/statistics
 
 Returns the active profile stats that would show on the dashboard
 
@@ -138,7 +138,7 @@ For this to work via V2 of Wavelog and public access (i.e. not logged in) you ne
 
 [https://your.wavelog.url/index.php/api/statistics/clPutYourApiKeyHere](https://your.wavelog.url/index.php/api/statistics/clPutYourApiKeyHere)
 
-## API/station_info
+## api/station_info
 
 Returns information about stations (logbook locations) belonging to the user who has the corresponding API key:
 
@@ -227,7 +227,7 @@ station_ids (array!):
 * if given but only a few IDs were granted: The granted IDs will be checked
 * if given as string and not array: Every station_id of the key-owner will be checked.
 
-## API/version (Since 2.0)
+## api/version (Since 2.0)
 This Endpoint reports the current version of Wavelog running. A valid API-Key is required.
 
 Input format:
@@ -252,7 +252,7 @@ curl -X "POST" "https://<WAVELOG_URL>/api/version" \
      -d "{\"key\":\"<YOUR_API_KEY>\"}"
 ```
 
-## API/get_wp_stats (Since 2.0.1)
+## api/get_wp_stats (Since 2.0.1)
 This Endpoint reports statistics about number of QSOs total, current year and per mode.
 
 Input format:
