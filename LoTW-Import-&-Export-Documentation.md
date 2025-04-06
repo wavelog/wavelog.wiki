@@ -13,9 +13,11 @@ If you haven't uploaded any certificates you will get a notification to upload o
 
 ## Downloading QSO Matches
 
-There are two methods of importing data from LOTW, the first requires an ADIF file to exported from the LOTW website then uploaded to Wavelog for checking. The second method pulls data directly from the LOTW website. This is accessed via the LoTW Import button.
+There are two methods of importing data from LOTW, the first requires an ADIF file to exported from the LOTW website then uploaded to Wavelog for checking. Follow the instructions on the import page to generate the correct file and import it.
 
-If you'd prefer it was automatic if you run the sync cron details below it will automatically download matches.
+The second method pulls data directly from the LOTW website. **To enable this mode, the account must have a username and password set on the account settings page (`<domain>/user/edit/<number>`), under third-party services.** The `.p12` certificate is used for uploading logs, but not for downloading matches. (For US-based 1x1 callsign stations, the username and password should be for the primary account that requested the LOTW certificate for the 1x1, since you will not have a LOTW login for the 1x1 itself.)
+
+The automatic pull from the website is run via the `lotw_lotw_upload` cron job in Cronmanager; it cannot be run manually. (The screenshot showing a button above is out of date.) 
 
 ## P12 File Uploading
 
@@ -31,16 +33,7 @@ Wavelog builds the TQ8 file based on data you provide with the **Station Locatio
 
 ## Background Processes
 
-Uploading to Logbook of the World is done by firing off the PHP script that reads all the Station Locations and looks for matches in certificates, its not recommended to run this script in real-time, this adds unnecessary pressure on LoTW's servers so I'd suggest every hour or two.
-
-```bash
-0 */1 * * * curl --silent <URL-To-Wavelog->/index.php/lotw/lotw_upload &>/dev/null
-```
-
-**Scripts Functions**
-
-* Uploads any new QSOs to LoTW
-* Downloads any matches available at the time.
+Uploading to (using certificates) and downloading from (using a username and password) LOTW is handled by the `lotw_lotw_upload` cron job in Cronmanager. This should run no more frequently than every hour or two.
 
 ## Notes for certain regions
 
