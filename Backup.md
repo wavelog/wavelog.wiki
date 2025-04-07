@@ -59,3 +59,77 @@ After mounting you've the last 15days in subfolders in `/mnt`. Don't forget to u
 For more informations about the toolchain have a look at backupninja and borgbackup.
 
 This is only one way / one example for a backupsolution.
+
+## Docker-Backup
+This is another backup method that stops the docker containers before the backup and restarts them after the backup is done to ensure the integrity of the database. Stopping the container is essential to avoid data loss.
+Change the values according to your needs and put the file into `/etc/borgmatic/wavelog.yaml`:
+```
+
+source_directories:
+    - /home/phil/docker/wavelog
+
+# A required list of local or remote repositories with paths and
+# optional labels (which can be used with the --repository flag to
+# select a repository). Tildes are expanded. Multiple repositories are
+# backed up to in sequence. Borg placeholders can be used. See the
+# output of "borg help placeholders" for details. See ssh_command for
+# SSH options like identity file or port. If systemd service is used,
+# then add local repository paths in the systemd service file to the
+# ReadWritePaths list. Prior to borgmatic 1.7.10, repositories was a
+# list of plain path strings.
+repositories:
+    - path: ssh://user@host:22/./borgmatic/docker-wavelog
+      label: backupserver
+
+# Passphrase to unlock the encryption key with. Only use on
+# repositories that were initialized with passphrase/repokey/keyfile
+# encryption. Quote the value if it contains punctuation, so it parses
+# correctly. And backslash any quote or backslash literals as well.
+# Defaults to not set.
+# encryption_passphrase: "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
+encryption_passphrase: changeme
+
+# Keep all archives within this time interval.
+# keep_within: 3H
+
+# Number of secondly archives to keep.
+# keep_secondly: 60
+
+# Number of minutely archives to keep.
+# keep_minutely: 60
+
+# Number of hourly archives to keep.
+# keep_hourly: 24
+
+# Number of daily archives to keep.
+keep_daily: 31
+
+# Number of weekly archives to keep.
+# keep_weekly: 4
+
+# Number of monthly archives to keep.
+keep_monthly: 6
+
+# Number of yearly archives to keep.
+keep_yearly: 1
+
+# Stop docker container before backup to ensure database integrity; restart containers after backup.
+before_backup:
+  - docker compose -f /home/phil/docker/wavelog/docker-compose.yml down
+after_backup:
+  - docker compose -f /home/phil/docker/wavelog/docker-compose.yml up -d
+```
+Then add a systemd timer file (`/etc/systemd/system/borgmatic-wavelog.timer`) that schedules the backups. I run them at 04:20 and 15:30 each day:
+```
+[Unit]
+Description=Run Borgmatic Backup for wavelog
+
+[Timer]
+OnCalendar=*-*-* 04:20:00
+OnCalendar=*-*-* 15:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target
+```
+Reload systemd to apply the timer: `sudo systemctl daemon-reload`
