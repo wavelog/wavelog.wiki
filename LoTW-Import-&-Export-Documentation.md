@@ -1,4 +1,4 @@
-Wavelog allows full interaction with the ARRL Logbook of the World system, both for uploading and downloading of QSOs, this is accessed via _**Admin -> LoTW**_ via the main menu and you will see something similar to the screenshot below.
+Wavelog allows full interaction with the ARRL Logbook of the World system, both for uploading and downloading of QSOs, this is accessed via _**Admin -> Third Party Services -> Logbook of the world via the main menu and you will see something similar to the screenshot below.
 
 <img width="1346" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/6fbbb426-ecef-4fd7-a3df-70e1b28cc5c4">
 
