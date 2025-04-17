@@ -24,6 +24,7 @@ in this example you've two hams of note in your list. Whenever a user types in o
 - Each line has be at least terminated with a LF (LineFeed).
 - The [space] after the Call is the seperator for Call and description.
 - Description could contain a link-description in brackets (`[]`) and the link itself in round brackets (`()`)
+- Keep the description short. The DB-Col can hold 256 Characters (UTF8!) at maximum
 
 ### How it looks:
 
