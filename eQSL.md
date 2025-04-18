@@ -3,6 +3,7 @@ The eQSL functions synchronizes your log with the actual state in eQSL.cc. This 
 ## Basic Setup
 * You must have provided your eQSL login details within your user profile; your eQSL.cc username is your callsign for that account.
 * You must have provided an eQSL QTH Nickname for each station profile you use, using the station locator on both Wavelog and eQSL.cc is a useful way to distinguish it.
+* The QSOs you want to upload to eQSL MUST be within the start/end-ranges and your Call which was setup by you at eQSL. 
 
 ## Upload QSOs
 When you select **Upload QSOs** you will be presented a list of QSOs that haven't been sent to the eQSL system, check the list and then press **Upload QSOs** once this is successful, the QSO will be marked as sent within the database.
