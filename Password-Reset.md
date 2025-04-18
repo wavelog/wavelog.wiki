@@ -24,6 +24,8 @@ $ php password.php thisismynewpassword
 
 Use the output string as value for the column user_password for the desired user account in the MySQL table (wavelog.)users.
 
+### Quick Solution 
+
 And here is the hint for the even lazier OM:
 
-Set the hash to "$2y$10$GEC9KcLJae5Bhwtabd5jJOi49h0uODskozZ2vrrnJZ1EY5BB6NyYq" and use "AskDK9JCforThePassword" as password. Don't forget to re-set your password after login ;-)
+Set the hash to `$2y$10$GEC9KcLJae5Bhwtabd5jJOi49h0uODskozZ2vrrnJZ1EY5BB6NyYq` and use `AskDK9JCforThePassword` as password. Don't forget to change your password after login ;-)
