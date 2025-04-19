@@ -17,6 +17,9 @@ This page will guide you through the steps required to install Wavelog onto a Li
   * php-xml
   * php-zip
   * php-gd
+* Of course a web browser.
+  * Absolute minimum resolution for viewport: 1024x768 (no official support!)
+  * Recommended minimum resolution of the browser viewport: >=HD
 
 # Installation
 ## 1. Prepare LAMP Stack
