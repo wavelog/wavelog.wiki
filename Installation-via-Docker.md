@@ -6,10 +6,10 @@ You can find the latest master-Image at "Packages".
 ## How to install/Use?
 
 1. Create a docker-compose-file like the one at the bottom here.
-2. Adjust your exposed port (if you like) and change passwords (but remember them!)
-3. Paste the docker-compose.yaml to your NAS/DockerStation/QNAP/Synology and run it.
+2. Adjust the exposed port (if you like, default is 8086) and change database password (but remember them!)
+3. Run the docker compose with `docker compose up -d`.
 4. Wavelog is now online at http://[docker-machine]:[exposed-port - default 8086]/
-5. For first time installation follow the installer. Hostname for the DB is "wavelog-db" (unless changed). Credentials see yaml
+5. For first time installation follow the installer. Hostname for the DB is "**wavelog-db**" (unless changed). Credentials see yaml
 6. Enjoy using Wavelog
 
 ### Updating
