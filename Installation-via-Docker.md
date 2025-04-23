@@ -34,7 +34,7 @@ In the Docker version of Wavelog is the Cronmanager enabled per default. You can
 Check out our [discussions area](https://github.com/wavelog/wavelog/discussions)! .
 ---
 
-### docker-compose.yaml
+### docker-compose.yml
 
 ```
 services:
