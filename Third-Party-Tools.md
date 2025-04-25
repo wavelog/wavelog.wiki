@@ -1,17 +1,20 @@
 Directory of all third-party tools that can integrate with Wavelog.
 
-## Rig Control
+# Rig Control
 
 * [WLGate](https://github.com/wavelog/WaveLogGate) FLRig and UDP-Integration for CAT Connectivity (e.g.: WSJT-X and CAT to Wavelog). Available for Win, Mac and Linux
 * [Wavelog_CI_V](https://github.com/dg9vh/Wavelog_CI_V) Wavelog CI-V (Icom) Connector on ESP32
 * [WLBridge4TRX](https://github.com/zone11/WLBridge4TRX) WLbridge for Yaesu, Elecraft and other radios
 * [CloudlogTCI](https://github.com/anthonydiiorio/CloudlogTCI) TCI bridge for [Expert Electronics](https://eesdr.com/en/)
 
-## Offline Logbooks
+# Offline Logbooks
 
 * [cloudLogOffline](https://github.com/myzinsky/cloudLogOffline)
 
-## Tools
+# Tools
+## Important Information (even if obvious!)
+If you're using multiple 3rd-party tools (e.g. Gridtracker in combination with WSJT-X and WavelogGate) make sure that **ONLY ONE** Tool emits the QSOs to Wavelog. Otherwise you may receive errors regarding dupes, because every tool tries to send the same QSO to Wavelog.
+ 
 
 * [GridTracker](https://gridtracker.org/) Automatically log and map WSJT modes
 * [fldigi_log](https://github.com/DL3EL/FLDigi_Log) synch qrg & mode and automatically upload new entries from FLDigi
