@@ -1,6 +1,6 @@
 ## Clubstations
 
-Since **Version 1.10**, Wavelog has provided sophisticated support for Clubstations and Special Callsign Operations. This documentation explains everything you need to know, from setup and configuration to usage.
+Since **Version 2.0**, Wavelog has provided sophisticated support for Clubstations and Special Callsign Operations. This documentation explains everything you need to know, from setup and configuration to usage.
 
 > [!IMPORTANT]
 > This feature replaces the Operator Callsign Popup feature (config item: `'special_callsign'`).
