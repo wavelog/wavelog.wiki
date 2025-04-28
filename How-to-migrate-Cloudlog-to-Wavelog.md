@@ -129,7 +129,7 @@ You may want to start your webserver again, after you shut it down earlier
 systemctl restart apache2
 ```
 
-> [!NOTE]
+> [!IMPORTANT]
 > The first pageload after restarting apache2 can take quite a while due to database migrations and changes which are necessary and triggered by the first page load. So don't worry and be patient :)
 
 > [!NOTE]
