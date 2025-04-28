@@ -129,10 +129,13 @@ You may want to start your webserver again, after you shut it down earlier
 systemctl restart apache2
 ```
 
-* If you run into any issues regarding the frontend (e.g., a really big logo, something is not displayed properly), use the command to perform a hard reload in the browser: 
+> [!NOTE]
+> The first pageload after restarting apache2 can take quite a while due to database migrations and changes which are necessary and triggered by the first page load. So don't worry and be patient :)
 
-   Windows: `Ctrl + F5`  
-   Mac: `Cmd + Shift + R`
+> [!NOTE]
+> After the migration, you should clear your browser cache or perform a hard reload in your browser:  
+> Windows: `Ctrl + F5`  
+> Mac: `Cmd + Shift + R`
 
 * Check your current configuration `application/config/config.php` and compare it against the sample config `application/config/config.sample.php`. You should make sure that your current configuration contains the same stuff as the sample config. For example you want to set `$config['app_name']` to "Wavelog".
 
