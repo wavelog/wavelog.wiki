@@ -2,9 +2,9 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 
 ### Using the Cron Manager
 
-Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu in the submenu 'Cron Manager'. The Cronmanager needs at least PHP Version 8.1 to work. 
+Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu within the submenu 'Cron Manager'. The Cronmanager needs at least PHP Version 8.1 to work. 
 
-To make the Cron Manager working you need to set up one real cronjob which is running every minute:
+To get the Cron Manager working you need to set up one real cronjob which is running every minute:
 
 ```bash
 # Wavelog Master Cron
@@ -15,18 +15,18 @@ To make the Cron Manager working you need to set up one real cronjob which is ru
 After setting up this master cronjob you have to wait at least one minute before you see more details in the Cron Manager. Reload the page after waiting 60 seconds. Now you can edit the interval of the job using the common cron format ([more Info here](https://en.wikipedia.org/wiki/Cron)) or disable/enable jobs with just one click.  
 
 > [!IMPORTANT]
-> Currently it's not supported to add/remove jobs directly in the WebUI.
+> Currently, adding/removing jobs via the WebUI is not supported.
 
 > [!TIP]
 > The cronmanager currently needs plain HTTP **or** HTTPS with a **valid** SSL certificate. If you use HTTPS with a self-signed certificate you need to set `$config['cron_allow_insecure'] = true;` in your `config.php`. This adds the `-k` (`--insecure`) to the curl logic. You also need to add this flag to the mastercron.
 
 > [!TIP]
-> The cronmanager uses by default for internal calls the url configured as `$config['base_url']` within the config.php. If this url is not reachable from the host where wavelog is installed (this could happen especially when using a [docker setup](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)) the cronmanager would fail. For such cases it is possible to configure a url which should be used for local, internal calls using `$config['local_url']` within the config.php. For a setup within a docker container this snipplet would do the job:
+> By default, the cronmanager uses the url configured as `$config['base_url']` within config.php when making internal calls. If this url is not reachable from the host where wavelog is installed (this could happen especially when using a [docker setup](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)) the cronmanager will fail. For such cases it is possible to configure a url which should be used for local, internal calls using `$config['local_url']` within the config.php. For a setup within a docker container this snippet would do the job:
 `$config['local_url'] = 'http://localhost/';`
 
 ### Manual Cronjobs
 
-If you don't want to use the Cron Manager you can use regular server cronjobs like the following recommended cronjobs.
+If you don't want to use the Cron Manager you can use regular server cronjobs. A list of recommended cronjobs are below.
 
 ```bash
 # Upload QSOs to Club Log (ignore cron job if this integration is not required)
