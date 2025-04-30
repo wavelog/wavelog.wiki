@@ -74,7 +74,7 @@ Now we can copy the data. We make a copy of the docker compose file and compress
 ```
 cp docker-compose.yml $BACKUP_DIR/
 sudo tar czf "$BACKUP_DIR/wavelog_volumes_$(date +%F).tar.gz" -C /var/lib/docker/volumes $(sudo find /var/lib/docker/volumes -maxdepth 1 -type d -name 'wavelog*' -printf '%f\n')
-``
+```
 
 To restore a backup copy the docker compose file and decompress the tar.gz file
 ```
