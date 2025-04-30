@@ -60,13 +60,36 @@ For more informations about the toolchain have a look at backupninja and borgbac
 
 This is only one way / one example for a backupsolution.
 
-## Docker-Backup
+## Docker-Backup manually
+A manual backup of your docker container is quite easy. To make sure data is consistent we have to stop the container first. 
+```
+sudo docker compose down
+```
+In the next step we define the backup path and making sure it exists.** Don't run this command as root**
+```
+BACKUP_DIR=/home/$USER/wavelog_backup
+mkdir -p $BACKUP_DIR
+```
+Now we can copy the data. We make a copy of the docker compose file and compress the docker volumes into a tar.gz file
+```
+cp docker-compose.yml $BACKUP_DIR/
+sudo tar czf "$BACKUP_DIR/wavelog_volumes_$(date +%F).tar.gz" -C /var/lib/docker/volumes $(sudo find /var/lib/docker/volumes -maxdepth 1 -type d -name 'wavelog*' -printf '%f\n')
+``
+
+To restore a backup copy the docker compose file and decompress the tar.gz file
+```
+sudo tar xzf wavelog_volumes_2025-04-30.tar.gz -C /var/lib/docker/volumes
+```
+
+
+## Docker-Backup with Borg
 This is another backup method that stops the docker containers before the backup and restarts them after the backup is done to ensure the integrity of the database. Stopping the container is essential to avoid data loss.
 Change the values according to your needs and put the file into `/etc/borgmatic/wavelog.yaml`:
 ```
 
 source_directories:
     - /home/phil/docker/wavelog
+    - /var/lib/docker/volumes/wavelog*
 
 # A required list of local or remote repositories with paths and
 # optional labels (which can be used with the --repository flag to
