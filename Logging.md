@@ -3,7 +3,7 @@ Clicking the QSO drop-down menu provides two options, **Live QSO** and **Post QS
 - Live QSO option has a real-time, per-second precision clock, and can also use information from the radio CAT interface to populate fields such as the frequency. 
 - Post QSO should be used to log contacts that don't need those fields mentioned above to be populated automatically.
 
-![QSO Entry Area](https://github.com/user-attachments/assets/6bbab0e8-5d82-4471-ae69-d6e498cfdc58)
+![QSO Entry Area](https://github.com/user-attachments/assets/d8fbc10a-7dae-4238-9d65-6682bdbdc742)
 
 After a callsign is entered, and the next field is selected, Wavelog will check qrz.com for details of the entered callsign and populate fields automatically with details if they are available.
 
