@@ -18,6 +18,13 @@ Below the map, the few previous contacts from your logbook are displayed. By def
 
 While post-logging a QSO there is a shortcut for entering date and time: You can enter the date as "202109902" and it is automatically re-formatted to be "2021-09-02". Same goes for time. You can enter the time as "1413" and it is re-formatted to "14:13".
 
+### RST - Readability Signal Tone
+
+**RST (S)** is the code sent by you to your contact.
+**RST (R)** is the code received by you from your contact.
+
+For more information, please refer to the [R-S-T system](https://en.wikipedia.org/wiki/R-S-T_system) Wikipedia page.
+
 ### Satellite tab
 
 The satellite tab enables satellite name and mode to be entered from drop down menus, this also populates the frequency, band and mode fields in the QSO tab.
