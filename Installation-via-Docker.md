@@ -98,3 +98,7 @@ server {
 ```
 
 It is recommended to support https. See [webserver configuration](Webserver-Configurations) for a more detailed example config.
+
+## Database connection
+Once you access your Wavelog installation, you will have to provide information to the database within the install wizzard.
+As per the docker compose file, your database name is 'wavelog', your user and password are 'wavelog' as well (Make sure to change at least the password). Your hostname for the database is 'wavelog-db', just as the service name. If you change the service name, so will the host of the database.
