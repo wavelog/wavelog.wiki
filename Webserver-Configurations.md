@@ -11,7 +11,7 @@ Be aware that this are example configurations. You may have to adjust these conf
 
 Make sure you enable the `rewrite` module
 
-```
+```bash
 a2enmod rewrite
 ```
 
