@@ -1,4 +1,5 @@
 # Some Example Configs
+
 Be aware that this are example configurations. You may have to adjust these configs to fit your needs. All examples are for installations where Wavelog is _**NOT**_ installed in a subfolder.
 
 > [!TIP]
@@ -9,16 +10,19 @@ Be aware that this are example configurations. You may have to adjust these conf
 ### Dependencies
 
 Make sure you enable the `rewrite` module
+
 ```bash
 a2enmod rewrite
 ```
 
 Copy the htaccess file
+
 ```bash
 cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 ```
 
 ### Configuration
+
 ```
 <VirtualHost *:80>
 
@@ -39,13 +43,18 @@ cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 ```
 
 ### Remove `index.php` from the URL with Apache2 (Pretty URL)
-Just set `$config['index_page']` in your `application/config/config.php` to `''` 
->[!IMPORTANT]
->Do not edit any file before Wavelog is successfully installed. The final editable file `aplication/config/config.php` is generated during the installation.
+
+Just set `$config['index_page']` in your `application/config/config.php` to `''`
+
+> [!IMPORTANT]
+> Do not edit any file before Wavelog is successfully installed. The final editable file `aplication/config/config.php` is generated during the installation.
+
 ```php
 $config['index_page'] = '';
 ```
+
 And restart Apache2
+
 ```bash
 systemctl restart apache2
 ```
@@ -53,10 +62,11 @@ systemctl restart apache2
 ## Nginx
 
 ### Configuration
+
 ```
 server {
-	listen 80 default_server;
-	listen [::]:80 default_server;
+ listen 80 default_server;
+ listen [::]:80 default_server;
 
         # TLS
         # this configuration works if the key is not encrypted, if it is encrypted, you need an additional keyfile
@@ -67,17 +77,17 @@ server {
         # ssl_protocols TLSv1.2 TLSv1.3;
         # generate that file with openssl dhparam -out xxx.pem 4096
         # ssl_dhparam /path/to/dhparam.pem;
-        
+
 
         # enable H2 - makes connections faster, also allows server push; needs TLS to work
         http2 on;
 
         # it assumes that Wavelog is installed in /var/www/html. Change accordingly
-	root /var/www/html;
+        root /var/www/html;
 
-	index index.php index.html;
+        index index.php index.html;
 
-	server_name wavelog.example.com _;
+        server_name wavelog.example.com _;
         server_tokens off;
 
     # index.php fallback
@@ -99,7 +109,7 @@ server {
     location ~* \.(?:css(\.map)?|js(\.map)?|jpe?g|png|gif|ico|cur|heic|webp|tiff?|mp3|m4a|aac|ogg|midi?|wav|mp4|mov|webm|mpe?g|avi|ogv|flv|wmv)$ {
         expires 7d;
     }
-    
+
     # svg, fonts
     location ~* \.(?:svgz?|ttf|ttc|otf|eot|woff2?)$ {
         add_header Access-Control-Allow-Origin "*";
@@ -134,17 +144,20 @@ server {
         fastcgi_param DOCUMENT_ROOT   $realpath_root;
         fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
         fastcgi_param PATH_INFO       $fastcgi_path_info;
-    } 
+    }
 }
 ```
 
 ### Remove `index.php` from the URL with Nginx (Pretty URL)
-Just set `$config['index_page']` in your `application/config/config.php` to `''` 
+
+Just set `$config['index_page']` in your `application/config/config.php` to `''`
+
 ```
 $config['index_page'] = '';
 ```
 
 You may need to restart the webserver and php-fpm. Change the php version number if you have another version then 8.2.
+
 ```bash
 systemctl restart nginx php8.2-fpm
 # on manjaro / arch linux
