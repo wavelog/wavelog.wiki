@@ -94,6 +94,12 @@ server {
         try_files $uri $uri/ /index.php?$query_string;
     }
 
+    # deny access to hidden files
+    location ~ /\. {
+        deny all;
+        return 403;
+    }
+
     # favicon.ico
     location = /favicon.ico {
         log_not_found off;
