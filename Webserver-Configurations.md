@@ -100,6 +100,12 @@ server {
         return 403;
     }
 
+    # deny access to application/
+    location ~ /application {
+        deny all;
+        return 403;
+    }
+
     # favicon.ico
     location = /favicon.ico {
         log_not_found off;
