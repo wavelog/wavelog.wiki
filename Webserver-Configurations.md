@@ -23,7 +23,7 @@ cp /var/www/html/htaccess.sample /var/www/html/.htaccess
 
 ### Configuration
 
-```
+```apache
 <VirtualHost *:80>
 
         ServerAdmin webmaster@localhost
@@ -63,7 +63,7 @@ systemctl restart apache2
 
 ### Configuration
 
-```
+```nginx
 server {
  listen 80 default_server;
  listen [::]:80 default_server;
@@ -152,7 +152,7 @@ server {
 
 Just set `$config['index_page']` in your `application/config/config.php` to `''`
 
-```
+```php
 $config['index_page'] = '';
 ```
 
