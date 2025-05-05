@@ -11,7 +11,7 @@ Be aware that this are example configurations. You may have to adjust these conf
 
 Make sure you enable the `rewrite` module
 
-```bash
+```
 a2enmod rewrite
 ```
 
@@ -65,30 +65,29 @@ systemctl restart apache2
 
 ```nginx
 server {
- listen 80 default_server;
- listen [::]:80 default_server;
+    listen 80 default_server;
+    listen [::]:80 default_server;
 
-        # TLS
-        # this configuration works if the key is not encrypted, if it is encrypted, you need an additional keyfile
-        # listen [::]:443 ssl ipv6only=on default;
-        # listen *:443 default ssl;
-        # ssl_certificate_key /path/to/key.pem;
-        # ssl_certificate /path/to/fullchain.pem;
-        # ssl_protocols TLSv1.2 TLSv1.3;
-        # generate that file with openssl dhparam -out xxx.pem 4096
-        # ssl_dhparam /path/to/dhparam.pem;
+    # TLS
+    # this configuration works if the key is not encrypted, if it is encrypted, you need an additional keyfile
+    # listen [::]:443 ssl ipv6only=on default;
+    # listen *:443 default ssl;
+    # ssl_certificate_key /path/to/key.pem;
+    # ssl_certificate /path/to/fullchain.pem;
+    # ssl_protocols TLSv1.2 TLSv1.3;
+    # generate that file with openssl dhparam -out xxx.pem 4096
+    # ssl_dhparam /path/to/dhparam.pem;
 
+    # enable H2 - makes connections faster, also allows server push; needs TLS to work
+    http2 on;
 
-        # enable H2 - makes connections faster, also allows server push; needs TLS to work
-        http2 on;
+    # it assumes that Wavelog is installed in /var/www/html. Change accordingly
+    root /var/www/html;
 
-        # it assumes that Wavelog is installed in /var/www/html. Change accordingly
-        root /var/www/html;
+    index index.php index.html;
 
-        index index.php index.html;
-
-        server_name wavelog.example.com _;
-        server_tokens off;
+    server_name wavelog.example.com _;
+    server_tokens off;
 
     # index.php fallback
     location / {
@@ -113,7 +112,7 @@ server {
     # svg, fonts
     location ~* \.(?:svgz?|ttf|ttc|otf|eot|woff2?)$ {
         add_header Access-Control-Allow-Origin "*";
-        expires    7d;
+        expires 7d;
     }
 
     ## gzip (optional)
@@ -129,21 +128,21 @@ server {
         fastcgi_pass unix:/var/run/php/php-fpm.sock;
 
         # 404
-        try_files                     $fastcgi_script_name =404;
+        try_files $fastcgi_script_name =404;
 
         # default fastcgi_params
-        include                       fastcgi_params;
+        include fastcgi_params;
 
         # fastcgi settings
-        fastcgi_index                 index.php;
-        fastcgi_buffers               8 16k;
-        fastcgi_buffer_size           32k;
+        fastcgi_index index.php;
+        fastcgi_buffers 8 16k;
+        fastcgi_buffer_size 32k;
 
         # fastcgi params
-        fastcgi_split_path_info       ^(.+\.php)(/.*)$;
-        fastcgi_param DOCUMENT_ROOT   $realpath_root;
+        fastcgi_split_path_info ^(.+\.php)(/.*)$;
+        fastcgi_param DOCUMENT_ROOT $realpath_root;
         fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
-        fastcgi_param PATH_INFO       $fastcgi_path_info;
+        fastcgi_param PATH_INFO $fastcgi_path_info;
     }
 }
 ```
