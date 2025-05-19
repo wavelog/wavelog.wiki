@@ -1,6 +1,7 @@
 ## Maptile Server Options
 
 You can configure another maptile server then the default one. Especially interesting is this for chinese hams. 
+Settings can be found at **Admin > Global Options > Maptile Server**
 
 ### Tested Map Servers
 
