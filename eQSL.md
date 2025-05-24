@@ -1,5 +1,10 @@
 The eQSL functions synchronizes your log with the actual state in eQSL.cc. This means Wavelog can handle all your eQSL tasks without you needing to login.
 
+# Important (for all 3rd party services)
+Wavelog WON'T Download your full log.
+You need to have the QSO already in your log. Wavelog ONLY uses the 3rd party-services for QSL (confirmations).
+Once a confirmation (for a logged entry) is fetched from eQSL, you can view the picture of the card
+
 ## Basic Setup
 * You must have provided your eQSL login details within your user profile; your eQSL.cc username is your callsign for that account.
 * You must have provided an eQSL QTH Nickname for each station profile you use, using the station locator on both Wavelog and eQSL.cc is a useful way to distinguish it.
