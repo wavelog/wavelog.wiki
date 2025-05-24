@@ -1,3 +1,9 @@
+# Important (for all 3rd party services)
+Wavelog WON'T Download your full log.
+You need to have the QSO already in your log. Wavelog ONLY uses the 3rd party-services for QSL (confirmations).
+Once a confirmation (for a logged entry) is fetched you'll see a "green downpointing arrow" indicating the QSO has been confirmed.
+
+# LoTW
 Wavelog allows interaction with the ARRL Logbook of the World system, both for uploading QSOs and downloading confirmations. This is accessed via _**Admin -> Third Party Services -> Logbook of the World via the main menu and you will see something similar to the screenshot below.
 
 <img width="1346" alt="image" src="https://github.com/wavelog/wavelog/assets/1410708/6fbbb426-ecef-4fd7-a3df-70e1b28cc5c4">
