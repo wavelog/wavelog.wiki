@@ -1,3 +1,8 @@
+# Important (for all 3rd party services)
+Wavelog WON'T Download your full log.
+You need to have the QSO already in your log. Wavelog ONLY uses the 3rd party-services for QSL (confirmations).
+Once a confirmation (for a logged entry) is fetched you'll see a "green downpointing arrow" indicating the QSO has been confirmed.
+
 Club Log integration at the moment inside Wavelog is a bit clunky I'll admit, but we will improve it over time, to set up syncing within Wavelog edit the user you have logged in with.
 In the edit screen at the bottom, you will see it requesting
 
