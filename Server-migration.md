@@ -1,5 +1,3 @@
-# Server Migration
-
 _This is for non-docker installs_
 
 If you want to move your wavelog instance to another server, and maintain all your information, one method is as follows:
