@@ -41,6 +41,7 @@
 * [[Debug]]
     * [[Centralized Userdata]]
 * [[Maintenance Mode]]
+* [Migrate servers](https://github.com/wavelog/wavelog/wiki/Server-migration)
 
 
 ## User Options
