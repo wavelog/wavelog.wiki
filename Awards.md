@@ -8,3 +8,4 @@ In this section you would find some statistics about different award-programmes 
 * [[WAS]]
 * [[VUCC]]
 * [[IOTA]]
+* [[WAP]]
