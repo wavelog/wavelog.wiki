@@ -5,6 +5,12 @@ Wavelog WON'T Download your full log.
 You need to have the QSO already in your log. Wavelog ONLY uses the 3rd party-services for QSL (confirmations).
 Once a confirmation (for a logged entry) is fetched from eQSL, you can view the picture of the card
 
+# Read (Common Pitfalls with eQSL):
+* eQSL treats every location (called "Nickname" in their universe) as an OWN Account with OWN Credential-Set. This means: if you change the password for your "default-qth" at eQSL, all other "QTHs / Nicknames" will still have the old password. Make sure to change EVERY password.
+* Wavelog automatically removes your credentials from wavelog, if eQSL returns "Wrong password / User not found". this is for security reasons, to prevent eQSL from blocking your account or the whole instance. Details can be found at the application-log of wavelog (see `./application/logs` and `./application/config/config.php` for correct loglevel)
+* eQSL doesn't support "overlapping" QTHs. Every QTH/Nick at eQSL needs a own "validity". If you try to upload QSOs to a QTH/Nickname which is out of the daterange, eQSL answers with an error, which may cause removing the credentials.
+* to be continued...
+
 ## Basic Setup
 * You must have provided your eQSL login details within your user profile; your eQSL.cc username is your callsign for that account.
 * You must have provided an eQSL QTH Nickname for each station profile you use, using the station locator on both Wavelog and eQSL.cc is a useful way to distinguish it.
