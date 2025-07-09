@@ -6,6 +6,8 @@ Content:
 - [Docker Installations](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#docker-installations)  
 - [File Based Installs / git](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#normal-file-based-installs-or-git-based-installations)  
 
+For a solution with public available SSL certificates google for "certbot" or use the [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager). For latter you will need some advanced config parameters - a hint for that can be found here: https://github.com/wavelog/wavelog/discussions/1231#discussioncomment-13698583
+
 ---
 
 > [!IMPORTANT]
