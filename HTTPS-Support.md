@@ -1,9 +1,12 @@
 Wavelog does not directly come with https built in (Why you can read [here](https://github.com/wavelog/wavelog/discussions/2131)). But we offer some ways how you can Wavelog with https enabled. 
 
+---
+
 Content:  
-  [Docker Installations](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#docker-installations)
-    [Nginx Proxy Manager](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#Nginx-Proxy-Manager)
-  [File Based Installs / git](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#normal-file-based-installs-or-git-based-installations)
+- [Docker Installations](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#docker-installations)  
+- [File Based Installs / git](https://github.com/wavelog/wavelog/wiki/HTTPS-Support#normal-file-based-installs-or-git-based-installations)  
+
+---
 
 > [!IMPORTANT]
 > Please note that this is just an IDEA how you could enabled https for your docker installation. We do not offer any personal support for that. Help yourself please
