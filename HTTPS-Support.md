@@ -21,7 +21,7 @@ And create the nginx configuration in there
 ```
 nano nginx/nginx.conf
 ```
-The nginx/nginx.conf
+## nginx/nginx.conf
 ```
 events {
     worker_connections 1024;
@@ -116,7 +116,7 @@ rm nginx/ssl/wavelog.csr
 > [!IMPORTANT]
 > These certificates are only selfsigned certificates. For valid certs you have to use LetsEncrypt. Check out the internet.
 
-The docker-compose.yml
+## docker-compose.yml
 ```
 services:
   wavelog-db:
