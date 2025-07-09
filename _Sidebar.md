@@ -10,6 +10,7 @@
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
 * [Migrate Cloudlog to Wavelog](https://github.com/wavelog/Wavelog/wiki/How-to-migrate-Cloudlog-to-Wavelog)
+* [[HTTPS Support]]
 
 ## Usage
 * [[Dashboard]]
