@@ -14,8 +14,17 @@ You can find the latest master-Image at "Packages".
 
 ### Updating
 1. Stop your Stack/Container
-2. Repull the image (e.g. `docker pull ghcr.io/wavelog/wavelog:latest`)
-3. Start it (`docker-compose up -d`)
+```bash
+docker compose down
+```
+2. Repull the image
+```bash
+docker compose pull
+```
+3. Start it
+```bash
+docker compose up -d
+```
 
 Did you know? Adding [Watchtower](https://containrrr.dev/watchtower/) to your stack keeps wavelog up2date 
 
