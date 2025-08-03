@@ -49,6 +49,7 @@
 ## User Options
 * [[API]]
 * [[Station Profiles]]
+  * [Details about Station Profiles/Locations](https://github.com/wavelog/wavelog/wiki/Station-Profiles---Locations.-a-deeper-look)
 * [Radio Interface](https://github.com/wavelog/Wavelog/wiki/Radio-Interface)
 * [[ADIF Import / Export]]
 * [Logbook of The World](https://github.com/wavelog/Wavelog/wiki/LoTW-Import-&-Export-Documentation)
