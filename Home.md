@@ -32,6 +32,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * **User Dropdown**
     * [[API]]
     * [[Station Profiles]]
+        * [A deeper look into station-profiles](https://github.com/wavelog/wavelog/wiki/Station-Profiles---Locations.-a-deeper-look)
     * [[QSO Modes]]
     * [[Contesting]]
     * [Radio Interface](https://github.com/wavelog/Wavelog/wiki/Radio-Interface)
