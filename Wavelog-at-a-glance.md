@@ -1,12 +1,12 @@
-# Wavelog
-
 ## What is it?
 - Your new primary logbook.
 - Self-hosted.
+- Multi-User prepared/enabled (install, invite your friends/clubmembers)
 - Reachable from anywhere with any browsing device.
 - Central hub for **your** QSOs.
 - Distribute QSOs from one platform to third-party QSL services.
 - Many features, to name a few:
+  - Permissionmanagement for Clubstations
   - Powerful analytics.
   - Maps for worked entities (DXCC, Grid, States, etc.).
   - APIs for third-party tools.
