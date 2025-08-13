@@ -21,7 +21,7 @@ When you select **Upload QSOs** you will be presented a list of QSOs that haven'
 
 ### Debugging issues
 
-If you're having problems uploading, you can enable debugging inside Wavelog by turning it on in `/application/config/config.php` and then checking the log files within `/application/logs`.
+If you're having problems uploading, you can enable debugging inside Wavelog by turning it on in `/application/config/config.php` (look for `log_threshold`) and then checking the log files within `/application/logs`.
 
 ## Importing
 Go to the Usermenu at the right, and navigate to eQSL.
