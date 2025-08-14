@@ -101,6 +101,9 @@ Make sure the email is set up in the global options, and the email address is co
 * Call - displays all QSOs in the log for the callsign
 * Date / Time - displays all QSOs on the given date with time +- 3000 seconds
 
+### The request never shows up
+* A duplicate check is implemented so that a new request on the same date/band and mode can't be done.
+
 # OQRS Scenario
 The requester enters your OQRS page. The page can be presented with either:
 1. A dropdown to choose the location to search
