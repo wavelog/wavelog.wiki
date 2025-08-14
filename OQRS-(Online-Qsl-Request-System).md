@@ -40,14 +40,34 @@ Email must be set up in the client for this to work. Once this option is enabled
 If you want some text to be displayed for this location when a user enters the OQRS for this location. 
 
 
-# Widget
-IF you want to use the widget, you need to setup a public slug.
-when that is done, embed the OQRS request form on your website:
-```
-<iframe name="iframe" src="[WAVELOG URL]/widgets/oqrs/[CALLSIGN]" height="220" width="670" frameborder="0"></iframe>
-```
+## Add iframe of OQRS Request
+Simple iFrame Widget which can be placed in a QRZ.com Bio or on any other website which allows iframes
+image:
 
-More information here https://github.com/wavelog/wavelog/wiki/OQRS-(Online-Qsl-Request-System)#add-iframe-of-oqrs-request
+
+To use this widget place it somewhere with this iframe code:
+
+`<iframe name="iframe" src="[WAVELOG URL]/widgets/oqrs/[SLUG]" height="220" width="670" frameborder="0"></iframe>`
+
+Important
+
+Due the fact that this HTML is not responsive yet I recommend to stick with height="220" width="670" in the iframe. You may have to play a little bit with these settings to find the right spot.
+Options
+
+The Widget is customizable. Currently available options:
+
+* `theme`
+
+Choose the theme widget with one of the themes in Wavelog
+Example: `theme=darkly`
+
+
+The Widgetlogo is a link which shows per default on Wavelog's Github Repo (https://github.com/wavelog/wavelog). You can set your public view page instead by defining the public slug of the particular logbook.
+Example: `slug=hb9hil`
+
+To add options just place them as GET parameter in the URL like this:
+
+`[WAVELOG URL]/widgets/oqrs/[SLUG]?theme=darkly`
 
 # OQRS View
 View and manage submitted QSL requests.
