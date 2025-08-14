@@ -1,47 +1,72 @@
-To enable OQRS, edit station location and enable it there. 
-If you want email alerts, enable it. Remember that this needs a setup under Admin -> Global Options and Email.
-To include any special information regarding QSL'ing, add this under OQRS text. 
+# OQRS - Online QSL Request System
 
-To handle OQRS requests, go to user dropdown (the one with your callsign) and go to OQRS Requests.
+What is OQRS?
+The Online QSL Request System (OQRS) is a convenient web-based service that allows amateur radio operators to request QSL cards for confirmed contacts (QSOs) without the need to send a traditional paper QSL or postal mail. It streamlines the process by allowing users to:
 
-OQRS that match, are automatically added for QSLPrint. These can be printed/exported under Print Requested QSLs.
+* Submit QSL requests electronically
+* Choose between direct or bureau QSL options
+* Save time, reduce postage costs, and improve accuracy
 
-Grouping is now possible, so that a search can be done in all station locations with OQRS enabled.
+OQRS is commonly used by DXpeditions, contest stations, and operators with high QSO volumes to manage QSLing efficiently while offering a reliable service to those who want confirmation of their contacts.
 
-Go to Admin -> Global options -> OQRS to enable.
+# How to enable
+* Go to station setup
+* Edit visitor site and fill a slug to be used in the url. This can be your callsign if you want. Click save when done.
+* Edit the locations, and enable OQRS for those locations where you want to use OQRS.
 
-A global OQRS text can be set under options too. This text is displayed on top of the OQRS page.
+# User Options
 
-Link for the OQRS page is https://<wavelog-url/index.php/oqrs.
+### Global text
+The text set here, will be shown at the top of the public OQRS page.
 
-## Add iframe of OQRS Request
+### Grouped search
+When enabled, all locations enabled for the user will be searched. If disabled, the user must select the location to search.
 
-Simple iFrame Widget which can be placed in a QRZ.com Bio or on any other website which allows iframes
-image:
+### Show station location name in grouped search results
+When enabled, the name of the location will be show in the QSO search result table.
+
+### Automatic OQRS matching
+If disabled, you need to manually check the log and add the label for printing.
+
+# Location Options
+
+### OQRS Enabled
+To enable OQRS for a location, set this to on.
+
+### OQRS Email alert
+Email must be set up in the client for this to work. Once this option is enabled, you will receive an email when someone submits an OQRS. The email will be sent to the email set in your user preferences.
+
+### OQRS Text
+If you want some text to be displayed for this location when a user enters the OQRS for this location. 
 
 
+# Widget
+IF you want to use the widget, you need to setup a public slug.
+when that is done, embed the OQRS request form on your website:
+```
+<iframe name="iframe" src="[WAVELOG URL]/widgets/oqrs/[CALLSIGN]" height="220" width="670" frameborder="0"></iframe>
+```
 
-To use this widget place it somewhere with this iframe code:
+More information here https://github.com/wavelog/wavelog/wiki/OQRS-(Online-Qsl-Request-System)#add-iframe-of-oqrs-request
 
-`<iframe name="iframe" src="[WAVELOG URL]/widgets/oqrs/[CALLSIGN]" height="220" width="670" frameborder="0"></iframe>`
+# OQRS View
+View and manage submitted QSL requests.
 
-Important
+Filter by location, callsign and status. This is the main view where you can see the incoming OQRS requests, and process them as needed.
 
-Due the fact that this HTML is not responsive yet I recommend to stick with height="220" width="670" in the iframe. You may have to play a little bit with these settings to find the right spot.
-Options
+### Print Label
+The OQRS will be set to done when you print the label and mark the QSL card as sent.
+You can also use the OQRS view to set the status of a request to done.
 
-The Widget is customizable. Currently available options:
+# F.A.Q.
 
-* `theme`
+### What is automatch?
+For this to work, the automatch option needs to be on. If someone requests a QSL card, and it is found in the system within 30 minutes from the given time, it will automatically be matched to this QSO.
 
-Choose the theme widget with one of the themes in Wavelog
-Example: `theme=darkly`
+Without it on, you need to find and link the QSO in your logbook to the OQRS request.
 
-* `slug`
+### Why do I need to have a QSO match set on the OQRS request?
+You need to have a match so that the system can print a label for you, and you can have the QSL marked as sent. If no match, you have no connection between the QSO and the request.
 
-The Widgetlogo is a link which shows per default on Wavelog's Github Repo (https://github.com/wavelog/wavelog). You can set your public view page instead by defining the public slug of the particular logbook.
-Example: `slug=hb9hil`
-
-To add options just place them as GET parameter in the URL like this:
-
-`[WAVELOG URL]/widgets/oqrs/[CALLSIGN]?theme=darkly&slug=hb9hil`
+### Why is no email sent?
+Make sure the email is set up in the global options, and the email address is correct in the user settings.
