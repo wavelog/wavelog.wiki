@@ -62,8 +62,7 @@ Choose the theme widget with one of the themes in Wavelog
 Example: `theme=darkly`
 
 
-The Widgetlogo is a link which shows per default on Wavelog's Github Repo (https://github.com/wavelog/wavelog). You can set your public view page instead by defining the public slug of the particular logbook.
-Example: `slug=hb9hil`
+The Widgetlogo is a link which shows per default on Wavelog's Github Repo (https://github.com/wavelog/wavelog).
 
 To add options just place them as GET parameter in the URL like this:
 
