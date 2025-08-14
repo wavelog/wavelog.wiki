@@ -96,3 +96,10 @@ Make sure the email is set up in the global options, and the email address is co
 * Done / sent - The request has been processed and the QSL has been sent.
 * Pending - The request is still being processed.
 * Rejected - The request has been rejected and will not be processed.
+
+# OQRS Scenario
+The requester enters your OQRS page. The page can be presented with either:
+1. A dropdown to choose the location to search
+2. Just a search box to search all locations at once. This is enabled with the grouped search option.
+
+When the requester is done with searching, and have filled in necessary information, the OQRS request will be stored in the database waiting to be processed. If you have automatch enabled, Wavelog will try to find the corresponding QSO to match to the request. The status will be set to "Pending", and a label is added to the print queue. Once the label is printed and the QSL is set to sent, the request will be set as "Done". If a match is not found, the status will be set to "Open request".
