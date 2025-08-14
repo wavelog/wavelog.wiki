@@ -97,6 +97,10 @@ Make sure the email is set up in the global options, and the email address is co
 * Pending - The request is still being processed.
 * Rejected - The request has been rejected and will not be processed.
 
+### What does the check log buttons do?
+* Call - displays all QSOs in the log for the callsign
+* Date / Time - displays all QSOs on the given date with time +- 3000 seconds
+
 # OQRS Scenario
 The requester enters your OQRS page. The page can be presented with either:
 1. A dropdown to choose the location to search
