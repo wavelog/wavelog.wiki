@@ -89,3 +89,10 @@ You need to have a match so that the system can print a label for you, and you c
 
 ### Why is no email sent?
 Make sure the email is set up in the global options, and the email address is correct in the user settings.
+
+### What does the different statuses mean?
+* Open request - The request is currently open, and needs to be reviewed by you.
+* Not in log request - The request is not in the log, so you need to check your log and process the request.
+* Done / sent - The request has been processed and the QSL has been sent.
+* Pending - The request is still being processed.
+* Rejected - The request has been rejected and will not be processed.
