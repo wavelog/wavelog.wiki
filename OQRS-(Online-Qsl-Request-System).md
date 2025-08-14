@@ -103,3 +103,7 @@ The requester enters your OQRS page. The page can be presented with either:
 2. Just a search box to search all locations at once. This is enabled with the grouped search option.
 
 When the requester is done with searching, and have filled in necessary information, the OQRS request will be stored in the database waiting to be processed. If you have automatch enabled, Wavelog will try to find the corresponding QSO to match to the request. The status will be set to "Pending", and a label is added to the print queue. Once the label is printed and the QSL is set to sent, the request will be set as "Done". If a match is not found, the status will be set to "Open request".
+
+If automatch is disabled, the status will be set to "Open request".
+
+For "Open request", you will need to check the log with "Call" or "Date/Time" buttons. When you find the correct QSO, you click on the "Match QSO" button. The QSO will be added to the print queue, and can now be printed and sent.
