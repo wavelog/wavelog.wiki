@@ -104,6 +104,9 @@ Make sure the email is set up in the global options, and the email address is co
 ### The request never shows up
 * A duplicate check is implemented so that a new request on the same date/band and mode can't be done.
 
+### But what about not in log requests?
+You process them as you would any other OQRS requests. You need to check your log if you can find a QSO at all. If might be a busted call, wrong band, wrong mode, wrong date or time. Use the check log features.
+
 # OQRS Scenario
 The requester enters your OQRS page. The page can be presented with either:
 1. A dropdown to choose the location to search
