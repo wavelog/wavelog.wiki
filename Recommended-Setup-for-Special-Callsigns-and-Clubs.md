@@ -1,6 +1,7 @@
 Due the fact, Wavelog is installed as a web application, it is ideal to use for amateur radio clubs and special callsign activities. Therefore we want to give a little advise, which could be a good setting to use with multiple operators.  
 
->Wavelog currently does not support sharing logbooks between users. We know about that and have this in our backlogs. It requires a lot of work to would make this possible in a secure way. As we don't have an ETA for this we can provide another handy solution which works perfectly aswell. (mid 2024)
+> [!WARNING]
+> Wavelog currently does not support sharing logbooks between users. We know about that and have this in our backlogs. It requires a lot of work to would make this possible in a secure way. As we don't have an ETA for this we can provide another handy solution which works perfectly aswell. (mid 2024)
 
 ### Two Accounts
 
