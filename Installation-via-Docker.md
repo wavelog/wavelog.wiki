@@ -13,39 +13,51 @@ You can find the latest master-Image at "Packages".
 6. Enjoy using Wavelog
 
 ### Updating
+
 1. Stop your Stack/Container
+
 ```bash
 docker compose down
 ```
 2. Repull the image
+
 ```bash
 docker compose pull
 ```
+
 3. Start it
+
 ```bash
 docker compose up -d
 ```
 
-Did you know? Adding [Watchtower](https://containrrr.dev/watchtower/) to your stack keeps wavelog up2date 
+> [!TIP]
+> Did you know? Adding [Watchtower](https://containrrr.dev/watchtower/) to your stack keeps Wavelog automatically updated!
 
-### Tweaking config.php for qrz-access
+### Tweaking `config.php` for QRZ.com access
+
 1. Edit the config.php (located in the volume `wavelog-config`)
 
 ### On-Top-Informations
+
 #### Debugging
-1. `docker logs --follow [container-id]` (Obtain container-id via your UI or `docker ps -a`)
-2. raise loglevel at `config.php` (see tweaking config.php) and tail the log (`docker exec -it [container-id] bash` - logs are located at `./application/logs`
+
+1. Basic logging is available with: `docker logs --follow [container-id]` (Obtain container-id via your UI or `docker ps -a`)
+2. raise `loglevel` in the file `config.php` (see **tweaking config.php** above) and tail the log (you can get a shell access to the container with `docker exec -it [container-id] bash`) - logs are located at `./application/logs`
 
 #### Cronjobs
+
 In the Docker version of Wavelog is the Cronmanager enabled per default. You can manage the cronjobs in de WebUI via Admin > Cronmanager
 
 ### Questions?
+
 Check out our [discussions area](https://github.com/wavelog/wavelog/discussions)! .
+
 ---
 
 ### docker-compose.yaml
 
-```
+```yaml
 services:
   wavelog-db:
     image: mariadb:11.3
@@ -109,5 +121,6 @@ server {
 It is recommended to support https. See [webserver configuration](Webserver-Configurations) for a more detailed example config.
 
 ## Database connection
+
 Once you access your Wavelog installation, you will have to provide information to the database within the install wizard.
 As per the docker compose file, your database name is 'wavelog', your user and password are 'wavelog' as well (Make sure to change at least the password). Your hostname for the database is 'wavelog-db', just as the service name. If you change the service name, so will the host of the database.
