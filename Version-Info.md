@@ -10,7 +10,3 @@ The **Version Info** introduces a feature in Wavelog to display current release 
 - **Disabled:** The dialog is not automatically displayed. However, it can still be shown through the user menu.
 
 The Version Info is triggered solely through the database. No session data or cookies are stored to trigger the display of the Version Dialog. An admin has the option to manually trigger the automatic show or hide of the dialog through the global options. This action will overwrite all confirmations stored in the database.
-
-![version-info](https://github.com/wavelog/Wavelog/assets/80885850/ccd04dfa-80b4-4f91-aa9f-cbb1ef5843bd)
-![admin-menu](https://github.com/wavelog/Wavelog/assets/80885850/cc0a540d-b037-43be-96c1-cc14de005c31)
-![user-menu](https://github.com/wavelog/Wavelog/assets/80885850/f3af50cf-412b-4b7b-aadc-4fcfbfce634c)
