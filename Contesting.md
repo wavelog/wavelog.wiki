@@ -1,5 +1,9 @@
-> This feature is still in beta and subject to change and quirks read this page and check the discussions and issues regularly.
+## Prelog
+> [!IMPORTANT]
+> **FUTURE DEVELOPMENT**  
+> The contesting module becomes "legacy" in summer 2026. There is currently a new contesting in development which will replace this one. Important to say is, that the new contesting will only available for docker installations or manually on the cli (nodejs). "FTP-Only" users on cheap hostings will need to use the legacy contesting which isn't in active development anymore and just receives **minimal maintenance**.
 
+## Overview
 ![Image of Contest Logging Screen](https://github.com/wavelog/wavelog/assets/13950650/5a42456f-fb89-4a8c-a089-8573d116db4a)
 
 
