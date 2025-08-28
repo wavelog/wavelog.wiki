@@ -10,18 +10,18 @@ Wavelog は、Linuxオペレーティングシステム、Apacheウェブサー�
 
 ホスティングオプションは、LAMP管理とWavelogの更新がホスティング会社によって管理される場合、わずかなコストで利用できます。
 * **インストールガイド**
-    * [Installation on a Linux Server](https://github.com/jg3hlx/Wavelog/wiki/Installation)
-    * [Installation on a Windows Server](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
-    * [Installation on a Raspberry Pi with Diet Pi](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
-    * [Installation on a FreeBSD Server](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
-    * [Installation on an OpenBSD Server](https://github.com/jg3hlx/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
-    * [Installation via Docker](https://github.com/wavelog/jg3hlx/wiki/Installation-via-Docker)
+    * [Linuxサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation)
+    * [Windows Serverへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
+    * [Diet Pi を使った Raspberry Pi へのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
+    * [FreeBSDサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-FreeBSD-Server)
+    * [OpenBSDサーバーへのインストール](https://github.com/wavelog/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
+    * [Docker経由のインストール](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
 
-* [Updating](https://github.com/jg3hlx/Wavelog/wiki/Updating)
-* [Hints & Tips](https://github.com/jg3hlx/Wavelog/wiki/Hints-&-Tips)
+* [更新中](https://github.com/wavelog/Wavelog/wiki/Updating)
+* [ヒントとコツ](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * **構成**
-    * [wavelog.php Config](https://github.com/jg3hlx/Wavelog/wiki/Wavelog.php-Configuration-File)
-    * [[Recommended Cron Jobs and Cronmanager]]
+    * [wavelog.php 設定](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
+    * [推奨されるCronジョブとCronmanager](https://github.com/jg3hlx/wavelog/wiki/Recommended-Cron-Jobs-and-Cronmanager)
 * **管理**
     * [[Authentication]]
     * [[Clublog Upload]]
@@ -66,13 +66,12 @@ Wavelog は、Linuxオペレーティングシステム、Apacheウェブサー�
 * [HRDLOG.net](https://github.com/jg3hlx/Wavelog/wiki/HRDLOG.net)
 * [Third Party Tools](https://github.com/jg3hlx/Wavelog/wiki/Third-Party-Tools)
 
-## Developer Information
+## 開発者情報
 
-* Developers
-    * [[Development-Notes]]
-    * [[KML-Files]]
-    * [[API]]
-
+* 開発者
+    * [開発ノート](https://github.com/jg3hlx/wavelog/wiki/Development-Notes)
+    * [KMLファイル](https://github.com/jg3hlx/wavelog/wiki/KML-Files)
+    * [API](https://github.com/jg3hlx/wavelog/wiki/API)
 ### Future Development
 * [REST Hardware Interface](https://github.com/jg3hlx/Wavelog/wiki/Remote-Interfaces)
 
