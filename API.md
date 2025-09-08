@@ -60,7 +60,7 @@ Output format:
 {
    "key":"YOUR_API_KEY", 
    "radio":"FT-950",
-   "frequency":14075,
+   "frequency":14075000, // Frequency in Hz
    "mode":"SSB",
    "power": '', // Optional field defined in watts
    "timestamp":"2012/04/07 16:47"
