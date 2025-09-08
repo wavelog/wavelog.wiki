@@ -71,6 +71,9 @@ Example of API response:
 
 #### Standard Radio API Call
 
+> [!TIP]
+> An example of a Python code to send radio data to Wavelog can be found [here](https://github.com/wavelog/wavelog/wiki/Radio-Interface)
+
 ```javascript
 {
    "key":"YOUR_API_KEY", 
