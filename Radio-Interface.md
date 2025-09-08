@@ -20,3 +20,104 @@ Due the fact that Wavelog is a Fork of Cloudlog you also can use some Cloudlog T
 
 
 After configuring the Radio, you need to select what you'd like to use for QSOs, to do this go to the QSO area, then the **Station** tab, then find **Radio** this is a drop-down select menu, select the correct radio then Log a QSO, this option will be set as a cookie and will be remembered in till you unselect it or the cookie expires.
+
+## Sample python code
+
+The following code snippet can be used to send data to the Wavelog Radio interface
+
+### 1. Configuration file
+
+Create a `config.py` file that will store your credentials and settings. A read+write API key must be configured in your account.
+
+```python
+wavelog_api_url = "https://wavelog.example.com/api/radio"
+wavelog_api_key = "aaBBccDDeeFFgg"
+radio_name = "ICOM IC-7850"
+```
+
+### 2. Main code
+
+Now you can create the Python code to send data to the Wavelog instance
+
+> [!NOTE]
+> This is just a demonstration script, it is not reading frequency from any device. A proper connection routine to the transceiver should be added and some loop or other trigger should be used to send the update to the Wavelog instance
+
+```python
+import requests
+from datetime import datetime
+
+import config
+
+# Define the URL where to send requests
+if (hasattr(config, 'wavelog_api_url') and config.wavelog_api_url):
+    WAVELOG_API_URL = config.wavelog_api_url
+else:
+    raise ValueError("wavelog_api_url is not defined in config.py")
+
+# Check if API key is defined
+if (hasattr(config, 'wavelog_api_key') and config.wavelog_api_key):
+    WAVELOG_API_KEY = config.wavelog_api_key
+else:
+    raise ValueError("wavelog_api_key is not defined in config.py")
+
+# Check radio name
+if (hasattr(config, 'radio_name') and config.radio_name):
+    RADIO_NAME = config.radio_name
+else:
+    RADIO_NAME = "Python radio"  # Default value
+
+# Define required headers
+headers = {
+    "Content-Type": "application/json",
+    "Accept": "application/json"
+}
+
+payload = {
+   "key": WAVELOG_API_KEY, 
+   "radio": RADIO_NAME,
+   "frequency": 14075000,
+   "mode": "SSB",
+   "power": '', # Optional field defined in watts
+   "timestamp": datetime.now().strftime("%Y/%m/%d %H:%M")
+}
+
+# Send the POST request
+try:
+    response = requests.post(WAVELOG_API_URL, json=payload, headers=headers)
+    # Check if the request was successful
+    if response.status_code == 200:
+        print("Request successful!")
+        print("Response:", response)
+    else:
+        print(f"Request failed with status code: {response.status_code}")
+        print("Response:", response.text)
+except requests.exceptions.RequestException as e:
+    print("An error occurred:", e)
+
+```
+
+### 3. Test
+
+Now we can check if everything was set up correctly.
+
+First we need to make sure the python dependencies were installed
+
+```bash
+pip install requests
+```
+
+Then we can run the script
+
+```bash
+python ./main.py
+```
+
+If all the parameters in the configuration file were set up correctly, we should see:
+
+```bash
+$#> python .\main.py
+Request successful!
+Response: <Response [200]>
+```
+
+And when accessing the `Hardware interfaces` option in the user menu, we should see the new Radio device being listed with the right frequency.
