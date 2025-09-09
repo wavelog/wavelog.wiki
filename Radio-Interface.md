@@ -21,9 +21,17 @@ Due the fact that Wavelog is a Fork of Cloudlog you also can use some Cloudlog T
 
 After configuring the Radio, you need to select what you'd like to use for QSOs, to do this go to the QSO area, then the **Station** tab, then find **Radio** this is a drop-down select menu, select the correct radio then Log a QSO, this option will be set as a cookie and will be remembered in till you unselect it or the cookie expires.
 
-## Sample python code
+## Configuring a callback URL for a radio
 
-The following code snippet can be used to send data to the Wavelog Radio interface
+This feature allows sending data from Wavelog to a software which is connected to one of the configured radio, allowing new functionalities like clicking an entry in the Bandmap (a.k.a. cluster) and tuning the selected radio to that frequency.
+
+Once the radio devices are properly talking with Wavelog (see the sample code snippet below, or by using any supported third-party software), and listed in the `Hardware Interfaces` page, each radio can be configured with its own callback URL by clicking the `Edit` button.
+
+Whenever an entry in the Bandmap is selected, the callback URL will be notified and whatever client software is used, should tune the radio to such frequency.
+
+## Sample python code to send radio data to Wavelog
+
+The following code snippet can be used to send data to the Wavelog Radio interface.
 
 ### 1. Configuration file
 
