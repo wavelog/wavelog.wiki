@@ -159,7 +159,7 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as server_socket:
             conn.sendall(data)  # Echo the received data back to the client
 ```
 
-Sample output:
+After accessing the Wavelog instance using the WebBrowser, and assuming the callback URL is properly configured for the radio selected in the Bandmap page, the following output should appear as soon as an entry is selected from the list:
 
 ```bash
 PS F:\Documenti\GitHub\WaveLogGate> python .\test.py
