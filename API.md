@@ -101,16 +101,6 @@ Example of API response:
 }
 ```
 
-```javascript
-{
-    "key": "YOUR_API_KEY",                // API-Key
-    "radio": "QO-100 Station",            // Name of the radio (used for assigning received data)
-    "frequency": "2400170000",            // Frequency in Hz
-    "mode": "SSB",                        // Mode
-    "cat_url": "http://127.0.0.1:54321"  // Optional cluster callback URL
-}
-```
-
 #### Satellite Data
 
 ```javascript
