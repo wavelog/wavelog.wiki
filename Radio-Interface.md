@@ -30,7 +30,9 @@ Whenever an entry in the Bandmap is selected, the callback URL will be notified 
 
 By default, the callback URL is the same address which is currently browsing the Wavelog instance, thus `127.0.0.1:54321`. A TCP server should be listening on that machine on port `54321`, where a GET request is performed as soon as an entry in the cluster is selected. The target URL will be something like: `http://127.0.0.1:54321/7010600/cw` to tune the transceiver to 7010.6 KHz in CW mode.
 
-## Sample python code to send radio data to Wavelog
+## Code snippets
+
+### Sample python code to send radio data to Wavelog
 
 The following code snippet can be used to send data to the Wavelog Radio interface.
 
@@ -130,3 +132,49 @@ Response: <Response [200]>
 ```
 
 And when accessing the `Hardware interfaces` option in the user menu, we should see the new Radio device being listed with the right frequency.
+
+### Receiving frequency tune requests
+
+The following Python code starts a TCP server on port 54321 and will print to the console the data in the GET request and can be used to check if the callback is working as expected
+
+```python
+import socket
+
+HOST = '127.0.0.1'
+PORT = 54321
+
+with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as server_socket:
+    server_socket.bind((HOST, PORT))
+    server_socket.listen()
+    print(f"Listening on {HOST}:{PORT}...")
+    
+    conn, addr = server_socket.accept()
+    with conn:
+        print(f"Connected by {addr}")
+        while True:
+            data = conn.recv(1024)
+            if not data:
+                break
+            print(f"Received: {data.decode()}")
+            conn.sendall(data)  # Echo the received data back to the client
+```
+
+Sample output:
+
+```bash
+PS F:\Documenti\GitHub\WaveLogGate> python .\test.py
+Listening on 127.0.0.1:54321...
+Connected by ('127.0.0.1', 51492)
+Received: OPTIONS /7010600/cw HTTP/1.1
+Host: 127.0.0.1:54321
+Connection: keep-alive
+Access-Control-Request-Method: GET
+Access-Control-Request-Private-Network: true
+Origin: https://log.example.com
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Dest: empty
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: it-IT,it;q=0.9,en-US;q=0.8,en;q=0.7,es-US;q=0.6,es;q=0.5
+```
