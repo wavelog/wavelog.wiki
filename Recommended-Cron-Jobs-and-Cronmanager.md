@@ -5,7 +5,7 @@ Some Wavelog tasks are best performed on a regular schedule to keep things runni
 Since Version 1.6 Wavelog comes with a handy WebUI Cron Manager. An administrator can see information about the recurring jobs in the 'Admin' menu within the submenu 'Cron Manager'. The Cronmanager needs at least PHP Version 8.1 to work. 
 
 > [!IMPORTANT]
-> To get the Cron Manager working you need to set up one real cronjob which is running every minute:
+> To get the Cron Manager working you need to set up one real cronjob which is running every minute. In a Docker Installation this is already done!
 
 ```bash
 # Wavelog Master Cron
