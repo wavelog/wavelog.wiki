@@ -39,46 +39,16 @@ By default, the callback URL is the same address which is currently browsing the
 
 The following code snippet can be used to send data to the Wavelog Radio interface.
 
-### 1. Configuration file
-
-Create a `config.py` file that will store your credentials and settings. A read+write API key must be configured in your account.
-
-```python
-wavelog_api_url = "https://wavelog.example.com/api/radio"
-wavelog_api_key = "aaBBccDDeeFFgg"
-radio_name = "ICOM IC-7850"
-```
-
-### 2. Main code
-
-Now you can create the Python code to send data to the Wavelog instance
-
 > [!NOTE]
-> This is just a demonstration script, it is not reading frequency from any device. A proper connection routine to the transceiver should be added and some loop or other trigger should be used to send the update to the Wavelog instance
+> This is just a demonstration/testing script, it is not reading frequency from any device. A proper connection routine to the transceiver should be added and some loop or other trigger should be used to send the update to the Wavelog instance
 
 ```python
 import requests
 from datetime import datetime
 
-import config
-
-# Define the URL where to send requests
-if (hasattr(config, 'wavelog_api_url') and config.wavelog_api_url):
-    WAVELOG_API_URL = config.wavelog_api_url
-else:
-    raise ValueError("wavelog_api_url is not defined in config.py")
-
-# Check if API key is defined
-if (hasattr(config, 'wavelog_api_key') and config.wavelog_api_key):
-    WAVELOG_API_KEY = config.wavelog_api_key
-else:
-    raise ValueError("wavelog_api_key is not defined in config.py")
-
-# Check radio name
-if (hasattr(config, 'radio_name') and config.radio_name):
-    RADIO_NAME = config.radio_name
-else:
-    RADIO_NAME = "Python radio"  # Default value
+WAVELOG_API_URL = "http://wavelog.localhost/index.php/api/radio"
+WAVELOG_API_KEY = "aaBBccDDeeFFgg"
+RADIO_NAME = "ICOM IC-7850"
 
 # Define required headers
 headers = {
@@ -110,7 +80,7 @@ except requests.exceptions.RequestException as e:
 
 ```
 
-### 3. Test
+### Test
 
 Now we can check if everything was set up correctly.
 
