@@ -27,7 +27,7 @@ Possible `GET` Options currently implemented:
 |----|----|----|
 | `qsocount`     | amount of QSOs displayed on the map  | value in exportmap options or `250` |
 | `band`     | display `qsocount` QSOs of the certain band  |  | 
-| `continent`     | you can display a dedicated continent view.  recommended to use with `qsocount`, use continent format like `AS`, `EU`, `NA`, ... |   | 
+| `continent`     | you can display a dedicated continent view.  recommended to use with `qsocount`, use continent format like `AF`, `AS`, `EU`, `NA`, `OC`, `SA`, `AN` |   | 
 | `hide_home`     | set to `1` if you want to hide your location on the map  |  `0` | 
 | `theme` | overrides the global appeance theme. Set `light` or `dark` | global appearance option |
 | `ns` | Enabled the Nightshadow Overlay. Set `1` or `0` | value in exportmap options or `0` | 
