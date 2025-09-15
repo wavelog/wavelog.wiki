@@ -80,7 +80,7 @@ except requests.exceptions.RequestException as e:
 
 ```
 
-### Test
+#### Test
 
 Now we can check if everything was set up correctly.
 
