@@ -118,6 +118,26 @@ Example of API response:
 }
 ```
 
+#### Radio data with custom callback URL
+
+> [!NOTE]
+> This feature was introduced in Wavelog v2.1.1
+
+> [!WARNING]
+> Changing the callback URL for a radio might disrupt normal work of other application (like WavelogGate). Read more about callback URLs [here](https://github.com/wavelog/Wavelog/wiki/Radio-Interface).
+
+```javascript
+{
+  "key": "your_api_key_here",                 // Read+write API key
+  "radio": "FT-950",                          // Arbitrary name to identify this device
+  "frequency": 14075000,                      // Frequency in Hz
+  "mode": "SSB",                              // Radio mode
+  "power": 100,                               // Power in Watt
+  "timestamp": "2025-09-14 16:47:00",         // Timestamp of the CAT data
+  "cat_url": "https://log.example.com:54321"  // Custom callback URL for this radio
+}
+```
+
 ### `api/logbook_check_callsign`
 
 This endpoint allows you to check if a callsign is in the logbook
