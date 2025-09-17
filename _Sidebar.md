@@ -62,6 +62,7 @@
 ## Logbook / Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration](https://github.com/wavelog/Wavelog/wiki/Callsign-Lookup)
 * [Club Log Integration](https://github.com/wavelog/Wavelog/wiki/Setup-Club-Log-Integration)
+* [DARC-DCL Integration](https://github.com/wavelog/wavelog/wiki/DARC-DCL%E2%80%90Connector)
 * [QRZ Logbook](https://github.com/wavelog/Wavelog/wiki/QRZ-Logbook-Synchronisation)
 * [[WSJT X Integration]]
 * [Third Party Tools](https://github.com/wavelog/Wavelog/wiki/Third-Party-Tools)
