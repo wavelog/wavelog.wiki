@@ -21,3 +21,4 @@ If you're using multiple 3rd-party tools (e.g. Gridtracker in combination with W
 * [sparksdr_log](https://github.com/DL3EL/SparkSDR_Log) synch qrg & mode and automatically upload new entries from SparkSDR
 * [wsjtx_log](https://github.com/DL3EL/WSJTX_Log) synch qrg & mode and automatically upload new entries from WSJT X
 * [adif2cloud](https://github.com/imlonghao/adif2cloud) monitor ADIF file changes and distribute new QSO to multi destinations
+* [DX Cluster Web](https://github.com/oliverbross/dx-cluster-web) Extended DX Cluster gui that works with Wavelog
