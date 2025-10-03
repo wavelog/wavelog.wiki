@@ -10,6 +10,11 @@ Directory of all third-party tools that can integrate with Wavelog.
 * [WLBridge4TRX](https://github.com/zone11/WLBridge4TRX) WLbridge for Yaesu, Elecraft and other radios
 * [CloudlogTCI](https://github.com/anthonydiiorio/CloudlogTCI) TCI bridge for [Expert Electronics](https://eesdr.com/en/)
 
+# Third Party Platforms
+
+* **[Umbrel](https://umbrel.com/umbrelos)** is a personal server OS that lets you easily run self-hosted apps on your own hardware.  
+You can now easily install Wavelog on your Umbrel server from the [Umbrel App Store](https://apps.umbrel.com/app/wavelog).
+
 # Offline Logbooks
 
 * [cloudLogOffline](https://github.com/myzinsky/cloudLogOffline)
