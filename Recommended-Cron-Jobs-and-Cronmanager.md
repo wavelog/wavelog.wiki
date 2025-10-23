@@ -28,7 +28,7 @@ After setting up this master cronjob you have to wait at least one minute before
 $config['local_url'] = 'http://localhost/';
 ```
 
-### Manual Cronjobs
+### Manual Cronjobs (strongly not recommended)
 
 If you don't want to use the Cron Manager you can use regular server cronjobs. A list of recommended cronjobs are below.
 
