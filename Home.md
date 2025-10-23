@@ -57,6 +57,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * [[Quick Lookup]]
 * [QRB Calculator](https://github.com/wavelog/Wavelog/wiki/QRB-Calculator-(V2-only))
 * [[Themes]]
+* [Winkey](https://github.com/wavelog/wavelog/wiki/Winkey)
 
 
 ## Logbook/Callbook Integrations
