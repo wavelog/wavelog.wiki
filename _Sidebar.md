@@ -16,6 +16,7 @@
 * [[Dashboard]]
 * [[Logbook]]
 * [[DXCluster]]
+* [[DXWaterfall]]
 * [[Logging]]
     * [[Contesting]]
     * [[QSO details]]
