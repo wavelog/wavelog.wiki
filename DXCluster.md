@@ -83,6 +83,8 @@ The **DX Cluster Bandmap** shows live DX spots from cluster networks and integra
 - Enter server details and “de” continent  
 - Adjust “Max age” and save  
 
+<img width="600" alt="screenshot" src="https://github.com/user-attachments/assets/5aa0df93-1efd-4d42-85c1-dd2e2ea53895" />
+
 ### 2. (Optional) CAT Control
 - Go to **Settings → Hardware Interfaces**  
 - Add your radio and enable CAT connection  
@@ -182,6 +184,11 @@ Use **Apply** or **Clear** buttons.
 - Auto-refreshes; “Last fetched” shown  
 - Manual: reload page  
 
+**Text search**
+You can easily filter the Spots by typing in search-terms a the searchfield on top of the cluster. There's even an enhanced syntax available. E.g.: Type in `!POTA` and you won't see POTA Spots. You can also combine terms like `!FT8 Italy` -> Shows all Spots with DXCC Italy, but no FT8-Spots and so on.
+
+**Checking history**
+Click on the DXCC-Column, and you'll see where you've already worked the DXCC and where it may be missing. Same goes with CQ zone and continent columns.
 ---
 
 ## FAQ
