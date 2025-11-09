@@ -9,3 +9,10 @@ LoTW upload and processing of the log happen asynchronously. The log is uploaded
 **Uploads to LoTW work fine but LoTW download seems broken. Why?**
 
 Check the credentials for your LoTW account. Uploads of logs are just using the LoTW certificate without username/password. The download instead uses username and password. If you changed your password on LoTW but not in Wavelog this results in failed downloads of matches from LoTW.
+
+**Why do LoTW uploads fail even if my LoTW certificate is valid?**
+
+LoTW certificates have two date period fields. The first is the validity of the certificate itself. This marks the time during which the certificate can be used to sign logs. The second date information is called QSO start and end time and is independent of the certificate validity. You can actively restrict the time for QSOs for which the certificate can be used (e.g. only specific times of a DXpedidition or end times for deleted DXCCs). Example: LoTW certificate with validity from Jan 1st 2025 to Dec 31th 2030 but QSO start time is Feb 23th 2025 and QSO end time is Aug 28th 2026. This certificate cannot be used to sign QSOs after Aug 28th 2026 although the certificate itself is valid until 2030. For common usage you may want to leave the field for QSO end time empty during LoTW certificate request. See screenshot:
+
+<img width="698" height="514" alt="QSOendtime" src="https://github.com/user-attachments/assets/797399ea-c96d-4553-8439-3b1407cb5234" />
+
