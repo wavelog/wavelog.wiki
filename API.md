@@ -394,3 +394,65 @@ curl -X "POST" "https://<WAVELOG_URL>/api/get_wp_stats" \
      -H 'Content-Type: application/json; charset=utf-8' \
      -d "{\"key\":\"<YOUR_API_KEY>\", \"station_id\":\"<YOUR_STATION_ID>\"}"
 ```
+
+### `api/create_station`
+
+> [!NOTE]
+> This feature requires Wavelog version >2.1.2
+
+This Endpoint creates a new station_location within wavelog and tries to take care of dupes.
+
+Example Payload:
+```
+[
+	{
+		"station_profile_name": "DJ7NT at Home",
+		"hrdlog_username": "DJ7NT",
+		"station_gridsquare": "JO30",
+		"station_city": "Unkel",
+		"station_iota": "",
+		"station_sota": "",
+		"station_callsign": "DJ7NT",
+		"station_power": "100",
+		"station_dxcc": "230",
+		"dxccname": "FEDERAL REPUBLIC OF GERMANY",
+		"dxccprefix": "DL",
+		"station_cnty": "",
+		"station_cq": "14",
+		"station_itu": "28",
+		"station_active": "1",
+		"eqslqthnickname": "at Home",
+		"state": "RP",
+		"county": null,
+		"station_sig": "",
+		"station_sig_info": "",
+		"qrzrealtime": "-1",
+		"station_wwff": "",
+		"station_pota": "",
+		"oqrs": "1",
+		"oqrs_text": "",
+		"oqrs_email": "0",
+		"webadifrealtime": "0",
+		"clublogrealtime": "0",
+		"clublogignore": "0",
+		"hrdlogrealtime": "0",
+		"station_uuid": "12345678-1234-1234-1234-123456789012",
+		"eqsl_default_qslmsg": "Testing --&gt; Good signal & nice QSO"
+	}
+]
+```
+
+Example curl-call for creating a location:
+`curl "https://[your wavelog_instance]/api/create_station/[your_api_key]" -X POST -d @[File with payload]`
+
+Possible Results:
+* onSuccess with no dupes: 201 / {"status":"success","message":"1 locations imported."}
+* onSuccess with a dupe: 200 / {"status":"dupe","message":"0 locations imported."}
+* onError (Wrong key): 401 / {"status":"error","message":"Auth Error, invalid key"}
+* onError (Malformed JSON): 400 / {"status":"error","message":"Invalid JSON file"}
+* onError (other Errors): 500 / {"status":"error","message":"Hopefully helpful errormessage"}
+
+Logic behind it:
+* It checks if there's already a station_location for the User with EXACT the same References, Call, etc.
+* It checks if there's already a station_location for the User with the same UUID (if provided in payload)
+If one of both is true, this API won't create the location.
