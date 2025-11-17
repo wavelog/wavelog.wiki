@@ -9,6 +9,7 @@ Directory of all third-party tools that can integrate with Wavelog.
 * [Wavelog_CI_V](https://github.com/dg9vh/Wavelog_CI_V) Wavelog CI-V (Icom) Connector on ESP32
 * [WLBridge4TRX](https://github.com/zone11/WLBridge4TRX) WLbridge for Yaesu, Elecraft and other radios
 * [CloudlogTCI](https://github.com/anthonydiiorio/CloudlogTCI) TCI bridge for [Expert Electronics](https://eesdr.com/en/)
+* [WavelogGoat](https://github.com/johnsonm/WaveLogGoat) Lightweight Gate without UI
 
 # Third Party Platforms
 
