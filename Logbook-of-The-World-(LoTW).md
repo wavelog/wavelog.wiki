@@ -16,3 +16,4 @@ LoTW certificates have two date period fields. The first is the validity of the 
 
 <img width="698" height="514" alt="QSOendtime" src="https://github.com/user-attachments/assets/797399ea-c96d-4553-8439-3b1407cb5234" />
 
+Another reason might be that the certificate was renewed before it expired. In this case the old certificate is replaced by a new one. Uploads with the old one (which is still valid in Wavelog) are denied with an error message saying that the certificate has been superseded in LoTW. To solve this replace the certificate by the new one in Wavelog.
