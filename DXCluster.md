@@ -89,10 +89,6 @@ The **DX Cluster Bandmap** shows live DX spots from cluster networks and integra
 - Go to **Settings → Hardware Interfaces**  
 - Add your radio and enable CAT connection  
 
-### 3. Active Bands & Modes
-- In **Settings → Bands**, select what you use  
-- “My Favorites” uses these automatically  
-
 ---
 
 ## Interface
