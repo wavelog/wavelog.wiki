@@ -1,5 +1,3 @@
-> **Note:** This manual describes new functionality **not yet in the `master` branch**.
-
 # DX Waterfall  – Quick User Guide
 
 <img width="1000" alt="screenshot" src="https://github.com/user-attachments/assets/92c2abae-0a45-4aba-967b-d6050b47d5e1" />
