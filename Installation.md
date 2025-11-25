@@ -75,10 +75,10 @@ extension=mysqli
 
 For ease of installation and updating, it's recommended to acquire the Wavelog application files using [Git](https://git-scm.com/). Git is most likely installed already on your Linux distribution. If not, use `sudo apt-get install git` to obtain it.
 
-The `git clone` command is used to fetch the latest build of Wavelog from the repository on [GitHub](https://github.com/wavelog/Wavelog). This command downloads the application files in their current state on the _master_ branch:
+The `git clone` command is used to fetch the latest build of Wavelog from the repository on [GitHub](https://github.com/wavelog/Wavelog). The `--depth 1` option reduces the amount of data which is downloaded (you usually don't need the full commit history) This command downloads the application files in their current state on the _master_ branch:
 
 ```bash
-git clone https://github.com/wavelog/Wavelog.git [output_directory]
+git clone --depth 1 https://github.com/wavelog/Wavelog.git [output_directory]
 ```
 Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/html as its DocumentRoot directory then the command becomes  
 `git clone https://github.com/wavelog/Wavelog.git /var/www/html`  
