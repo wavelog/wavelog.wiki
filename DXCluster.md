@@ -33,11 +33,12 @@ The **DX Cluster Bandmap** shows live DX spots from cluster networks and integra
 
 ### 1. DX Cluster Connection (admin needed)
 - Go to **Global Options → DXCluster**  
-- “Provider of DXClusterCache”: Enter the suggested url there, or - if you want to use your own DXCluster-Cache - you can download/install a copy from [here](https://github.com/int2001/DXClusterAPI)
-- Enter server details and “de” continent  
-- Adjust “Max age” and save  
+- “Provider of DXClusterCache”: Enter the suggested url (e.g. `https://dxc.wavelog.org/dxcache`) there, or - if you want to use your own DXCluster-Cache - you can download/install a copy from [here](https://github.com/int2001/DXClusterAPI)
+- Adjust “Max age” 
+- Set the “de” filter (only spots reported by stations on this continent are taken into account) and save  
 
-<img width="600" alt="screenshot" src="https://github.com/user-attachments/assets/5aa0df93-1efd-4d42-85c1-dd2e2ea53895" />
+<img width="961" height="538" alt="Config of DXCluster-Cache" src="https://github.com/user-attachments/assets/330c92a2-9b0f-4499-8b36-84b66c0262bd" />
+
 
 ### 2. (Optional) CAT Control
 - Go to **Settings → Hardware Interfaces**  
