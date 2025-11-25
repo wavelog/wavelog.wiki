@@ -78,10 +78,10 @@ For ease of installation and updating, it's recommended to acquire the Wavelog a
 The `git clone` command is used to fetch the latest build of Wavelog from the repository on [GitHub](https://github.com/wavelog/Wavelog). The `--depth 1` option reduces the amount of data which is downloaded (you usually don't need the full commit history) This command downloads the application files in their current state on the _master_ branch:
 
 ```bash
-git clone --depth 1 https://github.com/wavelog/Wavelog.git [output_directory]
+git clone --depth 1 https://github.com/wavelog/wavelog.git [output_directory]
 ```
 Replace _output_directory_ with the full path to the directory where you'd like the application files to be created locally (don't include the square brackets). For example, if you configured Apache with a site that uses _/var/www/html as its DocumentRoot directory then the command becomes  
-`git clone https://github.com/wavelog/Wavelog.git /var/www/html`  
+`git clone --depth 1 https://github.com/wavelog/wavelog.git /var/www/html`  
 Have a look at the [[Webserver Configurations]] for more information on site configuration.
 
 ## 3. Set Directory Ownership and Permissions
