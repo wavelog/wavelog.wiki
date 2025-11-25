@@ -8,12 +8,24 @@ DX Waterfall is a real-time visual display of DX cluster spots that helps you qu
 
 ## Getting Started
 
+### Preparation
+
+If you like to use this feature, you need to enable it in the user settings: User Menu --> Account --> Wavelog Preferences --> QSO Logging Options (right column) --> DX Waterfall: Set to "Enabled"
+
+<img width="292" height="160" alt="Enable the Waterfall in the user settings" src="https://github.com/user-attachments/assets/e20415be-6dcf-42fa-bc9b-6ba2e7756a64" />
+
+
 ### Enabling DX Waterfall
+
+The DX Waterfall can only be used in the "Live QSO" screen.
 
 1. Click anywhere in the black header bar to turn on the DX Waterfall
 2. The waterfall canvas will appear showing current DX spots
 3. Click the power icon (red when off, green when on) to toggle the display
 4. Click the **?** icon to open the help documentation
+
+<img width="969" height="422" alt="Screenshot that shows the black header bar" src="https://github.com/user-attachments/assets/b8ab431c-f4fd-4e45-9c05-06b02d918f10" />
+
 
 ### Understanding the Display
 
