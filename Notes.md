@@ -1,6 +1,6 @@
 
-<img width="1320" height="418" alt="Access the Notes section" src="https://github.com/user-attachments/assets/30219459-423c-4c73-8bf4-1bcc5e0ce0e7" />
-<img width="1323" height="911" alt="Create new Note" src="https://github.com/user-attachments/assets/8fe19105-9457-4d26-8bba-7b83248ee170" />
+<img width="900" alt="Access the Notes section" src="https://github.com/user-attachments/assets/30219459-423c-4c73-8bf4-1bcc5e0ce0e7" />
+<img width="900" alt="Create new Note" src="https://github.com/user-attachments/assets/8fe19105-9457-4d26-8bba-7b83248ee170" />
 
 At this page you can keep all kind of notes for yourself. Furthermore, they can be categorized into certain sections.
 
