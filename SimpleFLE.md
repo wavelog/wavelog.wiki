@@ -202,6 +202,9 @@ Using the comment-syntax, all implemented ADIF-fields may be set by naming the f
 2312 dn5ce <tx_pwr:50> <rx_pwr:750> <darc_dok:F39> <sfi:210> <rig:QRPlabs QCX> <notes: …enter the notes-field>
 ```
 
+The field `tx_pwr` and fields starting with `my_` are retained and *not reset* between QSOs - setting an empty value resets the field. Some `my_`-fields **will be overwritten** by station-location details.
+
+
 ADIF-exports may include fields not visible in Wavelog, like `sfi` or `rx_pwr` from the example.
 
 ## Development Progress
