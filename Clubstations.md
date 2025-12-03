@@ -25,6 +25,10 @@ There are currently two permission levels for Clubstations. These levels are **i
 
 Club Members can switch to a Clubstation and log QSOs. They cannot edit or delete QSOs made by another operator and have other restrictions.
 
+#### Club Members ADIF (since v.2.2.1)
+
+Club Members ADIF receive the same grants like a Club Member. On Top they're allowed to upload ADIFs and Download ADIFs for the QSOs they made
+
 #### Club Officers
 
 Club Officers act as managers of the Clubstation. They have access similar to a normal Wavelog **Operator** account (but without Admin rights for the Wavelog installation). They can manage the Clubstation by adding existing users or modifying their permission levels. However, they cannot create new user accounts—this must still be done by an Admin. A user can be both a Wavelog Admin and a Club Officer for one or more Clubstations simultaneously.
