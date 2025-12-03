@@ -35,7 +35,8 @@ Club Officers act as managers of the Clubstation. They have access similar to a 
 
 #### Overview
 
-<img width="500" alt="Clubstation Permissions Overview" src="https://github.com/user-attachments/assets/d4c1e62d-47cd-43c2-a5f4-06347fbb21f7" />  
+<img width="1024"  alt="image" src="https://github.com/user-attachments/assets/cfcb29b0-c392-4f6d-9952-f9cb26722673" />
+
 
 ---
 
