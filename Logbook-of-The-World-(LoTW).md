@@ -20,4 +20,4 @@ Another reason might be that the certificate was renewed before it expired. In t
 
 # Why will some QSOs not upload?
 
-Check that the QSO date it within start or end date for the LoTW certificate.
+Check that the QSO date is within start or end date for the LoTW certificate.
