@@ -20,4 +20,4 @@ Another reason might be that the certificate was renewed before it expired. In t
 
 # Why will some QSOs (still) not upload?
 
-Check that the QSO date is within QSO start and QSO end date for the LoTW certificate. QSOs made before the QSO start date of the certificate cannot be signed and this not uploaded to LoTW. In this case you will have to request a new certificate with proper QSO start and QSO end dates.
+Check that the QSO date is within QSO start and QSO end date for the LoTW certificate. QSOs made before the QSO start date of the certificate cannot be signed and thus not uploaded to LoTW. In this case you will have to request a new certificate with proper QSO start and QSO end dates.
