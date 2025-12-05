@@ -18,6 +18,6 @@ LoTW certificates have two date period fields. The first is the validity of the 
 
 Another reason might be that the certificate was renewed before it expired. In this case the old certificate is replaced by a new one. Uploads with the old one (which is still valid in Wavelog) are denied with an error message saying that the certificate has been superseded in LoTW. To solve this replace the certificate by the new one in Wavelog.
 
-# Why will some QSOs not upload?
+# Why will some QSOs (still) not upload?
 
-Check that the QSO date is within start or end date for the LoTW certificate.
+Check that the QSO date is within QSO start and QSO end date for the LoTW certificate. QSOs made before the QSO start date of the certificate cannot be signed and this not uploaded to LoTW. In this case you will have to request a new certificate with proper QSO start and QSO end dates.
