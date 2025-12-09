@@ -28,10 +28,11 @@ https://[wavelog url]/index.php/widgets/on_air/xxxxxxxxxx?[option0]=[value]&[opt
 |text_size|1 - 6|font size used for the text displayed in widget|1|
 |theme|default / cyborg / darkly / cosmo / superhero|appearance theme|theme, that user has selected in his account settings|
 |radio_timeout_seconds|60 - 10000|how many seconds must pass since the last radio update for radio to be considered off-air|value, that is set in global Wavelog settings|
+|nojs|1|Forces qrz.com to update the widget from time to time without reloading the whole page|
 
 ### Example URL
 
-https://[wavelog url]/index.php/widgets/on_air/xxxxxxxxxx?text_size=3&theme=darkly&radio_timeout_seconds=90
+https://[wavelog url]/index.php/widgets/on_air/xxxxxxxxxx?text_size=3&theme=darkly&radio_timeout_seconds=90&nojs=1
 
 ## Usage 
 For embedding this widget on your website, or for example on QRZ.com, you can use the following code snippet. Do not forget to use **your** widget URL that you will find in `Account > Widgets` settings.
@@ -41,7 +42,7 @@ For embedding this widget on your website, or for example on QRZ.com, you can us
   height="200" 
   id="on_air_widget" 
   name="on-air" 
-  src="https://YOUR_WAVELOG_URL.com/index.php/widgets/on_air/XXXXXXXXXX?text_size=4&amp;theme=superhero" 
+  src="https://YOUR_WAVELOG_URL.com/index.php/widgets/on_air/XXXXXXXXXX?text_size=4&amp;theme=superhero&amp;nojs=1" 
   style="border-radius: 1.5rem;" width="700">
 </iframe>
 ```
