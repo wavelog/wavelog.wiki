@@ -2,7 +2,7 @@
 
 # Basics
 
-The configuration file `application/config/wavelog.php` (or `application/config/docker/wavelog.php` for Docker containers) is used to set any fixed-configuration options that Wavelog might require, the small number which are in `config.php` will be shifted to this file over time.
+The configuration file `application/config/wavelog.php` (or `application/config/docker/config.php` for Docker containers) is used to set any fixed-configuration options that Wavelog might require, the small number which are in `config.php` will be shifted to this file over time.
 
 ## Configuration Items
 
