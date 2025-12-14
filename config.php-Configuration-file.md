@@ -1,7 +1,7 @@
 > Information Relating to application/config/wavelog.php
 
 > [!TIP]
-> For Docker-based setup, this file is located at application/config/docker/wavelog.php
+> For Docker-based setup, this file is located at `application/config/docker/wavelog.php`
 
 ## Wavelog configuration file
 
