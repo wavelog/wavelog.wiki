@@ -19,7 +19,7 @@
 
 
 
-## Database Tools (DBTools)
+## Database Tools (DBTools) (from version 2.2.x - not yet released)
 
 The Database Tools module in Wavelog provides a comprehensive suite of utilities for maintaining data integrity and repairing common issues in your logbook data. These tools are accessible through the Advanced Logbook interface and are designed to help operators keep their QSO records accurate and complete.
 
@@ -30,28 +30,28 @@ DBTools offers automated checking and fixing functionality for various types of 
 ## Available Tools
 
 ### 1. CQ Zone Fixer
-- **Purpose**: Updates missing or incorrect CQ zone information  
-- **Function**: Validates QSO coordinates against CQ zone boundaries  
-- **Use Case**: Essential for award applications like CQ DX Field Day, CQ WW DX Contest, and other CQ-sponsored awards  
+- **Purpose**: Updates missing CQ zone information  
+- **Function**: Validates DXCC against default CQ zone
+- **Use Case**: Essential for award applications like CQ WAZ (Worked All Zones awards)
 
 ### 2. ITU Zone Fixer
-- **Purpose**: Updates missing or incorrect ITU zone information  
-- **Function**: Cross-references station locations with ITU zone definitions  
+- **Purpose**: Updates missing ITU zone information  
+- **Function**: Validates DXCC against default ITU zone
 - **Use Case**: Required for ITU-sponsored awards and contests  
 
 ### 3. Continent Fixer
 - **Purpose**: Updates missing or incorrect continent information  
-- **Function**: Determines continent based on station coordinates or DXCC entity  
+- **Function**: Determines continent based on DXCC entity  
 - **Use Case**: Useful for continental award tracking and statistics  
 
 ### 4. State/Province Fixer
-- **Purpose**: Updates missing or incorrect state or province information  
-- **Function**: Uses grid square and location data to determine administrative divisions  
+- **Purpose**: Updates missing state or province information  
+- **Function**: Uses 6 char (or greater) grid square and location data to determine administrative divisions  
 - **Use Case**: Critical for WAS (Worked All States) and similar award programs  
 
 ### 5. Distance Calculator
 - **Purpose**: Calculates and updates distance information for QSOs  
-- **Function**: Computes great-circle distances between stations  
+- **Function**: Computes great-circle distances between stations based on gridsquare set in station location and on QSO.
 - **Use Case**: Important for distance-based awards and personal statistics  
 
 ### 6. DXCC Data Validator
