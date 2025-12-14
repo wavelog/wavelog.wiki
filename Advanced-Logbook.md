@@ -71,18 +71,14 @@ DBTools offers automated checking and fixing functionality for various types of 
 
 ### Check Process
 1. **Scanning**: Each tool performs a comprehensive scan of the logbook database  
-2. **Validation**: Data is cross-referenced against authoritative sources (DXCC lists, coordinate databases, zone definitions)  
-3. **Reporting**: Results display the number of records needing attention and provide detailed breakdowns  
+2. **Validation**: Data is cross-referenced against various sources (DXCC lists, zone definitions, county/provinces geojson)  
+3. **Reporting**: Results display the number of records needing attention
 
 ### Batch Processing
 - Tools can process thousands of QSOs efficiently  
-- Progress indicators show real-time processing status  
-- Results are categorized by fix type and success rate  
 
 ### Safety Features
 - Most tools operate in *check* mode first, allowing review before applying fixes  
-- Detailed logging shows which records would be modified  
-- Backup recommendations are provided before bulk operations  
 
 ## Access and Usage
 
@@ -93,26 +89,24 @@ DBTools offers automated checking and fixing functionality for various types of 
 ### Interface
 - **Left Panel**: Tool selection and action buttons  
 - **Right Panel**: Real-time results and progress information  
-- **Actions**: Check, Fix, or Run buttons depending on tool type  
+- **Actions**: Check, Fix, Run or Update buttons depending on tool type  
 
 ### Workflow
 1. **Step 1**: Use **Check** buttons to identify issues  
 2. **Step 2**: Review results and affected QSOs  
 3. **Step 3**: Apply fixes using the appropriate action button  
-4. **Step 4**: Monitor progress and review final results  
+4. **Step 4**: Wait until the fix is done
 
 ## Technical Implementation
 
 ### Data Sources
-- DXCC entity database from official IARU listings  
-- Coordinate systems using WGS-84 standard  
+- DXCC entity database from CLub Log
 - Zone definitions from CQ and ITU specifications  
 - Administrative boundary data for state/province determination  
 
 ### Performance Considerations
 - Batch processing optimized for large logbooks  
 - Memory-efficient database queries  
-- Progress tracking for long-running operations  
 
 ## Best Practices
 1. **Backup First**: Always create a logbook backup before running bulk fixes  
