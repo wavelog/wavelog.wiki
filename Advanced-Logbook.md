@@ -21,12 +21,14 @@
 
 ## Database Tools (DBTools)
 (from version 2.2.x - not yet released)
+> [!IMPORTANT]
+> These tools work on ALL QSOs for the user. It does NOT work on just the selected QSOS, and it is NOT per location basis.
 
 The Database Tools module in Wavelog provides a comprehensive suite of utilities for maintaining data integrity and repairing common issues in your logbook data. These tools are accessible through the Advanced Logbook interface and are designed to help operators keep their QSO records accurate and complete.
 
 ## Overview
 
-DBTools offers automated checking and fixing functionality for various types of QSO metadata that may be missing, incorrect, or outdated. The tools perform validation against authoritative sources and provide batch processing capabilities to efficiently handle large logbooks.
+DBTools offers automated checking and fixing functionality for various types of QSO metadata that may be missing, incorrect, or outdated.
 
 ## Available Tools
 
