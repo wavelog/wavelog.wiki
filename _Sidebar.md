@@ -1,21 +1,34 @@
 # Contents
 
+## Introduction
+
+* [What is wavelog?](https://github.com/wavelog/wavelog/wiki/Wavelog-at-a-glance)
+
 ## Installation
 
 * [Installation on Linux server](https://github.com/wavelog/Wavelog/wiki/Installation)
     * [Raspberry Pi with Diet Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
-    * [[Recommended Cron Jobs and Cronmanager]]
+    * [FreeBSD server](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
+    * [OpenBSD server](https://github.com/wavelog/Wavelog/wiki/Installation-on-an-OpenBSD-Server)
+    * [Recommended Cron Jobs and Cronmanager](https://github.com/wavelog/wavelog/wiki/Recommended-Cron-Jobs-and-Cronmanager)
     * [[Webserver Configurations]]
 * [Installation on Windows server](https://github.com/wavelog/Wavelog/wiki/Installation-on-Windows-Server-(WAMP))
 * [Installation via Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
+
+### Updating
+
 * [Updating Wavelog](https://github.com/wavelog/Wavelog/wiki/Updating)
+
+### Global configuration
+
+* [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
+* [config.php Config](https://github.com/wavelog/wavelog/wiki/config.php-Configuration-file)
+
+### Others
+
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
 * [Migrate Cloudlog to Wavelog](https://github.com/wavelog/Wavelog/wiki/How-to-migrate-Cloudlog-to-Wavelog)
 * [[HTTPS Support]]
-
-### Global configuration
-* [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
-* [config.php Config](https://github.com/wavelog/wavelog/wiki/config.php-Configuration-file)
 
 ## Usage
 * [[Dashboard]]
@@ -37,6 +50,7 @@
     * [OQRS Widget](https://github.com/wavelog/wavelog/wiki/OQRS-(Online-Qsl-Request-System)#add-iframe-of-oqrs-request)
 
 ## Administration
+
 * [[Authentication]]
 * [[QSO Modes]]
 * [[Backup]]
@@ -81,8 +95,13 @@
 ## Troubleshooting
 * [[Theme Issues]]
 * [[Migration is locked]]
+* [ADIF Import issues](https://github.com/wavelog/wavelog/wiki/ADIF-file-can't-be-imported)
+* [Error logging](https://github.com/wavelog/wavelog/wiki/Error-logging)
+* [LoTW FAQ](https://github.com/wavelog/wavelog/wiki/Logbook-of-The-World-(LoTW))
 
 ## Developer Information
-* [[Development-Notes]]
+* [Development-Notes](https://github.com/wavelog/wavelog/wiki/Development-Notes)
+* [KML Files](https://github.com/wavelog/wavelog/wiki/KML-Files)
+* [APIs](https://github.com/wavelog/wavelog/wiki/API)
 * [[Translations]]
 * [License](https://github.com/wavelog/Wavelog/blob/master/LICENSE)
