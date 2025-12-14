@@ -19,7 +19,8 @@
 
 
 
-## Database Tools (DBTools) (from version 2.2.x - not yet released)
+## Database Tools (DBTools)
+(from version 2.2.x - not yet released)
 
 The Database Tools module in Wavelog provides a comprehensive suite of utilities for maintaining data integrity and repairing common issues in your logbook data. These tools are accessible through the Advanced Logbook interface and are designed to help operators keep their QSO records accurate and complete.
 
