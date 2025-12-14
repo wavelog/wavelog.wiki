@@ -15,4 +15,5 @@ Things you can do in the Advanced Logbook:
 * See a QSL slideshow with selected QSOs that contain an uploaded image of a QSL card
 * Fix state where at least a 6 char gridsquare is set (only available for a limited set of DXCC's)
 
-The result dropdown is set to a max of 5000 QSOs listed. This is because of performance issues when adding that many lines to the table. If this number was to be increased, the browser would either be very slow, or most likely freeze.
+> [!IMPORTANT]
+> The result dropdown is set to a max of 5000 QSOs listed. This is because of performance issues when adding that many lines to the table. If this number was to be increased, the browser would either be very slow, or most likely freeze.
