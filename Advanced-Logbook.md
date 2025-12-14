@@ -116,10 +116,9 @@ DBTools offers automated checking and fixing functionality for various types of 
 
 ## Best Practices
 1. **Backup First**: Always create a logbook backup before running bulk fixes  
-2. **Test Small**: Run checks on small date ranges first to validate results  
-3. **Review Results**: Carefully examine what will be changed before applying fixes  
-4. **Monitor Progress**: For large logbooks, allow adequate processing time  
-5. **Verify After**: Spot-check results after fixes are applied to ensure accuracy  
+2. **Review Results**: Carefully examine what will be changed before applying fixes  
+3. **Monitor Progress**: For large logbooks, allow adequate processing time  
+4. **Verify After**: Spot-check results after fixes are applied to ensure accuracy  
 
 ## Troubleshooting
 
@@ -127,8 +126,3 @@ DBTools offers automated checking and fixing functionality for various types of 
 - **Memory Limits**: Large logbooks may require increased PHP memory limits  
 - **Timeout Issues**: Long operations may need extended execution time limits  
 - **Coordinate Accuracy**: Some fixes depend on accurate grid square data  
-
-### Error Handling
-- Tools provide detailed error messages for failed operations  
-- Rollback capabilities for interrupted processes  
-- Logging of skipped records with reason codes  
