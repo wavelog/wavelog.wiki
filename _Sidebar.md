@@ -1,5 +1,7 @@
 # Contents
+
 ## Installation
+
 * [Installation on Linux server](https://github.com/wavelog/Wavelog/wiki/Installation)
     * [Raspberry Pi with Diet Pi](https://github.com/wavelog/Wavelog/wiki/Installation-on-a-Raspberry-Pi-using-Diet-Pi-Distro)
     * [[Recommended Cron Jobs and Cronmanager]]
@@ -8,9 +10,12 @@
 * [Installation via Docker](https://github.com/wavelog/wavelog/wiki/Installation-via-Docker)
 * [Updating Wavelog](https://github.com/wavelog/Wavelog/wiki/Updating)
 * [Hints & Tips](https://github.com/wavelog/Wavelog/wiki/Hints-&-Tips)
-* [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
 * [Migrate Cloudlog to Wavelog](https://github.com/wavelog/Wavelog/wiki/How-to-migrate-Cloudlog-to-Wavelog)
 * [[HTTPS Support]]
+
+### Global configuration
+* [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
+* [config.php Config](https://github.com/wavelog/wavelog/wiki/config.php-Configuration-file)
 
 ## Usage
 * [[Dashboard]]
