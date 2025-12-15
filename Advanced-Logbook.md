@@ -123,5 +123,5 @@ DBTools offers automated checking and fixing functionality for various types of 
 - **Memory Limits**: Large logbooks may require increased PHP memory limits  
 - **Timeout Issues**: Long operations may need extended execution time limits  
 - **Coordinate Accuracy**: Some fixes depend on accurate grid square data  
-- **DXCC update does not update the QSOs**: Check the callsign(s) in the list and see if they really are a DXCC.
+- **DXCC update does not update the QSO(s)**: Check the callsign(s) in the list and see if they really are a DXCC.
 - **State updater does not update state/county/region**: the map data we use aren't 100% accurate, so it may not cover all of the land. A 6 character gridsquare is some times not accurate enough to place the position inside the state/county/region.
