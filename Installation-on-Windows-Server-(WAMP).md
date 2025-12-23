@@ -17,7 +17,7 @@ Once is done, you are going to have on your wamp\www folder, a Wavelog subfolder
 
 Now, with your web browser you can complete Wavelog installation. You need to run the install wizard, opening **your-url-to-wavelog/install** using the web browser and follow the instructions. Yo have to fill some data, some of them coming from your mysql database creation. When installation is finished, don't forget to remove or rename the INSTALL folder inside Wavelog
 
-Since WAMP is running on your local Windows PC, the url will be http://localhost, and the url for Wavelog will be http://localhost/wavelog.
+Since WAMP is running on your local Windows PC, the url will be "localhost", and the url for Wavelog will be http://localhost/wavelog.
 
 When you have completed the install wizard, you can open your Wavelog (typing in your web browser **your-ip/wavelog**) using the demo acount (m0abc/demo) and do the following:
 
@@ -26,3 +26,5 @@ When you have completed the install wizard, you can open your Wavelog (typing in
 * Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
 
 When you had finished this steps, you can import your qso's using "ADIF import/export".
+
+If you have problems to upload your LoTW Certicate (P12 file) take a look at the Troubleshooting on this wiki
