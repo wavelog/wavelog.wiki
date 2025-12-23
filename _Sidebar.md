@@ -98,6 +98,7 @@
 * [ADIF Import issues](https://github.com/wavelog/wavelog/wiki/ADIF-file-can't-be-imported)
 * [Error logging](https://github.com/wavelog/wavelog/wiki/Error-logging)
 * [LoTW FAQ](https://github.com/wavelog/wavelog/wiki/Logbook-of-The-World-(LoTW))
++ [P12 file Upload](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload)
 
 ## Developer Information
 * [Development-Notes](https://github.com/wavelog/wavelog/wiki/Development-Notes)
