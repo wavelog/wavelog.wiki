@@ -27,4 +27,4 @@ When you have completed the install wizard, you can open your Wavelog (typing in
 
 When you had finished this steps, you can import your qso's using "ADIF import/export".
 
-If you have problems to upload your LoTW Certicate (P12 file) take a look at the Troubleshooting on this wiki
+If you have problems to upload your LoTW Certicate (P12 file) take a look at the [Troubleshooting](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload) on this wiki
