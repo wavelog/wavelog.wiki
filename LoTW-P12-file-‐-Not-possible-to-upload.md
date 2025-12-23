@@ -23,5 +23,9 @@ You also have to edit the PATH variable adding a New Line with the path of opens
 
 <img width="1322" height="979" alt="image" src="https://github.com/user-attachments/assets/892f1ce7-1c41-4ac7-ac06-05ea9f944262" />
 
+Restart your server and it should work
+
+73 de EA5WA
+
 
 
