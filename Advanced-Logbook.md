@@ -28,7 +28,7 @@ The Database Tools module in Wavelog provides a comprehensive suite of utilities
 
 ## Overview
 
-DBTools offers automated checking and fixing functionality for various types of QSO metadata that may be missing, incorrect, or outdated.
+DBTools offers checking and fixing functionality for various types of QSO metadata that may be missing, incorrect, or outdated.
 
 ## Available Tools
 
@@ -36,11 +36,13 @@ DBTools offers automated checking and fixing functionality for various types of 
 - **Purpose**: Updates missing CQ zone information  
 - **Function**: Validates DXCC against default CQ zone
 - **Use Case**: Essential for award applications like CQ WAZ (Worked All Zones awards)
+- **Downside**: DXCCs with multiple CQ Zones can't be set accurate. The default CQ Zone is used.
 
 ### 2. ITU Zone Fixer
 - **Purpose**: Updates missing ITU zone information  
 - **Function**: Validates DXCC against default ITU zone
 - **Use Case**: Required for ITU-sponsored awards and contests  
+- **Downside**: DXCCs with multiple ITU Zones can't be set accurate. The default ITU Zone is used.
 
 ### 3. Continent Fixer
 - **Purpose**: Updates missing or incorrect continent information  
