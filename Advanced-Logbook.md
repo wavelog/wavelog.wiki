@@ -20,7 +20,7 @@
 
 
 ## Database Tools (DBTools)
-(from version 2.2.x - not yet released)
+(from version 2.2.2 - not yet released)
 > [!IMPORTANT]
 > These tools work on ALL QSOs for the user. It does NOT work on just the selected QSOS, and it is NOT per location basis.
 
@@ -32,45 +32,50 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 
 ## Available Tools
 
-### 1. CQ Zone Fixer
+### 1. Fix CQ Zones
 - **Purpose**: Updates missing CQ zone information  
 - **Function**: Validates DXCC against default CQ zone
 - **Use Case**: Essential for award applications like CQ WAZ (Worked All Zones awards)
 - **Downside**: DXCCs with multiple CQ Zones can't be set accurate. The default CQ Zone is used.
 
-### 2. ITU Zone Fixer
+### 2. Check all QSOs in the logbook for incorrect CQ Zones
+
+### 3. Fix ITU Zones
 - **Purpose**: Updates missing ITU zone information  
 - **Function**: Validates DXCC against default ITU zone
 - **Use Case**: Required for ITU-sponsored awards and contests  
 - **Downside**: DXCCs with multiple ITU Zones can't be set accurate. The default ITU Zone is used.
 
-### 3. Continent Fixer
+### 4. Check all QSOs in the logbook for incorrect ITU Zones
+
+### 5. Check Gridsquares
+
+### 6. Fix continent
 - **Purpose**: Updates missing or incorrect continent information  
 - **Function**: Determines continent based on DXCC entity  
 - **Use Case**: Useful for continental award tracking and statistics  
 
-### 4. State/Province Fixer
+### 7. Fix state
 - **Purpose**: Updates missing state or province information  
 - **Function**: Uses 6 char (or greater) grid square and location data to determine administrative divisions  
 - **Use Case**: Critical for WAS (Worked All States) and similar award programs  
 
-### 5. Distance Calculator
+### 8. Update distances
 - **Purpose**: Calculates and updates distance information for QSOs  
 - **Function**: Computes great-circle distances between stations based on gridsquare set in station location and on QSO.
 - **Use Case**: Important for distance-based awards and personal statistics  
 
-### 6. DXCC Data Validator
+### 9. Check QSOs missing DXCC data
 - **Purpose**: Identifies QSOs missing DXCC information  
 - **Function**: Cross-references callsigns and timestamps with DXCC entity database  
 - **Use Case**: Essential for DXCC award tracking and eQSL/LoTW verification  
 
-### 7. DXCC Re-check Tool
+### 10. Check all QSOs in the logbook for incorrect DXCC
 - **Purpose**: Re-evaluates all QSOs for correct DXCC assignment  
 - **Function**: Overwrites existing DXCC data using current Wavelog database  
 - **Use Case**: Useful when DXCC boundaries have changed or initial imports were incorrect  
 
-> **⚠️ Warning**  
-> This tool will overwrite **ALL** existing DXCC information.
+### 11. Lookup QSOs with missing grid in callbook
 
 ## How It Works
 
