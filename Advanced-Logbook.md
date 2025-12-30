@@ -33,62 +33,56 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 ## Available Tools
 
 ### 1. Fix CQ Zones
-- **Purpose**: Updates missing CQ zone information  
-- **Function**: Validates DXCC against default CQ zone
-- **Use Case**: Essential for award applications like CQ WAZ (Worked All Zones awards)
-- **Downside**: DXCCs with multiple CQ Zones can't be set accurate. The default CQ Zone is used.
+- **Purpose**: Updates QSOs missing CQ zone information.
+- **Updates**: The default CQ Zone is used for the DXCC set.
+- **Downside**: DXCCs with multiple CQ Zones can't be set accurate. 
 
 ### 2. Check all QSOs in the logbook for incorrect CQ Zones
+- **Purpose**: Checks all QSOs in the logbook to see if they have a CQ Zone that does not exists for the set DXCC
+- **Updates**: The default CQ Zone is used for the DXCC set, and will be set for the selected QSOs
+- **Downside**: DXCCs with multiple CQ Zones can't be set accurate.
 
 ### 3. Fix ITU Zones
-- **Purpose**: Updates missing ITU zone information  
-- **Function**: Validates DXCC against default ITU zone
-- **Use Case**: Required for ITU-sponsored awards and contests  
+- **Purpose**: Updates QSOs missing ITU zone information  
+- **Updates**: The default ITU Zone is used for the DXCC set.
 - **Downside**: DXCCs with multiple ITU Zones can't be set accurate. The default ITU Zone is used.
 
 ### 4. Check all QSOs in the logbook for incorrect ITU Zones
+- **Purpose**: Checks all QSOs in the logbook to see if they have an ITU Zone that does not exists for the set DXCC
+- **Updates**: The default ITU Zone is used for the DXCC set, and will be set for the selected QSOs
+- **Downside**: DXCCs with multiple ITU Zones can't be set accurate.
 
 ### 5. Check Gridsquares
+- **Purpose**: Checks all QSOs in the logbook to see if they have a gridsquare that does not exists for the set DXCC
+- **Downside**: The gridsquare list comes from TQSL, and this list is not 100% accurate.
 
 ### 6. Fix continent
 - **Purpose**: Updates missing or incorrect continent information  
+- **Updates**: Sets continent based on set DXCC
 - **Function**: Determines continent based on DXCC entity  
-- **Use Case**: Useful for continental award tracking and statistics  
 
 ### 7. Fix state
 - **Purpose**: Updates missing state or province information  
 - **Function**: Uses 6 char (or greater) grid square and location data to determine administrative divisions  
-- **Use Case**: Critical for WAS (Worked All States) and similar award programs  
+- **Downside**: Not available for all DXCCs.
 
 ### 8. Update distances
 - **Purpose**: Calculates and updates distance information for QSOs  
 - **Function**: Computes great-circle distances between stations based on gridsquare set in station location and on QSO.
-- **Use Case**: Important for distance-based awards and personal statistics  
 
 ### 9. Check QSOs missing DXCC data
 - **Purpose**: Identifies QSOs missing DXCC information  
 - **Function**: Cross-references callsigns and timestamps with DXCC entity database  
-- **Use Case**: Essential for DXCC award tracking and eQSL/LoTW verification  
 
 ### 10. Check all QSOs in the logbook for incorrect DXCC
 - **Purpose**: Re-evaluates all QSOs for correct DXCC assignment  
-- **Function**: Overwrites existing DXCC data using current Wavelog database  
-- **Use Case**: Useful when DXCC boundaries have changed or initial imports were incorrect  
+- **Updates**: Overwrites existing DXCC data using current Wavelog database  for the selected QSOs
 
 ### 11. Lookup QSOs with missing grid in callbook
+- **Purpose**: Updates QSOs without gridsquares from the configured callbook.
+- **Downside**: Slow, and only operates on 150 QSOs for each run. This is done because of time out issues.
 
 ## How It Works
-
-### Check Process
-1. **Scanning**: Each tool performs a comprehensive scan of the logbook database  
-2. **Validation**: Data is cross-referenced against various sources (DXCC lists, zone definitions, county/provinces geojson)  
-3. **Reporting**: Results display the number of records needing attention
-
-### Batch Processing
-- Tools can process thousands of QSOs efficiently  
-
-### Safety Features
-- Most tools operate in *check* mode first, allowing review before applying fixes  
 
 ## Access and Usage
 
@@ -98,7 +92,7 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 
 ### Interface
 - **Left Panel**: Tool selection and action buttons  
-- **Right Panel**: Real-time results and progress information  
+- **Right Panel**: Results and process information  
 - **Actions**: Check, Fix, Run or Update buttons depending on tool type  
 
 ### Workflow
@@ -110,7 +104,7 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 ## Technical Implementation
 
 ### Data Sources
-- DXCC entity database from CLub Log
+- DXCC entity database from Club Log
 - Zone definitions from CQ and ITU specifications  
 - Administrative boundary data for state/province determination  
 
