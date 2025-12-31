@@ -32,53 +32,43 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 
 ## Available Tools
 
-### 1. Fix CQ Zones
-- **Purpose**: Updates QSOs missing CQ zone information.
-- **Updates**: The default CQ Zone is used for the DXCC set.
-- **Downside**: DXCCs with multiple CQ Zones can't be set accurate. 
-
-### 2. Check all QSOs in the logbook for incorrect CQ Zones
+### 1. Check all QSOs in the logbook for incorrect CQ Zones
 - **Purpose**: Checks all QSOs in the logbook to see if they have a CQ Zone that does not exists for the set DXCC
 - **Updates**: The default CQ Zone is used for the DXCC set, and will be set for the selected QSOs
 - **Downside**: DXCCs with multiple CQ Zones can't be set accurate.
 
-### 3. Fix ITU Zones
-- **Purpose**: Updates QSOs missing ITU zone information  
-- **Updates**: The default ITU Zone is used for the DXCC set.
-- **Downside**: DXCCs with multiple ITU Zones can't be set accurate. The default ITU Zone is used.
-
-### 4. Check all QSOs in the logbook for incorrect ITU Zones
+### 2. Check all QSOs in the logbook for incorrect ITU Zones
 - **Purpose**: Checks all QSOs in the logbook to see if they have an ITU Zone that does not exists for the set DXCC
 - **Updates**: The default ITU Zone is used for the DXCC set, and will be set for the selected QSOs
 - **Downside**: DXCCs with multiple ITU Zones can't be set accurate.
 
-### 5. Check Gridsquares
+### 3. Check Gridsquares
 - **Purpose**: Checks all QSOs in the logbook to see if they have a gridsquare that does not exists for the set DXCC
 - **Downside**: The gridsquare list comes from TQSL, and this list is not 100% accurate.
 
-### 6. Fix continent
+### 4. Fix continent
 - **Purpose**: Updates missing or incorrect continent information  
 - **Updates**: Sets continent based on set DXCC
 - **Function**: Determines continent based on DXCC entity  
 
-### 7. Fix state
+### 5. Fix state
 - **Purpose**: Updates missing state or province information  
 - **Function**: Uses 6 char (or greater) grid square and location data to determine administrative divisions  
 - **Downside**: Not available for all DXCCs.
 
-### 8. Update distances
+### 6. Update distances
 - **Purpose**: Calculates and updates distance information for QSOs  
 - **Function**: Computes great-circle distances between stations based on gridsquare set in station location and on QSO.
 
-### 9. Check QSOs missing DXCC data
+### 7. Check QSOs missing DXCC data
 - **Purpose**: Identifies QSOs missing DXCC information  
 - **Function**: Cross-references callsigns and timestamps with DXCC entity database  
 
-### 10. Check all QSOs in the logbook for incorrect DXCC
+### 8. Check all QSOs in the logbook for incorrect DXCC
 - **Purpose**: Re-evaluates all QSOs for correct DXCC assignment  
 - **Updates**: Overwrites existing DXCC data using current Wavelog database  for the selected QSOs
 
-### 11. Lookup QSOs with missing grid in callbook
+### 9. Lookup QSOs with missing grid in callbook
 - **Purpose**: Updates QSOs without gridsquares from the configured callbook.
 - **Downside**: Slow, and only operates on 150 QSOs for each run. This is done because of time out issues.
 
