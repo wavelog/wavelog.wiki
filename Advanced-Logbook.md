@@ -60,15 +60,11 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 - **Purpose**: Calculates and updates distance information for QSOs  
 - **Function**: Computes great-circle distances between stations based on gridsquare set in station location and on QSO.
 
-### 7. Check QSOs missing DXCC data
-- **Purpose**: Identifies QSOs missing DXCC information  
-- **Function**: Cross-references callsigns and timestamps with DXCC entity database  
-
-### 8. Check all QSOs in the logbook for incorrect DXCC
+### 7. Check all QSOs in the logbook for incorrect DXCC
 - **Purpose**: Re-evaluates all QSOs for correct DXCC assignment  
-- **Updates**: Overwrites existing DXCC data using current Wavelog database  for the selected QSOs
+- **Updates**: Overwrites existing DXCC data using current Wavelog database for the selected QSOs
 
-### 9. Lookup QSOs with missing grid in callbook
+### 8. Lookup QSOs with missing grid in callbook
 - **Purpose**: Updates QSOs without gridsquares from the configured callbook.
 - **Downside**: Slow, and only operates on 150 QSOs for each run. This is done because of time out issues.
 
