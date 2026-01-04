@@ -1,3 +1,7 @@
+## Why does the upload of my LoTW certificate fail?
+
+The LoTW certificate has to be exported from tqsl application at least version 2.7 or later. During the export *no password* must be set in order to be able to import the certificate into Wavelog.
+
 ## Why does the LoTW confirmation badge in logbook overview and logbook advanced show outdated data?
 
 Information regarding the last upload to LoTW for the DX station is based on so called "lotw-user-activity.csv" file. This file is provided by LoTW and contains the last upload date for every call. 
