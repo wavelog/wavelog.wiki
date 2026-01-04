@@ -47,6 +47,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
     * [[Advanced Logbook]]
 * [[Logging]]
     * [[Contesting]]
+        * [Post-contest workflow using the CBR importer](https://github.com/wavelog/wavelog/wiki/Post%E2%80%90Contest-workflow-%E2%80%90-the-CBR-importer)
     * [[QSO details]]
     * [[SimpleFLE]]
 * [[Notes]]
