@@ -18,4 +18,4 @@ Afterwards, we see the full exchange in the logbook view:
 
 ## Why can't we just import the CBR then?
 
-See the full breakdown of the reasons [in this article](url). 
+See the full breakdown of the reasons [in this article](https://github.com/wavelog/wavelog/wiki/CBR%E2%80%90Import-%E2%80%90-Why-we-need-to-import-ADIF-first,-then-CBR-later). 
