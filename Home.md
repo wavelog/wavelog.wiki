@@ -48,6 +48,7 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * [[Logging]]
     * [[Contesting]]
         * [Post-contest workflow using the CBR importer](https://github.com/wavelog/wavelog/wiki/Post%E2%80%90Contest-workflow-%E2%80%90-the-CBR-importer)
+        * [Why you need to import your cabrillo file AFTER your ADIF](https://github.com/wavelog/wavelog/wiki/CBR%E2%80%90Import-%E2%80%90-Why-we-need-to-import-ADIF-first,-then-CBR-later)
     * [[QSO details]]
     * [[SimpleFLE]]
 * [[Notes]]
