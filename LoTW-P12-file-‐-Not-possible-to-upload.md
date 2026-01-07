@@ -10,7 +10,7 @@ In this case, first you must check if openssl extension is installed in your PHP
 
 In a WAMP server (Windows) you have also to create an environment variable, but TAKE CARE WITH THE PATH OF THE FILE, it must be the path of the php version you are using:
 
-<img width="1280"alt="image" src="https://github.com/user-attachments/assets/7cf8754a-a71a-44d6-80aa-baa3d81fca64" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7cf8754a-a71a-44d6-80aa-baa3d81fca64" />
 
 **Make sure that the path to the environment variable is correct!**
 
