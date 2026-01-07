@@ -1,16 +1,18 @@
 Some times, as in my case, uploading p12 file is not possible:
 
-<img width="1280" height="425" alt="image" src="https://github.com/user-attachments/assets/7fafdb4d-70c6-474d-a8f8-60ad12a7715e" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7fafdb4d-70c6-474d-a8f8-60ad12a7715e" />
 
 
 In this case, first you must check if openssl extension is installed in your PHP:
 
-<img width="1438" height="1601" alt="image" src="https://github.com/user-attachments/assets/5ed5bb6a-8278-457a-87a9-a3add83ae3f1" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/5ed5bb6a-8278-457a-87a9-a3add83ae3f1" />
 
 
 In a WAMP server (Windows) you have also to create an environment variable, but TAKE CARE WITH THE PATH OF THE FILE, it must be the path of the php version you are using:
 
-<img width="1097" height="539" alt="image" src="https://github.com/user-attachments/assets/7cf8754a-a71a-44d6-80aa-baa3d81fca64" />
+<img width="1280"alt="image" src="https://github.com/user-attachments/assets/7cf8754a-a71a-44d6-80aa-baa3d81fca64" />
+
+**Make sure that the path to the environment variable is correct!**
 
 
 If still doesn't work, you can install openssl for windows downloaded from [https://slproweb.com/products/Win32OpenSSL.html](https://slproweb.com/products/Win32OpenSSL.html) depending on your windows version. You can download the light version and install it as usual.
