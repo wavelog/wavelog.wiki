@@ -220,6 +220,17 @@ Request to be sent to the API endpoint:
 }
 ```
 
+You may add the key `callbook` and set it to `true` if you also want to retrieve callbook-information. This feature comes with Wavelog 2.2.3. e.g.:
+```
+{
+  "key":"[key]",
+  "callsign":"VK4XY",
+  "band":"20m",
+  "mode":"SSB",
+  "callbook": true
+}
+```
+
 CLI example:
 
 ```bash
