@@ -21,9 +21,9 @@ To change the default provider, you may have to update the value of row `map_til
 
 
 ## API-Ratelimiting (Requires Wavelog V2.2.3 at least)
-You can now rate-limit API-Calls.
+You can now rate-limit API-Calls. Note: It isn't enabled by default!
 
-The Ratelimiter checks the API-Key. Reading-Example for `'lookup'         => ['requests' => 100, 'window' => 60],`:
+The Ratelimiter checks the API-Key. Reading-Example for `'lookup' => ['requests' => 100, 'window' => 60],`:
 - Allow 100 Requests for ONE API-Key within a sliding 60sec. Windows
 - Exceeded? 429 returned
 - This is per key/session. So if you have two Users doing 150 or up to 200 requests per 60seconds in sum, it is fine.
