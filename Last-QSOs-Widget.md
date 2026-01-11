@@ -25,7 +25,7 @@ Possible `GET` Options currently implemented:
 | option | value | default |
 |----|----|----|
 | `qso_count`     | Number of QSOs listed  | `15` |
-| `theme` | overrides the global appeance theme. Set `light` or `dark` | global appearance option |
+| `theme` | overrides the global appeance theme. Set `light` or `dark` |  |
 | `text_size` | Text size (1-7) | `1` |
 
 ### Example
