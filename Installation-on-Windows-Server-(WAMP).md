@@ -31,7 +31,7 @@ If you have problems to upload your LoTW Certicate (P12 file) take a look at the
 
 > [!IMPORTANT]
 > QRZ Callbook lookup will not work unless you install a certificate.
->Proper fix (recommended):
+>Proper fix:
 >
 >* Download the latest CA certificate bundle from: https://curl.se/ca/cacert.pem
 >
