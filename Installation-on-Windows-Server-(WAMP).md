@@ -19,15 +19,11 @@ Now, with your web browser you can complete Wavelog installation. You need to ru
 
 Since WAMP is running on your local Windows PC, the url will be "localhost", and the url for Wavelog will be http://localhost/wavelog.
 
-When you have completed the install wizard, you can open your Wavelog (typing in your web browser **your-ip/wavelog**) using the demo acount (m0abc/demo) and do the following:
+When you have completed the install wizard, you can open your Wavelog (typing in your web browser **your-ip/wavelog**), log in, and use Wavelog.
+To import your qso's, go to "ADIF import/export".
 
-* Create a new admin account (Admin Dropdown) and delete the demo account (m0abc)
-* Update Country Files (Admin Dropdown)
-* Create a station profile (Admin Dropdown) and set it as active (Don't forget it)
-
-When you had finished this steps, you can import your qso's using "ADIF import/export".
-
-If you have problems to upload your LoTW Certicate (P12 file) take a look at the [Troubleshooting](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload) on this wiki
+> [!IMPORTANT]
+> If you have problems to upload your LoTW Certicate (P12 file) take a look at the [Troubleshooting](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload) on this wiki
 
 > [!IMPORTANT]
 > QRZ Callbook lookup will not work unless you install a certificate.
