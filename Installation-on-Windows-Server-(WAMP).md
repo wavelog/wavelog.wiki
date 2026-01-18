@@ -1,4 +1,4 @@
-You can install Wavelog on a **windows PC acting as a server**. I use my remote shack pc that is always running.
+You can install Wavelog on a **Windows PC acting as a server**. I use my remote shack pc that is always running.
 
 **_First step_: Download and Install WAMP:** 
  There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
@@ -28,3 +28,17 @@ When you have completed the install wizard, you can open your Wavelog (typing in
 When you had finished this steps, you can import your qso's using "ADIF import/export".
 
 If you have problems to upload your LoTW Certicate (P12 file) take a look at the [Troubleshooting](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload) on this wiki
+
+> [!IMPORTANT]
+> QRZ Callbook lookup will not work unless you install a certificate.
+>Proper fix (recommended):
+>
+>* Download the latest CA certificate bundle from: https://curl.se/ca/cacert.pem
+>
+>* Save it somewhere on your system (e.g., C:\wamp64\bin\php8.3.14\cacert.pem) (PHP version may differ, so make sure you choose correct folder)
+>* Edit your php.ini file (you can access it via WAMP tray icon → PHP → php.ini)
+>* Find the line ;curl.cainfo = and change it to:
+>
+> inicurl.cainfo = "C:\wamp64\bin\php\cacert.pem"
+>
+>* Restart WAMP
