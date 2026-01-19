@@ -68,6 +68,10 @@ DBTools offers checking and fixing functionality for various types of QSO metada
 - **Purpose**: Updates QSOs without gridsquares from the configured callbook.
 - **Downside**: Slow, and only operates on 150 QSOs for each run. This is done because of time out issues.
 
+### 9. Check IOTA against DXCC
+- **Purpose**: Since IOTAs belong to DXCCs, a check is done to see if the IOTA belongs to the DXCC of the qso.
+- **Downside**: Depends on setting either correct IOTA or DXCC.
+
 ## How It Works
 
 ## Access and Usage
