@@ -81,6 +81,17 @@ To restore a backup copy the docker compose file and decompress the tar.gz file
 sudo tar xzf wavelog_volumes_2025-04-30.tar.gz -C /var/lib/docker/volumes
 ```
 
+## Docker SQL Dump
+Dump
+```bash
+docker exec wavelog-db mariadb-dump -u [DB_USER] -p'[DB_PASS]' [DB_NAME] > wavelog_backup.sql
+```
+
+Restore
+```bash
+docker exec -i wavelog-db mariadb -u [DB_USER] -p'[DB_PASS]' [DB_NAME] < wavelog_backup.sql
+```
+
 
 ## Docker-Backup with Borg
 This is another backup method that stops the docker containers before the backup and restarts them after the backup is done to ensure the integrity of the database. Stopping the container is essential to avoid data loss.
