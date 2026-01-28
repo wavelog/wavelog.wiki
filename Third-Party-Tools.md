@@ -10,6 +10,7 @@ Directory of all third-party tools that can integrate with Wavelog.
 * [WLBridge4TRX](https://github.com/zone11/WLBridge4TRX) WLbridge for Yaesu, Elecraft and other radios
 * [CloudlogTCI](https://github.com/anthonydiiorio/CloudlogTCI) TCI bridge for [Expert Electronics](https://eesdr.com/en/)
 * [WavelogGoat](https://github.com/johnsonm/WaveLogGoat) Lightweight Gate without UI
+* [Wave-Flex Integrator](https://github.com/tnxqso/wave-flex-integrator) A direct bridge for FlexRadio users without requiring CAT middleware.
 
 # Third Party Platforms
 
