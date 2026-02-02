@@ -17,6 +17,8 @@ This page will guide you through the steps required to install Wavelog onto a Li
   * php-xml
   * php-zip
   * php-gd
+  * php-redis (if you want to use redis as cache-provider)
+
 * Of course a web browser.
   * Absolute minimum resolution for viewport: 1024x768 (no official support!)
   * Recommended minimum resolution of the browser viewport: >=HD
@@ -31,7 +33,7 @@ Installing a suitable operating system, database server and web server are tasks
 **Once you have your LAMP stack installed**, make sure that the required PHP modules are available as not all will be installed by default:
 
 ```bash
-sudo apt install php-curl php-mysql php-mbstring php-xml php-zip php-gd
+sudo apt install php-curl php-mysql php-mbstring php-xml php-zip php-gd php-redis
 ```
 
 If you use Apache2 as Webserver you maybe need aswell
