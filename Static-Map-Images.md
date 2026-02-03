@@ -31,6 +31,7 @@ Possible `GET` Options currently implemented:
 | `hide_home`     | set to `1` if you want to hide your location on the map  |  `0` | 
 | `theme` | overrides the global appeance theme. Set `light` or `dark` | global appearance option |
 | `ns` | Enabled the Nightshadow Overlay. Set `1` or `0` | value in exportmap options or `0` | 
+| `wm` | Enabled/Disabled Wavelog Logo Watermark. Set `1` or `0` | `1` |
 | `pl` | Shows the Pathlines Overlay. Set `1` or `0` |  value in exportmap options or `0` |
 | `cqz` | Shows the CQ Zones Overlay. Set `1` or `0`. **Attention**: This one needs some time to render. Make sure Development Mode is disabled to use caching |   value in exportmap options or `0` |
 | `ituz` | Shows the ITU Zones Overlay. Set `1` or `0`. **Attention**: This one needs some time to render. Make sure Development Mode is disabled to use caching |   value in exportmap options or `0` |
