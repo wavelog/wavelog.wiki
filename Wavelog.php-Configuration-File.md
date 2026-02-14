@@ -14,10 +14,29 @@ The configuration file `application/config/wavelog.php` is used to set any fixed
 
 ## Remove `index.php` from your URL
 
-To get rid of the `index.php` in your URL (using Apache with mod_rewrite) you have to rename the example file `htaccess.sample` to `.htaccess` in the root directory of your server. 
-You also have to change one line in the configuration file `application/config/config.php` to `$config['index_page'] = '';`
+Removing `index.php` from URLs requires two changes; one inside wavelog, and one specific to your webserver.
+
+First, change one line in the configuration file `application/config/config.php` to `$config['index_page'] = '';`
 
 | URL | Config | Example URL |
 |-----|--------|----------|
 | default | `$config['index_page'] = 'index.php';` | [https://wavelog.example.com/index.php/logbook](#) |
-| mod_rewrite | `$config['index_page'] = '';` | [https://wavelog.example.com/logbook](#) |
+| pretty URLs | `$config['index_page'] = '';` | [https://wavelog.example.com/logbook](#) |
+
+
+### Apache
+
+If using Apache with mod_rewrite you have to rename the example file `htaccess.sample` to `.htaccess` in the root directory of your server. 
+
+### NGINX
+
+If using NGINX you have to insert or modify the root location with a `try_files` block like the example below.  This block goes right above the existing `location ~ \.php` block modified during initial installation.
+
+```
+    location / {
+            try_files $uri $uri/ /index.php$uri ;
+    }
+
+    # existing location block for php files.
+    location ~ \.php { 
+```
