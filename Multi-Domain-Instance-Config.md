@@ -19,9 +19,9 @@ $config['base_url'] = call_user_func(function () {
 
     // Define the redirect URL for invalid/non-whitelisted hosts
     $redirect_url  = 'https://www.wavelog.org/';
-    $http_host     = strtolower($_SERVER['HTTP_HOST'] ?? '');
-
+    
     // Early fail-fast: reject empty or too long hosts before expensive regex
+    $http_host     = strtolower($_SERVER['HTTP_HOST'] ?? '');
     if ($http_host === '' || strlen($http_host) > 259
         || !preg_match('/^([a-z0-9]([a-z0-9\-]{0,61}[a-z0-9])?(\.[a-z0-9]([a-z0-9\-]{0,61}[a-z0-9])?)*)(:([1-9][0-9]{0,4}))?$/', $http_host, $m)
         || (!empty($m[6]) && (int)$m[6] > 65535)
