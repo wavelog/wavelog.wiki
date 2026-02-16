@@ -23,6 +23,7 @@
 
 * [wavelog.php Config](https://github.com/wavelog/Wavelog/wiki/Wavelog.php-Configuration-File)
 * [config.php Config](https://github.com/wavelog/wavelog/wiki/config.php-Configuration-file)
+    * [[Multi Domain Instance Config]]
 
 ### Others
 
