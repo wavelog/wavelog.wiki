@@ -419,6 +419,8 @@ curl -X "POST" "https://<WAVELOG_URL>/api/get_wp_stats" \
 
 This Endpoint creates a new station_location within wavelog and tries to take care of dupes.
 
+"link_active_logbook" optional field can be included as of version 2.3.1 to link the newly created station location to the (API-)owner's active logbook, if one exists. Any non-falsey value will trigger automatic linking. The newly created station location will not be linked to a logbook automatically if this field is not included, or evaluates to a falsey value ("0","").
+
 Example Payload:
 ```
 [
@@ -454,7 +456,8 @@ Example Payload:
 		"clublogignore": "0",
 		"hrdlogrealtime": "0",
 		"station_uuid": "12345678-1234-1234-1234-123456789012",
-		"eqsl_default_qslmsg": "Testing --&gt; Good signal & nice QSO"
+		"eqsl_default_qslmsg": "Testing --&gt; Good signal & nice QSO",
+		"link_active_logbook": "1"
 	}
 ]
 ```
