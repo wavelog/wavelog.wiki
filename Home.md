@@ -1,4 +1,4 @@
-[text](url)# Welcome to the Wavelog Wiki!
+# Welcome to the Wavelog Wiki!
 ## Wavelog at a glance
 [A short summary about "What is Wavelog? What isn't it?"](https://github.com/wavelog/wavelog/wiki/Wavelog-at-a-glance)
 
