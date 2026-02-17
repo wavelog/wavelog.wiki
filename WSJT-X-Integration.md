@@ -49,3 +49,8 @@ Environment.SpecialFolder.LocalApplicationData),"WSJT-X","wsjtx_log.adi"
 Simply change "WSJT-X" to "JTDX" and save the file. You should not need to recompile the .Net code.
 
 Run ADIFPUSH and you should find it is now pointing at the JTDX AppData directory to find its' version of the wsjt-x.log file
+
+## Important
+Whenever you post QSOs to the API (via WavelogGate, via WSJT-X Improved, via $tool):
+- it doesn't live post the QSO to QRZ (even if enabled), because of performance/errrorhandling/etc.
+- it doesn't lookup the QSO-Partner at $callbook, because of performance/errrorhandling/etc.
