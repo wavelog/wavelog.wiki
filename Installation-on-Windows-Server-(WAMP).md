@@ -5,7 +5,7 @@
 
 ### Step 1: Download and Install WAMP
 
-There are many tutorials available online, such as [[this guide on Developer Drive](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/)](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
+There are many tutorials available online, such as [this guide on Developer Drive](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
 
 After installing WAMP, you will have a `WAMP` folder on your hard drive containing a `www` subfolder, which is where your web projects live. For Wavelog, create a dedicated folder inside `www` — for example, `wavelog`. Your final path should look like this:
 
