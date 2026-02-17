@@ -108,3 +108,9 @@
 * [APIs](https://github.com/wavelog/wavelog/wiki/API)
 * [[Translations]]
 * [License](https://github.com/wavelog/Wavelog/blob/master/LICENSE)
+
+## FAQ (Frequently Asked Questions)
+* [ADIF file can't be imported](ADIF-file-can't-be-imported)
+* [Enable error logging](Error-logging)
+* [Logbook-of-The-World-(LoTW)](https://github.com/wavelog/wavelog/wiki/Logbook-of-The-World-(LoTW))
+* [No realtime QSO upload when logging QSOs via API](https://github.com/wavelog/wavelog/wiki/No-realtime-QSO-upload-when-logging-QSOs-via-API)
