@@ -26,7 +26,7 @@ You will also need to create an empty MySQL database. Using the WAMP menu, open 
 
 ### Step 2: Download and Install Git
 
-Download and install Git for Windows from [[git-scm.com](http://git-scm.com/download/win)](http://git-scm.com/download/win) like any normal Windows application.
+Download and install Git for Windows from [[git-scm.com](http://git-scm.com/download/win)] like any normal Windows application.
 
 ---
 
