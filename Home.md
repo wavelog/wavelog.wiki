@@ -83,4 +83,4 @@ Hosting options are available at a small cost where LAMP administration and Wave
 * [ADIF file can't be imported](ADIF-file-can't-be-imported)
 * [Enable error logging](Error-logging)
 * [Logbook-of-The-World-(LoTW)](https://github.com/wavelog/wavelog/wiki/Logbook-of-The-World-(LoTW))
-* [No realtime QSO upload when logging QSOs via API](No realtime QSO upload when logging QSOs via API)
+* [No realtime QSO upload when logging QSOs via API](https://github.com/wavelog/wavelog/wiki/No-realtime-QSO-upload-when-logging-QSOs-via-API)
