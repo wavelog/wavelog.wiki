@@ -1,27 +1,79 @@
 > [!IMPORTANT]
 > Running Wavelog on Windows does work, but it is not recommended. Windows was not designed with web server hosting in mind, and running the full LAMP/LEMP stack (Linux, Apache/Nginx, MySQL, PHP) natively on Windows introduces unnecessary complexity, compatibility issues, and performance overhead. Most dependencies Wavelog relies on are built and tested primarily for Linux environments, meaning you may encounter subtle bugs, missing features, or unexpected behaviour that would simply not occur on a Linux system.
 
-**_First step_: Download and Install WAMP:** 
- There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
-After WAMP installation, you are going to have a "WAMP" folder in your server hard-drive and inside this one another folder called "WWW" when there is normally one folder per host. If you only want Wavelog in your server, you are going to have a folder inside www, I use to name it "Wavelog". Therefore, if everything is ok, you are going to have a folder named Wavelog with this route _**C:\wamp\www\wavelog**_. Inside this folder you will have the wavelog files and folders (when you finish the second step).
-Is also necessary to create an empty database in mysql (installed with wamp). Wavelog will use this database to save all the data displayed in the application. Using the WAMP menu, you can access to phpMyAdmin and create that database.
+Here's the formatted markdown:
 
-If you want to access to your wavelog from everywhere, you need to open port 80 on your router. Look at you router user manual to open it. Also, in that case, you will need to know your network external IP (Public IP) or use a redirection service like no-ip (free) or dyndns (license).  
+---
 
-**_Second step_: Download and install Git** from [http://git-scm.com/download/win](hhttps://iplogger.org/2ABLF7) as a normal windows software.
+## Installing Wavelog on Windows using WAMP
 
-_**Third step**_: Using Git CMD (command line similar to MS-DOS), move to your c:\wamp\www folder and type: 
+### Step 1: Download and Install WAMP
 
-    git clone https://github.com/wavelog/Wavelog.git 
+There are many tutorials available online, such as [[this guide on Developer Drive](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/)](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
 
-Once is done, you are going to have on your wamp\www folder, a Wavelog subfolder with all the files. 
+After installing WAMP, you will have a `WAMP` folder on your hard drive containing a `www` subfolder, which is where your web projects live. For Wavelog, create a dedicated folder inside `www` — for example, `wavelog`. Your final path should look like this:
 
-Now, with your web browser you can complete Wavelog installation. You need to run the install wizard, opening **your-url-to-wavelog/install** using the web browser and follow the instructions. Yo have to fill some data, some of them coming from your mysql database creation. When installation is finished, don't forget to remove or rename the INSTALL folder inside Wavelog
+```
+C:\wamp\www\wavelog
+```
 
-Since WAMP is running on your local Windows PC, the url will be "localhost", and the url for Wavelog will be http://localhost/wavelog.
+This is where all Wavelog files will be placed after completing Step 2.
 
-When you have completed the install wizard, you can open your Wavelog (typing in your web browser **your-ip/wavelog**), log in, and use Wavelog.
-To import your qso's, go to "ADIF import/export".
+You will also need to create an empty MySQL database. Using the WAMP menu, open **phpMyAdmin** and create a new database — Wavelog will use this to store all its data.
+
+> [!TIP]
+> If you want to access Wavelog from outside your local network, you will need to open **port 80** on your router (refer to your router's manual) and either know your public IP address or use a dynamic DNS service such as [[No-IP](https://www.noip.com/)](https://www.noip.com/) (free) or [[DynDNS](https://dyndns.com/)](https://dyndns.com/) (paid).
+
+---
+
+### Step 2: Download and Install Git
+
+Download and install Git for Windows from [[git-scm.com](http://git-scm.com/download/win)](http://git-scm.com/download/win) like any normal Windows application.
+
+---
+
+### Step 3: Clone the Wavelog Repository
+
+Open **Git CMD** and navigate to your `www` folder:
+
+```
+cd C:\wamp\www
+```
+
+Then clone the Wavelog repository:
+
+```
+git clone https://github.com/wavelog/Wavelog.git
+```
+
+Once complete, you will have a `Wavelog` subfolder inside `C:\wamp\www` containing all the necessary files.
+
+---
+
+### Step 4: Run the Install Wizard
+
+Open your browser and navigate to:
+
+```
+http://localhost/wavelog/install
+```
+
+Follow the on-screen instructions. You will need the database details from the database you created in Step 1. Once the wizard is complete:
+
+> [!WARNING]
+> Remember to remove or rename the `install` folder inside your Wavelog directory after the installation is finished.
+
+---
+
+### Accessing Wavelog
+
+Once installation is complete, you can open Wavelog in your browser at:
+
+```
+http://localhost/wavelog
+```
+
+Or, if accessing from another network, replace `localhost` with your public IP address. Log in and navigate to **ADIF Import/Export** to import your existing QSOs.
 
 > [!IMPORTANT]
 > If you have problems to upload your LoTW Certicate (P12 file) take a look at the [Troubleshooting](https://github.com/wavelog/wavelog/wiki/LoTW-P12-file-%E2%80%90-Not-possible-to-upload) on this wiki
