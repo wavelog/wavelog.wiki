@@ -42,6 +42,12 @@ curl -X POST https://<WAVELOG_URL>/index.php/api/qso -H "Content-Type: applicati
 
 **Note:** the `station_profile_id` field can be found when editing a station profile, the relevant ID its a number and can be retrieved by looking at the URL string.
 
+#### Important
+Whenever you post QSOs to the API (via WavelogGate, via WSJT-X Improved, via $tool):
+- it doesn't live post the QSO to QRZ (even if enabled), because of performance/errrorhandling/etc.
+- it doesn't lookup the QSO-Partner at $callbook, because of performance/errrorhandling/etc.
+
+
 ### `api/get_contacts_adif`
 
 This function allows you to stream json-embedded ADIF Exports from Wavelog for integration with 3rd-party software.
@@ -66,11 +72,6 @@ Example of API response:
     "adif": "ADIF STRING"  // ADIF file with all qsos since your last pull
 }
 ```
-
-#### Important
-Whenever you post QSOs to the API (via WavelogGate, via WSJT-X Improved, via $tool):
-- it doesn't live post the QSO to QRZ (even if enabled), because of performance/errrorhandling/etc.
-- it doesn't lookup the QSO-Partner at $callbook, because of performance/errrorhandling/etc.
 
 ### `api/radio`
 
