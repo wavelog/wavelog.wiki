@@ -1,6 +1,5 @@
 > [!IMPORTANT]
 > Running Wavelog on Windows does work, but it is not recommended. Windows was not designed with web server hosting in mind, and running the full LAMP/LEMP stack (Linux, Apache/Nginx, MySQL, PHP) natively on Windows introduces unnecessary complexity, compatibility issues, and performance overhead. Most dependencies Wavelog relies on are built and tested primarily for Linux environments, meaning you may encounter subtle bugs, missing features, or unexpected behaviour that would simply not occur on a Linux system.
-You can install Wavelog on a **Windows PC acting as a server**. I use my remote shack pc that is always running.
 
 **_First step_: Download and Install WAMP:** 
  There is a lot of tutorials on Internet, such as [https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/](https://www.developerdrive.com/installing-and-configuring-a-wamp-server-on-your-computer/).
