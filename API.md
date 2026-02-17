@@ -67,6 +67,11 @@ Example of API response:
 }
 ```
 
+#### Important
+Whenever you post QSOs to the API (via WavelogGate, via WSJT-X Improved, via $tool):
+- it doesn't live post the QSO to QRZ (even if enabled), because of performance/errrorhandling/etc.
+- it doesn't lookup the QSO-Partner at $callbook, because of performance/errrorhandling/etc.
+
 ### `api/radio`
 
 #### Standard Radio API Call
