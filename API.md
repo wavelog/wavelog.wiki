@@ -476,3 +476,50 @@ Logic behind it:
 * It checks if there's already a station_location for the User with EXACT the same References, Call, etc.
 * It checks if there's already a station_location for the User with the same UUID (if provided in payload)
 If one of both is true, this API won't create the location.
+
+### `api/list_clubmembers`
+
+> [!NOTE]
+> This feature requires Wavelog version >2.3.1
+
+Returns information about members of the clubstation associated with the API key.
+
+> [!IMPORTANT]
+> API key associated with a "Club Officer" user must be used
+
+Input format
+
+```json
+{
+  "key":"YOUR_API_KEY"
+}
+```
+
+Example response if clubstation has members:
+
+```json
+{
+  "status": "successful",
+  "members": [
+    {
+      "callsign": "KD9WWC",
+      "user_name": "anthony",
+      "p_level": "9"
+    },
+    {
+      "callsign": "KC9UHI",
+      "user_name": "matt",
+      "p_level": "6"
+    }
+  ]
+}
+```
+
+Response if clubstation has no members:
+
+```json
+{
+  "status": "failed",
+  "reason": "No club members found",
+  "members": ""
+}
