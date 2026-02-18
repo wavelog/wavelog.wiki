@@ -1,4 +1,4 @@
-## How to migrate from Cloudlog to Wavelog
+# This Tutorial is deprecated and should not be used anymore. See the explaination [here](https://github.com/wavelog/Wavelog/wiki/How-to-migrate-Cloudlog-to-Wavelog).
 
 > [!CAUTION]
 > Backup everything (Files and Database) before you make any changes !!
