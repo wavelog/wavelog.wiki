@@ -1,4 +1,4 @@
-Dear Cloudlog Users
+## Dear Cloudlog Users
 
 Since early 2024 we offered a tutorial here on how to migrate an existing Cloudlog installation to Wavelog. This worked well for a long time. However, as both projects have evolved independently, the codebases have diverged to a point **where a clean migration can no longer be guaranteed.**
 
