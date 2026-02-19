@@ -54,7 +54,11 @@ Open your browser and navigate to:
 http://localhost/wavelog/install
 ```
 
-Follow the on-screen instructions. You will need the database details from the database you created in Step 1. Once the wizard is complete:
+Follow the on-screen instructions. The database details are as follows:
+* URL: localhost
+* Username: root
+* Database name: wavelog
+* The default password is blank, so unless you changed it, leave it blank.
 
 > [!WARNING]
 > Remember to remove or rename the `install` folder inside your Wavelog directory after the installation is finished.
