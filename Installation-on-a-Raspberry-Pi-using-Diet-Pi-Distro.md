@@ -23,19 +23,16 @@ Installation is all automatic. Go and have a cup of tea. Once it has finished  i
 2. cd /var/www
 3. git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
 
-Adjust folder rights:
+## Adjust folder rights:
 directory=/var/www/wavelog
 
-# debian
 sudo chown -R www-data:www-data $directory
-# arch linux / manjaro linux
-sudo chown -R http:http $directory
 
-# change permissions of directories and files
+## change permissions of directories and files
 sudo find $directory -type d -exec chmod 755 {} \;
 sudo find $directory -type f -exec chmod 664 {} \;
 
-Create mysql user:
+## Create mysql user:
 sudo mysql -u root
 CREATE USER 'wavelog'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON wavelog.* TO 'wavelog'@'localhost';
