@@ -21,7 +21,7 @@ Installation is all automatic. Go and have a cup of tea. Once it has finished  i
 
 ## Wavelog installation
 
-### Install git 
+## Install git:
 * sudo apt-get install git
 * cd /var/www
 * git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
@@ -30,7 +30,7 @@ Installation is all automatic. Go and have a cup of tea. Once it has finished  i
 * directory=/var/www/wavelog
 * sudo chown -R www-data:www-data $directory
 
-## Change permissions of directories and files
+## Change permissions of directories and files:
 * sudo find $directory -type d -exec chmod 755 {} \;
 * sudo find $directory -type f -exec chmod 664 {} \;
 
