@@ -17,7 +17,7 @@ Follow the installation instructions on the [Diet Pi Website](https://iplogger.o
 Whilst we are in this screen it is worth considering an FTP server and NoIP (If you plan on having your own domain or custom domain). Applications like Filezilla can make access and maintenance easier through FTP if you are less familiar
 
 ## Installation
-Installation is all automatic. Go and have a cup of tea. Once it has finished  it will invariably ask for a reboot. Do as it says and you’ll have your Webserver, Database and PHP installed (plus everything else you asked for). You can then continue with the usual [linux installation](https://github.com/wavelog/Wavelog/wiki/Installation).
+Installation is all automatic. Go and have a cup of tea. Once it has finished  it will invariably ask for a reboot. Do as it says and you’ll have your Webserver, Database and PHP installed (plus everything else you asked for). 
 
 ## Wavelog installation
 
@@ -40,3 +40,5 @@ Installation is all automatic. Go and have a cup of tea. Once it has finished  i
 * GRANT ALL PRIVILEGES ON wavelog.* TO 'wavelog'@'localhost';
 * FLUSH PRIVILEGES;
 * EXIT;
+
+Go to the usual [linux installation](https://github.com/wavelog/Wavelog/wiki/Installation) and follow point 5 and 6.
