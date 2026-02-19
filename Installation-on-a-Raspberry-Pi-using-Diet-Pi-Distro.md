@@ -19,7 +19,10 @@ Whilst we are in this screen it is worth considering an FTP server and NoIP (If 
 ## Installation
 Installation is all automatic. Go and have a cup of tea. Once it has finished  it will invariably ask for a reboot. Do as it says and you’ll have your Webserver, Database and PHP installed (plus everything else you asked for). You can then continue with the usual [linux installation](https://github.com/wavelog/Wavelog/wiki/Installation).
 
-1. Install git -> sudo apt-get install git
+## Wavelog installation
+
+### Install git 
+1. sudo apt-get install git
 2. cd /var/www
 3. git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
 
