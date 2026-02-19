@@ -9,8 +9,8 @@ Follow the installation instructions on the [Diet Pi Website](https://iplogger.o
 
 ## Install the Webserver
 * Type `dietpi-software` at the command prompt. this will bring up a series of options. 
-* Select `Software-Optimised`
-* Navigate down the page and select `LAMP`
+* Select Browse Software`
+* Navigate down the page and select `LAMP` (apache + mariadb + php)
 * Exit (This will take you to the previous screen)
 * Select `install software` and follow any on screen prompts
 
