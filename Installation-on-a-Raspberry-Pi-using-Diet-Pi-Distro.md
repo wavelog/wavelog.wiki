@@ -22,22 +22,21 @@ Installation is all automatic. Go and have a cup of tea. Once it has finished  i
 ## Wavelog installation
 
 ### Install git 
-1. sudo apt-get install git
-2. cd /var/www
-3. git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
+* sudo apt-get install git
+* cd /var/www
+* git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
 
 ## Adjust folder rights:
-directory=/var/www/wavelog
+* directory=/var/www/wavelog
+* sudo chown -R www-data:www-data $directory
 
-sudo chown -R www-data:www-data $directory
-
-## change permissions of directories and files
-sudo find $directory -type d -exec chmod 755 {} \;
-sudo find $directory -type f -exec chmod 664 {} \;
+## Change permissions of directories and files
+* sudo find $directory -type d -exec chmod 755 {} \;
+* sudo find $directory -type f -exec chmod 664 {} \;
 
 ## Create mysql user:
-sudo mysql -u root
-CREATE USER 'wavelog'@'localhost' IDENTIFIED BY 'password';
-GRANT ALL PRIVILEGES ON wavelog.* TO 'wavelog'@'localhost';
-FLUSH PRIVILEGES;
-EXIT;
+* sudo mysql -u root
+* CREATE USER 'wavelog'@'localhost' IDENTIFIED BY 'password';
+* GRANT ALL PRIVILEGES ON wavelog.* TO 'wavelog'@'localhost';
+* FLUSH PRIVILEGES;
+* EXIT;
