@@ -14,8 +14,6 @@ Follow the installation instructions on the [Diet Pi Website](https://iplogger.o
 * Exit (This will take you to the previous screen)
 * Select `install software` and follow any on screen prompts
 
-LAMP is one of 6 web server combinations. They all work. LAMP is well known and feature rich, they all have different features. 
-
 Whilst we are in this screen it is worth considering an FTP server and NoIP (If you plan on having your own domain or custom domain). Applications like Filezilla can make access and maintenance easier through FTP if you are less familiar
 
 ## Installation
