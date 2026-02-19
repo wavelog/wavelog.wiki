@@ -17,8 +17,6 @@ C:\wamp\www\wavelog
 
 This is where all Wavelog files will be placed after completing Step 2.
 
-You will also need to create an empty MySQL database. Using the WAMP menu, open **phpMyAdmin** and create a new database — Wavelog will use this to store all its data.
-
 > [!TIP]
 > If you want to access Wavelog from outside your local network, you will need to open **port 80** on your router (refer to your router's manual) and either know your public IP address or use a dynamic DNS service such as [No-IP](https://www.noip.com/) (free) or [DynDNS](https://dyndns.com/) (paid).
 
