@@ -18,3 +18,26 @@ Whilst we are in this screen it is worth considering an FTP server and NoIP (If 
 
 ## Installation
 Installation is all automatic. Go and have a cup of tea. Once it has finished  it will invariably ask for a reboot. Do as it says and you’ll have your Webserver, Database and PHP installed (plus everything else you asked for). You can then continue with the usual [linux installation](https://github.com/wavelog/Wavelog/wiki/Installation).
+
+1. Install git -> sudo apt-get install git
+2. cd /var/www
+3. git clone --depth 1 https://github.com/wavelog/wavelog.git wavelog
+
+Adjust folder rights:
+directory=/var/www/wavelog
+
+# debian
+sudo chown -R www-data:www-data $directory
+# arch linux / manjaro linux
+sudo chown -R http:http $directory
+
+# change permissions of directories and files
+sudo find $directory -type d -exec chmod 755 {} \;
+sudo find $directory -type f -exec chmod 664 {} \;
+
+Create mysql user:
+sudo mysql -u root
+CREATE USER 'wavelog'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON wavelog.* TO 'wavelog'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
