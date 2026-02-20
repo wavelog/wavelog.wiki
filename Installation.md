@@ -59,7 +59,7 @@ Use ```php -v``` to check the installed version. Minimum Version is PHP 7.4
 ### Arch Linux / Manjaro Linux
 ```bash
 # to install the LNMP stack and dependencies, you can run this command
-sudo pacman -S git nginx php-fpm php-gd php mariadb
+sudo pacman -S git nginx php-fpm php-gd php-apcu php mariadb
 # this will initialize mariadb - do not execute it if you have already databases running!
 mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
 # restart mariadb
